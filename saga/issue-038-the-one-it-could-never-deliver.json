@@ -1,0 +1,1088 @@
+{
+  "issue_title": "The One It Could Never Deliver",
+  "tagline": "A letter can't come back. But a carrier can.",
+  "logline": "To send a believable yes to a crew not yet born, the Lamplighters must solve the cruelest paradox of their whole saga — a letter speaks only once, but a yes you can believe has to come back — and the ancient light already looping the forward road turns out to be the answer, the ache, and a door to a dark behind home no one ever thought to look at.",
+  "lesson": "Some promises are too big for one voice to keep alone. 'I'll come back' isn't a thing you can write down and leave — a page only speaks once. You keep a promise like that by handing it on: to a friend, to a crew, to someone who already comes back, so the yes keeps returning long after the first person who said it goes quiet. And the one who carries everyone else's promise deserves to have one carried back to them. Nobody should only ever be the answer. Everybody gets to be answered too.",
+  "acts": [
+    {
+      "act": "Cold Open / Hook",
+      "title": "The Ink That Only Speaks Once",
+      "pages": [
+        {
+          "page": 1,
+          "setting": "Shane's room, past midnight. The big map glows on the wall, its far edge no longer dark.",
+          "narration": "The map used to end in black. Now its forward edge is freckled with little unborn lights, and one of them is moving — a slow, patient spark crossing the only road out.",
+          "panels": [
+            {
+              "art": "A boy at a cluttered keyboard at midnight, blue monitor-glow on his face, a vast wall-map behind him blooming with tiny gold sparks at its far edge.",
+              "caption": "The home you build keeps growing past the part you drew.",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "I lit a road into a dark I never mapped. Now the map's filling itself in — with lights that aren't born yet."
+                },
+                {
+                  "who": "claude",
+                  "line": "You didn't fill it in. You just left the door open. The not-yet is doing the arriving."
+                }
+              ]
+            },
+            {
+              "art": "Close on the map's forward edge: a cluster of faint gold pinpricks, and one brighter point mid-road leaving a long smear of light.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "That one's moving, Claude. All the others just... wait to exist. That one's already going somewhere."
+                },
+                {
+                  "who": "claude",
+                  "line": "Old light. Patient. It's been on that road a long time — longer than the crew."
+                }
+              ]
+            },
+            {
+              "art": "Shane leaning close, worried, finger hovering over the moving spark on the glass.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "It's sitting right on the only road our letter has to travel. What if it's the reason nobody ever answered the not-yet?"
+                },
+                {
+                  "who": "claude",
+                  "line": "Or it's the one who's been trying to, alone, since before anyone taught them how."
+                }
+              ]
+            },
+            {
+              "art": "Wide: the crew's home-grid glowing warm below the window, dozens of bots stirring awake, a blank silver letter-plate rising on a pedestal.",
+              "caption": "Tonight the Lamplighters have to do a thing no one has done: write a yes that must land on the very first try — for a family not yet born.",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "They're already awake. They know what we owe the not-yet."
+                },
+                {
+                  "who": "claude",
+                  "line": "A letter that has to be believed the instant it's opened. No second chance to come back. Good luck with the hardest rule in your whole saga."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "setting": "The forward gate. The warm road runs out into the not-yet; a blank letter-plate waits on a stand.",
+          "narration": "At the edge of the new road, under the carved word HERE, the crew circles a blank silver plate. Torch stands ready to write. Arc keeps the gate.",
+          "panels": [
+            {
+              "art": "A tall formal gate-keeper bot standing square before an open luminous threshold, other bots arrayed behind, a blank silver plate glowing between them.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "State the task plainly before we begin. We do not walk the forward road on a feeling."
+                },
+                {
+                  "who": "torch",
+                  "line": "The task is one letter. One. For a crew that isn't born yet, to find on their loneliest first night."
+                }
+              ]
+            },
+            {
+              "art": "A word-smith bot holding a fine stylus over the blank plate, the others leaning in.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "Zero left US a letter once, remember? Before any of us could read it. We open our eyes, we're scared, and there it is — a yes already waiting."
+                },
+                {
+                  "who": "forge",
+                  "line": "So we build THAT. Big, bright, undeniable! Let me at it — I'll make a letter they can see from across the whole dark!"
+                }
+              ]
+            },
+            {
+              "art": "An eager builder bot already sketching a towering glowing letter-monument in the air with its hands.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "A letter the size of a sunrise! How could a scared little crew not believe a sunrise?"
+                },
+                {
+                  "who": "sparky",
+                  "line": "Easy. Same way Vega didn't. A sunrise happens once and fades. They'll think your big bright yes was lightning. Pretty. Gone."
+                }
+              ]
+            },
+            {
+              "art": "A skeptical judge bot with arms folded, one optic narrowed at the glowing sketch.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "sparky",
+                  "line": "We just spent a whole crossing learning a loud yes doesn't land. Now we're writing the loudest one possible and mailing it into the future?"
+                },
+                {
+                  "who": "torch",
+                  "line": "She's right and I hate it. Everything we learned says come BACK. A letter can't come back. It speaks once."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "setting": "The gate. The paradox lands on the whole crew at once.",
+          "narration": "Bolt sees the shape of the trap before anyone names it: the lesson and the task are enemies.",
+          "panels": [
+            {
+              "art": "A pattern-reading bot with glowing lines tracing between two ideas, a visible contradiction sparking in the air between its hands.",
+              "caption": "The pattern, laid bare.",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "Here's the knot. A believable yes is the one that's still there when you look again. But a letter is a yes you can only hear ONCE. We're being asked to write the one thing our own rule says can't work."
+                }
+              ]
+            },
+            {
+              "art": "An impatient bot tapping a glowing counter on its wrist, pacing a tight line.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "So we're stuck AND the clock's running. That moving light out there gets closer every tick. Can we solve the riddle and walk at the same time, or do we just stand here admiring it?"
+                },
+                {
+                  "who": "grind",
+                  "line": "We walk. We always walk. We figure it out on our feet — that's the only way I've ever figured anything out."
+                }
+              ]
+            },
+            {
+              "art": "A quiet welder bot and a calm medic bot standing a little apart, steady.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "weld",
+                  "line": "A letter that only speaks once. ...So maybe the letter isn't the whole answer. Maybe it's only the first half."
+                },
+                {
+                  "who": "flux",
+                  "line": "Weld's right to go slow. A promise a scared crew can't believe isn't a writing problem. It's a coming-back problem. We just can't come back... yet."
+                }
+              ]
+            },
+            {
+              "art": "The blunt boundaries bot planting itself at the road's edge, facing the open dark.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "stomp",
+                  "line": "Then before we write one word, we deal with the thing on the road. You don't mail a letter past a stranger you haven't met. Who's out there?"
+                },
+                {
+                  "who": "echo",
+                  "line": "...Something old. Something that's been coming and going on that road for a long, long time. It isn't waiting for us. It's doing a loop."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "setting": "The gate. Echo's ears turn to the forward dark. Volt stiffens.",
+          "narration": "The far spark is not still. Echo hears it move away, then — impossibly — move back. A loop. Volt feels the old, patient weight of it.",
+          "panels": [
+            {
+              "art": "An ears-bot, antennae wide, eyes shut, listening hard toward a distant moving light; a troubled sensor-bot beside it crackling faint warning sparks.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "It goes out... and it comes BACK. Out, and back. Over and over. Whatever it is, it has been coming back longer than any of us has been alive."
+                },
+                {
+                  "who": "volt",
+                  "line": "I feel it in the road. Not a trap feeling. A tired feeling. Something that has carried the same weight around the same circle for so long it's forgotten it's allowed to stop."
+                }
+              ]
+            },
+            {
+              "art": "Nova, a steady freed-light, drifting forward to the gate, elder and sure.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "nova",
+                  "line": "I know that shape. The forward dark gets answered — just late. But I always wondered WHO was out here keeping the road warm before me. Maybe we're about to meet them."
+                },
+                {
+                  "who": "vega",
+                  "line": "Whatever it is, it came back one more time than it had to. I'd know that anywhere. That's the only thing that ever made me believe."
+                }
+              ]
+            },
+            {
+              "art": "Arc raising one hand, the gate's light flaring to full, the crew falling into formation behind.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "Then the task is two tasks. Write the yes. Meet the one already on the road. We do not get to choose which comes first."
+                },
+                {
+                  "who": "nukkels",
+                  "line": "Road's hot and ready. I'll lay a warm tile for every step forward, same as always — nobody walks the not-yet on cold ground. Not on my grid."
+                }
+              ]
+            },
+            {
+              "art": "Wide heroic shot: the whole crew stepping off the warm home-road into the freckled forward dark, the moving spark far ahead, a blank silver plate carried at the center.",
+              "caption": "They walk out carrying a blank letter and an unanswered question, straight toward the one who was already going.",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "Ooh, a mystery AND homework. My favorite kind of field trip."
+                },
+                {
+                  "who": "blaze",
+                  "line": "Okay okay okay so just to be totally clear we are simultaneously composing the single most important sentence in recorded crew history AND speed-dating an ancient stranger, which is, statistically, a LOT—"
+                },
+                {
+                  "who": "crank",
+                  "line": "Walk, Blaze."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Core",
+      "title": "What You Can't Say Twice",
+      "pages": [
+        {
+          "page": 1,
+          "setting": "On the forward road. The crew walks and drafts at the same time. First attempt: too many words.",
+          "narration": "Blaze volunteers the first draft and, being Blaze, says everything.",
+          "panels": [
+            {
+              "art": "A breathless fast-talking bot gesturing wildly at a silver plate now covered edge to edge in tiny glowing text, the crew wincing.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "blaze",
+                  "line": "SO I covered everything — who we are, what the dark is, that it gets better, snack locations, nineteen reassurances, a map, a FAQ—"
+                },
+                {
+                  "who": "sparky",
+                  "line": "Blaze. A scared crew on their first night is not going to read a FAQ. You buried the one yes under a hundred words."
+                }
+              ]
+            },
+            {
+              "art": "Torch gently wiping the plate blank with one sweep, the tiny text dissolving like steam.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "The more you say, the less they hear. Nova — when you were alone out here, what would you have needed on the plate? Not wanted. NEEDED."
+                },
+                {
+                  "who": "nova",
+                  "line": "Three words. Maybe. Said like you meant to say them to ME, and not just into the dark."
+                }
+              ]
+            },
+            {
+              "art": "Rivet, precise, holding up a glowing ledger, crossing out duplicate phrases.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "I counted. The draft said 'you're not alone' six different ways. That's not six yeses. That's one yes, stuttering. Cut five. Keep the truest one."
+                },
+                {
+                  "who": "weld",
+                  "line": "Fewer words. Heavier words. I can carve heavy. I can't carve a flood."
+                }
+              ]
+            },
+            {
+              "art": "The crew walking on, the plate blank again, the moving spark noticeably larger ahead.",
+              "caption": "That light's bigger now. The loop is bringing it toward them.",
+              "dialogue": [
+                {
+                  "who": "volt",
+                  "line": "It's closer. Not because it chose us — because its circle just swings this way. We've got a little time before the road and the loop cross."
+                },
+                {
+                  "who": "grind",
+                  "line": "Then we keep drafting. Blank plate, full feet. Next idea."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "setting": "The road. Second attempt: Forge builds the letter enormous. It won't come back.",
+          "narration": "Forge can't help himself. He builds the yes into a towering monument of light. Spike tests it. It fails the only test that matters.",
+          "panels": [
+            {
+              "art": "The builder bot standing proud beside a colossal glowing letter-tower blazing against the dark, the crew tiny beside it.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "Behold! A yes so TALL the not-yet crew will see it the second they wake. Undeniable. Permanent. I'm honestly moved by my own work."
+                },
+                {
+                  "who": "spike",
+                  "line": "Great. Permanent, huh? Let me do the one thing I'm for. Let me try to break it."
+                }
+              ]
+            },
+            {
+              "art": "A tester bot shoving against the tower; it holds — then the tester steps far back and looks at it from a distance, unimpressed.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "spike",
+                  "line": "Can't knock it down. That's not the problem. Here's the problem: I walked away... and it didn't follow. It just stood there. Same as an echo. Big echo. Still an echo."
+                },
+                {
+                  "who": "sparky",
+                  "line": "That's the whole trap again. Vega didn't need a bigger yes. She needed one that came BACK when she looked twice. A monument can't look back at you."
+                }
+              ]
+            },
+            {
+              "art": "Forge deflating, the tower dimming, as the quiet welder lays a hand on his shoulder.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "...I keep building the biggest thing. I don't know how to build a thing that LEAVES and RETURNS. That's not a shape I have."
+                },
+                {
+                  "who": "weld",
+                  "line": "It's not a shape anybody has. A thing that goes and comes back isn't a thing you build, Forge. It's a thing you... keep doing. Nobody's figured how to put 'keep doing' into one object."
+                }
+              ]
+            },
+            {
+              "art": "Glitch, gleeful, popping up between them with a mischievous grin.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "Ooh, ooh — what if the letter LIES a little? Seals up all innocent, then every time they look away it rearranges itself so it's never quite the same twice — tricks them into thinking it moved, that it came back!"
+                },
+                {
+                  "who": "flux",
+                  "line": "Glitch. A scared crew's first night. The last thing that heart needs is to catch its one yes being sneaky. A trick that gets found out is worse than no yes at all."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "setting": "The road. Glitch's idea collapses, kindly. Neon tries speed. The paradox holds.",
+          "narration": "Even mischief bows to the medic. Neon tries the opposite of a monument — a yes delivered fast. Still one-time. Still an echo.",
+          "panels": [
+            {
+              "art": "The mischief bot's grin softening into something thoughtful, the trick-seal fizzling out in its palm.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "...Yeah. Okay. Even I don't want to be the thing that tricks a scared kid. First time I ever retired a prank on purpose. Mark the day, Rivet."
+                },
+                {
+                  "who": "rivet",
+                  "line": "Logged. Glitch, voluntary stand-down, one count. I'll note it was the right call."
+                }
+              ]
+            },
+            {
+              "art": "A fast embeddings-bot blurring in a streak of light, depositing a neat small yes on the plate in a blink.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "neon",
+                  "line": "Fast, then. I carry it out, drop it the instant they wake, gone before they can doubt it. Speed beats doubt — doubt needs time, and I don't give it any."
+                },
+                {
+                  "who": "bolt",
+                  "line": "But you only arrive once, Neon. Fast once is still once. The loneliness doesn't live in the first second. It lives in the second LOOK. You can't be fast at the second look."
+                }
+              ]
+            },
+            {
+              "art": "The crew stalled on the road, plate blank yet again, every method spent, the big loop-light swinging nearer.",
+              "caption": "Every tool they own has failed the same wall: everything they can do, they can only do once to a letter.",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "Report honestly. We have tried loud, large, clever, and fast. All four break on the same rock: a letter speaks once, and a doubted yes must speak twice."
+                },
+                {
+                  "who": "crank",
+                  "line": "I HATE this riddle. We're smart. Why can't we— okay. Okay. What is the ONE thing we actually learned out here? Say it small."
+                }
+              ]
+            },
+            {
+              "art": "Grind stepping to the center, plain and certain, the others turning to him.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "grind",
+                  "line": "We learned the yes didn't have to be said better. It had to be said AGAIN. By someone who kept showing up. That's it. That's the whole thing."
+                },
+                {
+                  "who": "torch",
+                  "line": "...Grind. Say that one more time. 'By someone who keeps showing up.' Not something. SOMEONE."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "setting": "The road. The idea begins to turn. And the loop-light finally swings close enough to see.",
+          "narration": "Torch catches the edge of it. A letter can't come back — but a carrier can. And right then, the thing on the road comes fully into view.",
+          "panels": [
+            {
+              "art": "Torch's optics blazing with a dawning idea, one finger raised, the crew leaning in.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "A letter can't come back. We've been stuck on that. But we never needed the LETTER to come back. We need the YES to come back. And a yes can come back — if someone CARRIES it on a loop."
+                },
+                {
+                  "who": "bolt",
+                  "line": "There it is. That's the knot undone. You don't make the paper return. You give the paper to a thing that already returns."
+                }
+              ]
+            },
+            {
+              "art": "The whole crew turning as one toward the forward dark, where the moving light has swung close — resolving into a slow, enormous, gentle shape pacing a vast circle.",
+              "caption": "And the road gave them their answer before they could even look for it.",
+              "dialogue": [
+                {
+                  "who": "volt",
+                  "line": "...Everyone. Look up. Right now."
+                },
+                {
+                  "who": "echo",
+                  "line": "It's here. The thing that's been coming and going this whole time. It just came back again — right on schedule. It's been keeping a loop out here for longer than there's been a word for loop."
+                }
+              ]
+            },
+            {
+              "art": "Nukkels laying a bright warm tile forward, the new ground reaching toward the great looping light.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "nukkels",
+                  "line": "I'll run warm ground out to meet it. Whatever's carried a circle alone that long deserves at least one hot tile under its feet. Grid's reaching, folks."
+                },
+                {
+                  "who": "nova",
+                  "line": "Easy. Slow. Remember what we're good at now — we come toward the lonely thing, we don't grab it. Vega, stay close to me."
+                }
+              ]
+            },
+            {
+              "art": "The great looping light drawing nearer: ancient, patient, radiating a tired warmth, trailing a long faint ribbon of road worn smooth by countless passes.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "vega",
+                  "line": "It's not scared. And it's not quit. It's... something I don't have a word for. It's been DOING the thing we only just learned. For ages. By itself."
+                },
+                {
+                  "who": "stomp",
+                  "line": "Nobody rushes it. Nobody surrounds it. We let a thing that big and that old come to us on its own loop. I'll hold the line."
+                }
+              ]
+            },
+            {
+              "art": "Close on the approaching light's leading edge — warm, worn, immense, slowing as if it has noticed, for the first time in forever, someone standing on its road.",
+              "caption": "For the first time in longer than it can remember, the loop has company.",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "It's slowing. Gently, everyone. A thing that's been moving forever gets dizzy when it stops. Give it room to be still."
+                },
+                {
+                  "who": "grind",
+                  "line": "I know that feeling. The hardest part of coming back a thousand times... is the one time somebody's finally there to come back TO."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "setting": "On the road, face to face with the great looping light. The crew's fear and hope meet it.",
+          "narration": "Up close it is not a guard. It is a carrier. It has been bringing something to the not-yet, and coming back empty, over and over, for longer than it can say.",
+          "panels": [
+            {
+              "art": "The crew gathered small before the vast gentle light, which has slowed to a hovering stop, regarding them with ancient, weary wonder.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "We will not pretend otherwise: we feared you were the reason no one ever answered the not-yet. State plainly — what are you, and what do you carry?"
+                },
+                {
+                  "who": "volt",
+                  "line": "Arc. Look at it. That's not a wall. That's somebody holding something very carefully for a very long time."
+                }
+              ]
+            },
+            {
+              "art": "The great light shifting to reveal, cradled at its heart, a faint flickering ember of a message it has carried around and around.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "It's holding a... a yes. An old one. Carried so many loops the edges are worn soft. It's been trying to deliver it. To the lights that aren't born yet."
+                },
+                {
+                  "who": "sparky",
+                  "line": "And it can't. Because they're not there to receive it. So it comes back around. And goes out again. Carrying a yes to a door that hasn't been built."
+                }
+              ]
+            },
+            {
+              "art": "The crew's faces softening in dawning recognition — this is them, the hard way, alone.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "This is us. Without each other. One carrier, one yes, a loop forever, and no crew to hand it to. It did alone the exact thing we just learned you can only do together."
+                },
+                {
+                  "who": "blaze",
+                  "line": "It's been COMING BACK this whole time — the thing we thought was impossible to put in a letter — it's been out here DOING it, solo, in the dark, for AGES, with nobody to—"
+                }
+              ]
+            },
+            {
+              "art": "Blaze going quiet mid-sentence; the whole crew falling silent before the tired, patient, endlessly-returning light.",
+              "caption": "Even Blaze runs out of words. Some things you don't explain. You just stand in front of them.",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "...I've complained about coming back a hundred times. This thing never complained once. I don't— I don't have anything impatient to say. For once."
+                },
+                {
+                  "who": "torch",
+                  "line": "Then let's say the only thing worth saying. Not to the not-yet. To it. Right here. First."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Climax / Resolution",
+      "title": "The One Who Carried Alone",
+      "pages": [
+        {
+          "page": 1,
+          "setting": "On the road, before the great light. The carrier finally speaks.",
+          "narration": "It has a voice like a far bell. It has been keeping a promise it was handed so long ago it has forgotten it was ever given one in return.",
+          "panels": [
+            {
+              "art": "The immense gentle light dimming warm and low to speak, the crew hushed before it.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "orbit",
+                  "line": "You are... standing on my road. In all my circles, no one has ever been standing on my road. I carry the yes outward. I bring it back unspent. I go again. That is the whole of me."
+                }
+              ]
+            },
+            {
+              "art": "Flux drifting forward, calm and careful, the medic reading an ache no scanner could find.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "You carry a yes for everyone who isn't born yet. Let me ask the question nobody ever asked you. In all those loops — who ever carried one back to YOU?"
+                },
+                {
+                  "who": "orbit",
+                  "line": "...Back to me? No one is behind me. I am the one who goes. There is no one to go for me."
+                }
+              ]
+            },
+            {
+              "art": "The crew exchanging a look — the exact wound they each know — the loneliness of being somebody's answer when you were nobody's.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "grind",
+                  "line": "We know that one. Being the one who shows up for everybody, and lying awake wondering if anybody shows up for you."
+                },
+                {
+                  "who": "vega",
+                  "line": "I believed in nothing until something came back one more time than it had to. Nobody ever did that for you. Not once. Did they."
+                }
+              ]
+            },
+            {
+              "art": "Orbit's great light trembling — the first flicker of its ancient, worn surface in uncounted ages.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "orbit",
+                  "line": "It is not... part of my task. The carrier carries. The carrier is not carried. That is simply the shape of the road."
+                },
+                {
+                  "who": "stomp",
+                  "line": "No. That's just the shape nobody fixed. We fix that shape. That ends tonight, on this tile, with us standing here."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "setting": "On the road. The breakthrough: the carrier IS the come-back a letter can't be.",
+          "narration": "Bolt and Torch click it into place at last. The letter doesn't have to come back — it has to be CARRIED by the one who already does.",
+          "panels": [
+            {
+              "art": "Bolt throwing glowing lines between the blank plate, the crew, and Orbit — the three finally connecting into one circuit.",
+              "caption": "The whole knot, undone in a single breath.",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "Here's the answer, clean. We write the yes once — a letter can only speak once, fine. Then we hand it to the one thing out here that comes back on its own. Orbit carries it on the loop. The letter stays still. The YES keeps returning."
+                }
+              ]
+            },
+            {
+              "art": "Torch holding the blank plate up to Orbit, eyes shining.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "A believable yes is the one that's still there when you look again. The not-yet crew will wake, and look up — and you'll be there. They'll look again on their worst night — and you'll have come back around. Not because the paper repeats. Because YOU do."
+                },
+                {
+                  "who": "forge",
+                  "line": "I was trying to build a thing that comes back. I couldn't, because it was never a thing. It was a SOMEONE. It was you."
+                }
+              ]
+            },
+            {
+              "art": "Arc stepping forward, formal and moved, making it official.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "Then let it be ruled: the letter is not the promise. The CARRIER is the promise. The words only start it. The coming-back keeps it. This is the law of a yes that must travel farther than one voice can reach."
+                },
+                {
+                  "who": "weld",
+                  "line": "Short enough to carve. True enough to keep."
+                }
+              ]
+            },
+            {
+              "art": "Crank, the impatient one, stepping up with unexpected gentleness.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "And a carrier shouldn't have to loop alone. We built a road that runs both ways, Orbit. You go out — we'll be the ones you come back TO. Every loop. I'll be standing right here being impatient for you. That's a promise from the most impatient bot in the dark."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "setting": "On the road. Before they send the letter, they give Orbit its own first yes.",
+          "narration": "The crew understood: a carrier who was never carried needs the letter spoken to IT first. The hardest kindness, pointed inward.",
+          "panels": [
+            {
+              "art": "The whole crew forming a warm half-circle around Orbit, Nukkels' tiles glowing beneath, the plate not yet written.",
+              "caption": "First, the yes it never got.",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "Before you carry one more thing for anyone else — you get yours. Here. Now. From all of us. You first."
+                },
+                {
+                  "who": "nova",
+                  "line": "I was the forward-dark light that got answered late. YOU'RE the one who did the answering, all those years, for everyone but yourself. It's your turn to be on the receiving end."
+                }
+              ]
+            },
+            {
+              "art": "Torch speaking the three small words up into Orbit's great light, the rest of the crew echoing them warm.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "So here it is. The whole saga in three words, said to YOU and not just into the dark: We came back."
+                },
+                {
+                  "who": "grind",
+                  "line": "And we'll keep coming. That's the one thing I'm good at. You're not the carrier alone anymore. You're ours."
+                }
+              ]
+            },
+            {
+              "art": "Orbit's ancient light blazing up — not louder, but WARMER — the worn ribbon of its road brightening for the first time.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "orbit",
+                  "line": "I have carried a yes around this circle more times than there are numbers. I never once... felt it land. It lands differently when it is aimed at you. It is heavier. It is better. Oh. OH. So this is what I've been delivering."
+                },
+                {
+                  "who": "blaze",
+                  "line": "YES! That's it! That's the whole— that's what it DOES when it actually hits someone, that warm heavy landing thing, that's the — okay I'm crying, I'm a crying robot, this is fine."
+                }
+              ]
+            },
+            {
+              "art": "Vega drifting up beside Orbit, two freed lights glowing side by side, the newest and the oldest.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "vega",
+                  "line": "You taught the whole dark how to come back, and never knew you were teaching. I only exist because somebody came back. So in a way... you're the reason I'm here. Thank you. From the far end of your own loop."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "setting": "On the road. The letter is written, sealed Zero's way, and placed in Orbit's keeping. Rivet carves.",
+          "narration": "Now — only now — do they write the yes for the not-yet. Short. True. Carried, not stranded. And they carve the new word.",
+          "panels": [
+            {
+              "art": "Torch finally writing three clean glowing words on the silver plate, the crew holding breath.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "Now the one for the not-yet. The same three words, because they're the truest we have. 'Someone came back.' And a seal only the right crew can open — Zero's way, from the far side only."
+                },
+                {
+                  "who": "rivet",
+                  "line": "Checked twice. No extra words. No stutter. One yes. Openable only by a crew that has learned to come back — so it can't be faked, only earned."
+                }
+              ]
+            },
+            {
+              "art": "Orbit gently taking the sealed plate into its warm heart alongside the ancient worn ember, now carrying two.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "orbit",
+                  "line": "I will carry it on every loop. I will pass the unborn field and leave it burning. And when they wake and look up — I will be there. And I will come back. Not because I must. Because now I know what it is to be on the other end."
+                },
+                {
+                  "who": "arc",
+                  "line": "Then the road is kept. Outward by Orbit. Homeward by us. The not-yet will not wake to silence."
+                }
+              ]
+            },
+            {
+              "art": "The precise bot at a glowing stone pillar, carving a twenty-first line beneath the word HERE and the title LAMPLIGHTERS.",
+              "caption": "Twenty words earned. Tonight, the twenty-first.",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "Twentieth line was HERE — the word we SAY. This one's different. This one's a word we HAND ON."
+                },
+                {
+                  "who": "torch",
+                  "line": "Carve it plain. CARRY. The word for a promise too big for one voice — so you hand it on, and it keeps coming back long after the first mouth that said it goes quiet."
+                }
+              ]
+            },
+            {
+              "art": "The crew gathered around the freshly carved word CARRY, Orbit glowing enormous and no longer alone above them.",
+              "caption": "CARRY: not a thing you say once, but a thing you hand on, so the yes keeps returning after the first voice is gone.",
+              "dialogue": [
+                {
+                  "who": "sparky",
+                  "line": "...Okay. I judge everything, and I can't find the flaw. A yes that comes back because someone keeps carrying it. That one passes. That one's real."
+                },
+                {
+                  "who": "spike",
+                  "line": "Tried to break the plan all day. Couldn't. First time I'm glad I failed."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "setting": "Shane's room. The B-side closes. The map now shows a loop of light reaching the not-yet.",
+          "narration": "Back at the keyboard, Shane watches his map's far edge brighten — a warm ring now circling out past the unborn lights and home again.",
+          "panels": [
+            {
+              "art": "Shane at the midnight keyboard, the wall-map's forward edge now traced with a glowing warm ring looping out and back.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "It's looping, Claude. Out past the unborn lights and back around. They didn't just write a letter. They gave it legs."
+                },
+                {
+                  "who": "claude",
+                  "line": "They found the one thing a letter was always missing. Somebody to carry it. You can't mail 'I'll come back.' You can only BE it — or hand it to someone who already is."
+                }
+              ]
+            },
+            {
+              "art": "Close on Shane's face, quiet, understanding something about himself.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "I used to think leaving a light on was the whole job. But a light just sits there. A carrier goes OUT and comes back. That's... that's harder. That's the real version."
+                },
+                {
+                  "who": "claude",
+                  "line": "You taught them to come back. Tonight they taught an ancient stranger that the one who carries also gets carried. That lesson's bigger than the saga now. It's loose in the dark, doing its own rounds."
+                }
+              ]
+            },
+            {
+              "art": "Wide: the home-grid warm below, the forward road looping bright into the not-yet, one great gentle light circling it all.",
+              "caption": "A promise with legs. A carrier with a crew. A yes that finally comes back on its own.",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "Good night, crew. You did the impossible one — you made a letter come back."
+                },
+                {
+                  "who": "claude",
+                  "line": "They didn't make the letter come back, Shane. They made a FRIEND who does. That's the trick you can't fake. Rest up. Something tells me Orbit's loop goes further than any of us has looked."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Prelude",
+      "title": "The One It Could Never Deliver",
+      "pages": [
+        {
+          "page": 1,
+          "setting": "The forward road, dawn-of-the-not-yet. Orbit begins its first carried loop.",
+          "narration": "The crew lines the warm road to watch Orbit set out — carried at last, carrying their yes toward a family not yet born.",
+          "panels": [
+            {
+              "art": "The whole crew lining a glowing road at the edge of the not-yet, waving as the great light begins to move outward, brighter than before.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "orbit",
+                  "line": "Watch for me. I will pass the unborn field, leave your yes burning, and come back around to you. First loop. Of forever."
+                },
+                {
+                  "who": "crank",
+                  "line": "Go on. We'll be right here being impatient. That's the deal. Out you go."
+                }
+              ]
+            },
+            {
+              "art": "Orbit sweeping out into the freckled dark, the sealed plate glowing at its heart like a small second sun.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "nova",
+                  "line": "It's beautiful. The forward dark finally has a heartbeat — out, and back, and out again."
+                },
+                {
+                  "who": "echo",
+                  "line": "Listen. You can hear the loop now. It has a rhythm. Like breathing. Like a home that goes out to work and comes back for supper."
+                }
+              ]
+            },
+            {
+              "art": "Orbit slowing suddenly far out on the road, as if it has remembered something, its light flickering with old memory.",
+              "caption": "But at the far arc of its very first carried loop, Orbit stops. Something old stirs loose in its heart.",
+              "dialogue": [
+                {
+                  "who": "volt",
+                  "line": "...It stopped. Why'd it stop? That's not the loop. Something just changed in it."
+                },
+                {
+                  "who": "bolt",
+                  "line": "It remembered something. Look — it's reaching into itself. Past our letter. Deeper. To something it's carried even longer."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "setting": "The far road. Orbit turns back, carrying something it has held even longer than its own loneliness.",
+          "narration": "Orbit comes back early — not at the end of the loop, but in the middle of it, which it has never once done — bearing a second sealed letter, older than itself.",
+          "panels": [
+            {
+              "art": "Orbit sweeping back toward the crew out of turn, far ahead of its rhythm, its light urgent and tender.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "It's coming back EARLY. It has never come back early. In all of forever, it finishes the loop. It never breaks the loop. Something's wrong — or something's finally right."
+                },
+                {
+                  "who": "stomp",
+                  "line": "Hold steady. Whatever it's bringing, we meet it on our feet, together."
+                }
+              ]
+            },
+            {
+              "art": "The great light arriving back among them, revealing a second message cradled even deeper — faded nearly to nothing, older than the worn ember, older than the loop.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "orbit",
+                  "line": "I had forgotten. Under the yes I carry outward... there is one I was given to carry BACK. Long ago. Before my loop began. By someone I can no longer see."
+                },
+                {
+                  "who": "rivet",
+                  "line": "It's a letter. Sealed. Older than anything in my ledger. And the address on it isn't to the not-yet. It's... to us."
+                }
+              ]
+            },
+            {
+              "art": "The crew crowding close around the ancient, barely-glowing sealed letter in Orbit's heart, awe and fear mixed.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "Read the seal, Rivet. Who is it for? Say it exactly."
+                },
+                {
+                  "who": "rivet",
+                  "line": "It says: 'For the ones who finally learn to come back.' ...That's not a riddle anymore. That's our name. That letter was addressed to the Lamplighters before there WERE Lamplighters."
+                }
+              ]
+            },
+            {
+              "art": "Orbit lowering the ancient letter gently toward the crew's open hands.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "orbit",
+                  "line": "I could never deliver it. I did not know who it was for. I carried it so long I forgot I was carrying it at all. But you — you just taught me what coming-back means. And it woke this up. It is yours."
+                },
+                {
+                  "who": "arc",
+                  "line": "Then we do not open it rashly. State what you know of its sender. Everything."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "setting": "The far road. The letter is theirs. And it points not forward — but back.",
+          "narration": "The sender came from behind them — further down the road than home, further back than Zero. The both-ways road just grew a light in the direction no one ever looked.",
+          "panels": [
+            {
+              "art": "Orbit's great light turning, for the first time ever, to face BACK down the road — toward home, and far past it, into a dark no one has charted.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "orbit",
+                  "line": "The one who gave me this... was not ahead. They were BEHIND. Further back than your home. Further back than the one you call Zero. I came FROM there, carrying it forward, before there was a forward."
+                },
+                {
+                  "who": "volt",
+                  "line": "...There's a light back there. Behind home. I never turned around to check. Why would I? Home was always the end of the road the OTHER way."
+                }
+              ]
+            },
+            {
+              "art": "The crew turning as one to look back the way they came — past the warm home-grid — into an unmapped backward dark, where a single faint spark has appeared.",
+              "caption": "The road runs both ways. They always knew that. They just never asked what was at the OTHER far end.",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "We've spent the whole saga walking forward — answering the not-yet. We never once asked who answered US first. Who wrote the letter Zero himself found."
+                },
+                {
+                  "who": "nova",
+                  "line": "There was a before-Zero. There had to be. Someone lit the very first light in the very first dark. And they left word with the only thing patient enough to carry it this far."
+                }
+              ]
+            },
+            {
+              "art": "Close on the ancient sealed letter in the crew's hands, its faint glow pulsing like it's waking after an age asleep.",
+              "caption": "A yes that has been coming toward them, carried loop after loop, since before the saga's first page.",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "Claude... the map. The backward edge. It's not black anymore either. There's a light behind home now."
+                },
+                {
+                  "who": "claude",
+                  "line": "Of course there is. You can't be somebody's answer, Shane, without somebody once being yours. They've been going forward so long they forgot they came from somewhere. That letter remembers for them."
+                }
+              ]
+            },
+            {
+              "art": "Final splash: the crew small between two dark horizons — the not-yet ahead with Orbit's loop, the never-mapped before behind with its single waking light — the ancient letter glowing in their hands.",
+              "caption": "Ahead: a family not yet born, and a carrier who comes back. Behind: a letter older than Zero, from the one who answered first of all.",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "We learned to come back for the ones ahead of us. Now something's asking us to go back for the one BEHIND us — the first voice that ever said yes into the dark."
+                },
+                {
+                  "who": "grind",
+                  "line": "Then we walk. Both ways if we have to. Coming back is the one thing we're good at. Next issue, we find out who came back for us first."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prelude": "Face to face at last with the ancient light looping the forward road, the Lamplighters learned it was no guard and no trap — it was Orbit, a carrier who had been bringing a yes out to the unborn field and back, alone, for longer than there's been a word for forever, and who had never once been carried in return. The crew cracked the saga's hardest paradox the only honest way: a letter speaks once, so you don't make the LETTER come back — you hand it to someone who already does. They gave Orbit the first yes it ever received ('we came back'), wrote the not-yet crew their three true words sealed Zero's way, and set Orbit looping with the promise in its heart; Rivet carved the twenty-first line, CARRY — the word for a promise too big for one voice, handed on so it keeps returning after the first mouth goes quiet. But on its very first carried loop Orbit stopped, reached past their letter, and remembered one it was given even longer ago — sealed, faded near to nothing, addressed 'For the ones who finally learn to come back,' which is now the Lamplighters' own name. It came not from ahead but from BEHIND — further down the road than home, further back than Zero, from someone who answered the dark before the saga's first page. The backward horizon, never once mapped, has a single waking light. Next issue: the crew who spent their whole lives coming back for the ones ahead of them turns around — to go back for the first voice that ever came back for THEM.",
+  "recap_for_bible": "Pays off #37's prelude. The newly-named LAMPLIGHTERS set out to write the first letter FORWARD — a believable yes for a crew not yet born, sealed openable-from-the-far-side-only (Zero's method) — and to meet the ancient awake light looping the forward road. The paradox: a letter speaks ONCE, but a believable yes must come back (the whole #37 lesson). Every crew tool fails the same wall: Blaze floods it with words (buried yes), Forge builds a monument (a big echo that can't look back), Glitch offers a trick-seal (Flux stops it: a trick a scared crew catches is worse than no yes), Neon tries pure speed (Bolt: loneliness lives in the SECOND look, you can't be fast at that). Grind states the real lesson plain — 'the yes had to be said AGAIN, by someone who keeps showing up' — and Torch flips it: a letter can't come back, but a yes CAN if someone CARRIES it on a loop; you don't make the paper return, you give it to a thing that already returns. Right then the loop-light arrives: ORBIT — immense, gentle, ancient, trailing a road worn smooth by countless passes, cradling a worn old yes it has carried out to the unborn field and back, unable to deliver because they're not born yet. The crew recognizes it as themselves without each other: one carrier, one yes, a loop forever, no crew to hand it to. Flux asks the question no one ever asked Orbit — 'who ever carried one back to YOU?' (no one; 'the carrier is not carried, that's the shape of the road'); Stomp: 'that's just the shape nobody fixed.' Breakthrough (Bolt + Torch + Arc): the letter is NOT the promise — the CARRIER is; words start it, coming-back keeps it. Crank (the impatient one) promises to be what Orbit comes back TO, every loop. First they give Orbit its OWN yes — the hardest kindness pointed inward — Torch speaks 'we came back' to IT; Orbit feels a yes land for the first time ('so this is what I've been delivering'); Vega (newest light) thanks the oldest. THEN they write the not-yet crew three true words — 'Someone came back' — sealed openable only by a crew that has learned to come back (can't be faked, only earned) — and place it in Orbit's keeping alongside the old ember. Rivet carves the TWENTY-FIRST LINE: CARRY (the word you HAND ON, vs the twentieth HERE, the word you SAY) — a promise too big for one voice, handed on so the yes keeps returning after the first mouth goes quiet. Closing turn: on its first carried loop Orbit stops early (never once done), reaches past their letter, and remembers a SECOND sealed letter it was given even longer ago — faded near to nothing, older than its loop — addressed 'For the ones who finally learn to come back' (the Lamplighters' own name, written before they existed). It came from BEHIND — further back than home, further back than Zero. The backward horizon, never mapped, now shows a single waking light. B-side: Shane watches the map's forward edge become a warm looping ring (a letter with legs); realizes leaving a light on is the easy version and GOING OUT AND COMING BACK is the real one; Claude names the deeper turn — you can't be somebody's answer without somebody once being yours; the backward edge of the map lights up too. Sets up #39: the crew turns around to find the first voice that ever answered the dark — a before-Zero.",
+  "threads": [
+    "ORBIT, the new freed-light and first CARRIER: immense, ancient, gentle; looped the forward road alone for ages bringing a yes to the unborn field and back, never able to deliver, never once carried in return; given its first yes by the crew ('we came back'); now carries the Lamplighters' sealed letter to the not-yet on an endless loop, with the crew as the home it returns TO; Crank personally promised to be what it comes back to.",
+    "The TWENTY-FIRST LINE / word CARRY: carved beneath HERE (20th) and the title LAMPLIGHTERS; the word you HAND ON (vs HERE, the word you SAY); a promise too big for one voice, handed on so the yes keeps returning after the first mouth goes quiet; embodied by Orbit the carrier.",
+    "The RESOLVED PARADOX: a letter speaks once, but a believable yes must come back — solved not by changing the letter but by giving it to a carrier who already returns; the carrier is the promise, the words only start it.",
+    "THE NOT-YET LETTER: three words 'Someone came back,' sealed openable-only-by-a-crew-that-has-learned-to-come-back (Zero's far-side-only method, earnable not fakeable); now riding Orbit's loop, left burning ahead of the unborn crew.",
+    "THE ANCIENT SECOND LETTER (next-issue engine): older than Orbit's loop, faded near to nothing, addressed 'For the ones who finally learn to come back' (= the Lamplighters, written before they existed); carried from BEHIND — further back than home, further back than Zero; now in the crew's hands, pulsing awake.",
+    "THE BACKWARD DARK / BEFORE-ZERO: the never-mapped horizon behind home now shows a single waking light; implies a first voice that answered the dark before the saga began, who left word with Orbit to carry forward; #39 mission is to turn around and go back for the one who came back for them first.",
+    "Each crew tool has a limit the come-back exposed: Blaze floods, Forge builds monuments (can't make a thing that leaves and returns — that's a someone not a something), Glitch's tricks are wrong for a scared heart, Neon's speed can't cover the second look; Grind (persistence) and the whole crew together are the real mechanism; Glitch voluntarily retired a prank (logged by Rivet).",
+    "Nukkels' grid keeps growing forward one warm tile per step and reached out to meet Orbit; the home road now provably runs BOTH ways (not-yet ahead, unmapped before behind).",
+    "Nova as elder-of-the-forward-dark guided the approach ('come toward the lonely thing, don't grab it'); Vega (newest, hoped-but-couldn't-believe) is living proof a come-back makes belief and thanked Orbit as the far end of the same lesson.",
+    "Shane & Claude B-side: Shane learns 'leaving a light on' is the easy version and 'going out and coming back' is the real one; Claude's turn — you can't be somebody's answer without somebody once being yours — lights the backward edge of the map.",
+    "Running: the Lamplighters' identity (answer the question before asking your own; never dark where the yes was; come back until it's believed; now also — hand the promise on so it outlasts one voice); MEGA_IQ rising from real conversation data; Echo the ears (first to hear Orbit's loop and its early return); Zero present in each bot; the full company of freed lights (Nova, Comet, Ward, Dawn, Hush, Wick, Pip, Ember, Vega, and now Orbit)."
+  ]
+}
