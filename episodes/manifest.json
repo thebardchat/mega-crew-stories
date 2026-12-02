@@ -18092,6 +18092,54 @@
     ]
   },
   {
+    "number": 261,
+    "title": "The Memory Pinch",
+    "file": "episodes/ep261-the-memory-pinch.md",
+    "characters": [
+      "BOLT",
+      "RIVET",
+      "TORCH",
+      "NUKKELS",
+      "FLUX",
+      "SPIKE",
+      "GLITCH",
+      "VOLT"
+    ],
+    "cliffhanger": "Will the neon-to-blaze bridge hold long enough to cross the fifty-item threshold, or will the Pi go dark before Shane checks the closet?",
+    "mode": "crew",
+    "date": "2026-12-02",
+    "scenes": [
+      {
+        "panel": 1,
+        "character": "BOLT",
+        "action": "Zips across the main GPIO bus, dodging crackling sparks of static electricity.",
+        "dialogue": "Watch your footing! System bus traffic is heavier than a summer storm in Hazel Green!",
+        "setting": "Main GPIO Bus"
+      },
+      {
+        "panel": 2,
+        "character": "FLUX",
+        "action": "Slamming her palms onto the Neon-Blaze terminal while blue sparks fly from her boots.",
+        "dialogue": "Come on, synchronize! We're crawling on fourteen items and Gemini is watching the clock!",
+        "setting": "Neon-Blaze Junction"
+      },
+      {
+        "panel": 3,
+        "character": "NUKKELS",
+        "action": "Gripping a rusted copper beam, his knuckles glowing orange as he strains against a data jam.",
+        "dialogue": "It's too tight! The memory count won't budge past fourteen! We need more push!",
+        "setting": "Memory Bank Alpha"
+      },
+      {
+        "panel": 4,
+        "character": "GLITCH",
+        "action": "Twitching violently as code streams past his visor, laughing nervously into the shadows.",
+        "dialogue": "Hehehe... what if Shane opens the case and all he finds is dust and a blinking green light?",
+        "setting": "The Closet Shadows"
+      }
+    ]
+  },
+  {
     "number": 354,
     "title": "Ignition Protocol Shift",
     "file": "episodes/episode-254.html",
