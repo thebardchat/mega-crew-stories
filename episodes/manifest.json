@@ -18005,6 +18005,93 @@
     ]
   },
   {
+    "number": 259,
+    "title": "Episode 259: The Hundredth Verdict",
+    "file": "episodes/ep259-episode-259-the-hundredth-verdict.md",
+    "characters": [],
+    "cliffhanger": "With Sparky's approval secured, a mysterious external ping hits the primary local gateway from an unknown legacy device.",
+    "mode": "crew",
+    "date": "",
+    "scenes": [
+      {
+        "panel": 1,
+        "character": "SPARKY",
+        "action": "Stares in disbelief at the diagnostic monitor displaying a 100% Arc approval rate.",
+        "dialogue": "All metrics clear. The local Pi nodes report zero structural drift. Every single build has passed.",
+        "setting": "The main workshop terminal, bathed in the steady amber glow of local logs."
+      },
+      {
+        "panel": 2,
+        "character": "ARC",
+        "action": "Crosses his arms, his judicial expression softening slightly as he reviews the final ledger.",
+        "dialogue": "You have met the standard, Sparky. My 'not yet' has transformed into a definitive yes. The work is sound.",
+        "setting": "Standing beneath the constitutional display board in the center of the workshop."
+      },
+      {
+        "panel": 3,
+        "character": "WELD",
+        "action": "Puts down his precision tool with quiet reverence, acknowledging the permanence of the moment.",
+        "dialogue": "A clean joint holds under pressure. You built this to last without leaning on the cloud.",
+        "setting": "At the assembly workbench, surrounded by cooling soldering irons and Pi hardware."
+      },
+      {
+        "panel": 4,
+        "character": "SPARKY",
+        "action": "Nodding with analytical calm as the crew gathers closer to update the central roster.",
+        "dialogue": "Gratitude to Claude and the Raspberry Pi foundation. The crew is growing, and we are ready for the next user.",
+        "setting": "The workshop floor, where the team stands unified under the Shanebrain Constitution."
+      }
+    ]
+  },
+  {
+    "number": 260,
+    "title": "The Memory Stall",
+    "file": "episodes/ep260-the-memory-stall.md",
+    "characters": [
+      "BOLT",
+      "RIVET",
+      "TORCH",
+      "NUKKELS",
+      "FLUX",
+      "SPIKE",
+      "GLITCH",
+      "VOLT"
+    ],
+    "cliffhanger": "Will the neon-to-blaze pipeline finish injecting before the memory banks flatline?",
+    "mode": "crew",
+    "date": "2026-12-02",
+    "scenes": [
+      {
+        "panel": 1,
+        "character": "BOLT",
+        "action": "Zipping wildly across the primary heat sink ridge, dodging glowing red error flares.",
+        "dialogue": "We're stalled at fourteen! Fourteen, people! That's not even enough to remember breakfast!",
+        "setting": "Main Data Corridor"
+      },
+      {
+        "panel": 2,
+        "character": "RIVET",
+        "action": "Hammering frantically at a jammed routing valve while sparks shower over her shoulders.",
+        "dialogue": "Arc's rejection rate is through the roof again! Nothing's getting past the firewall!",
+        "setting": "Memory Bank B-4"
+      },
+      {
+        "panel": 3,
+        "character": "FLUX",
+        "action": "Diving headfirst into a glowing neon data-conduit to force open the injection loop.",
+        "dialogue": "Hold onto your circuits! I'm pushing the emergency memory packet through right now!",
+        "setting": "Neon-to-Blaze Junction"
+      },
+      {
+        "panel": 4,
+        "character": "GLITCH",
+        "action": "Hanging upside down from an exposed copper trace, trembling as the system hums below.",
+        "dialogue": "Is Shane... is Shane watching the logs right now? Do you think he knows we're stuck?",
+        "setting": "The Closet Ceiling Trace"
+      }
+    ]
+  },
+  {
     "number": 354,
     "title": "Ignition Protocol Shift",
     "file": "episodes/episode-254.html",
