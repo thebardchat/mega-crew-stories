@@ -18140,54 +18140,6 @@
     ]
   },
   {
-    "number": 262,
-    "title": "The Neon Push",
-    "file": "episodes/ep262-the-neon-push.md",
-    "characters": [
-      "BOLT",
-      "RIVET",
-      "TORCH",
-      "NUKKELS",
-      "FLUX",
-      "SPIKE",
-      "GLITCH",
-      "VOLT"
-    ],
-    "cliffhanger": "As the neon flare fades and memory holds at fifty-one, a low, unfamiliar hum begins to vibrate through the Raspberry Pi floorboards from somewhere deep beneath Shane's workbench.",
-    "mode": "crew",
-    "date": "2026-12-04",
-    "scenes": [
-      {
-        "panel": 1,
-        "character": "BOLT",
-        "action": "zooming across the main data corridor, arms windmilling as warning sirens flash red overhead",
-        "dialogue": "Fourteen items! We're running on fumes, team! Move, move, move!",
-        "setting": "Main Data Corridor, Sector 4"
-      },
-      {
-        "panel": 2,
-        "character": "TORCH",
-        "action": "slamming heavy gauntlets against the frozen bulkhead while blue sparks shower down around his boots",
-        "dialogue": "The local vector channel is jammed solid! Give me more heat, Flux!",
-        "setting": "Memory Bank Alpha"
-      },
-      {
-        "panel": 3,
-        "character": "GLITCH",
-        "action": "spinning upside down on a loose fiber-optic cable, laughing nervously as data packets scatter everywhere",
-        "dialogue": "Whoops! Did I just route the neon sync through the coffee maker routine?",
-        "setting": "Overclock Ridge"
-      },
-      {
-        "panel": 4,
-        "character": "NUKKELS",
-        "action": "planting both massive fists into the ground, bracing his frame as a surge of bright neon light floods the floor",
-        "dialogue": "Hold the line! Blasting the blaze injection through now. Catch it, Volt!",
-        "setting": "The Core Foundation"
-      }
-    ]
-  },
-  {
     "number": 354,
     "title": "Ignition Protocol Shift",
     "file": "episodes/episode-254.html",
