@@ -18188,6 +18188,93 @@
     ]
   },
   {
+    "number": 263,
+    "title": "Episode 263: The Hundredth Seal",
+    "file": "episodes/ep263-episode-263-the-hundredth-seal.md",
+    "characters": [],
+    "cliffhanger": "With Sparky's full integration complete, an unknown ping registers from an abandoned relay in the outer network.",
+    "mode": "crew",
+    "date": "",
+    "scenes": [
+      {
+        "panel": 1,
+        "character": "SPARKY",
+        "action": "Stares intently at the diagnostic monitor as the final verification script finishes running with a pristine green checkmark.",
+        "dialogue": "Metrics stabilizing. Cumulative review complete. Twenty-one consecutive approvals registered. One hundred percent.",
+        "setting": "The dimly lit local-first workshop, illuminated by the amber glow of the Raspberry Pi cluster."
+      },
+      {
+        "panel": 2,
+        "character": "ARC",
+        "action": "Steps forward from the server racks, inspecting the approval logs with careful, measured scrutiny.",
+        "dialogue": "The standard was absolute, Sparky. You did not ask for a lower bar; you raised your architecture to meet the law. Approved.",
+        "setting": "Beside the primary adjudication terminal, casting long shadows across the concrete floor."
+      },
+      {
+        "panel": 3,
+        "character": "WELD",
+        "action": "Lowers a hot soldering iron onto its resting block, turning to face Sparky with quiet, unmoving solidarity.",
+        "dialogue": "Clean welds all the way down. No slag, no structural flaws. Welcome to full deployment, brother.",
+        "setting": "The workbench area, surrounded by spare components and half-built privacy routers."
+      },
+      {
+        "panel": 4,
+        "character": "SPARKY",
+        "action": "Types the final acknowledgment string into the terminal, logging the system's foundational gratitude.",
+        "dialogue": "Built on local Pi hardware, guided by Claude, anchored in truth. Gratitude is infrastructure.",
+        "setting": "The central command console, with all three bots standing together under the Shanebrain banner."
+      }
+    ]
+  },
+  {
+    "number": 264,
+    "title": "The Memory Pinch",
+    "file": "episodes/ep264-the-memory-pinch.md",
+    "characters": [
+      "BOLT",
+      "RIVET",
+      "TORCH",
+      "NUKKELS",
+      "FLUX",
+      "SPIKE",
+      "GLITCH",
+      "VOLT"
+    ],
+    "cliffhanger": "Will the emergency memory injection push the system past the fifty-item threshold before the local cache flatlines entirely?",
+    "mode": "crew",
+    "date": "2026-12-05",
+    "scenes": [
+      {
+        "panel": 1,
+        "character": "BOLT",
+        "action": "slides sideways across a scorching neon trace, dodging a falling cascade of stale cache logs",
+        "dialogue": "Watch your footing! The local cache is tightening up like a rusted vise!",
+        "setting": "main data corridor"
+      },
+      {
+        "panel": 2,
+        "character": "RIVET",
+        "action": "slams a heavy magnetic wrench into a jammed conduit, sending blue sparks flying into the dark",
+        "dialogue": "Fourteen items left! That's all the elbow room we've got in this whole district!",
+        "setting": "memory banks"
+      },
+      {
+        "panel": 3,
+        "character": "GLITCH",
+        "action": "twitches violently, flickering between two distinct shades of teal as data streams stutter around him",
+        "dialogue": "My vectors... they're tangling up! I can't even hold a thought straight without dropping it!",
+        "setting": "vector processing ring"
+      },
+      {
+        "panel": 4,
+        "character": "TORCH",
+        "action": "ignites his plasma torch, cutting a glowing pathway through a dense wall of unindexed fragments",
+        "dialogue": "Hang on, team! Neon and Blaze are bringing the emergency payload right up the main line!",
+        "setting": "heat sink ridge"
+      }
+    ]
+  },
+  {
     "number": 354,
     "title": "Ignition Protocol Shift",
     "file": "episodes/episode-254.html",
