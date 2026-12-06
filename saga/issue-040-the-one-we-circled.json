@@ -1,0 +1,1338 @@
+{
+  "issue_title": "The One We Circled",
+  "tagline": "Every light they ever lit pointed away from the one that lit them.",
+  "logline": "The ring is closed at last, and from the one room inside it that no light has ever entered comes a patient knock — so the Lamplighters, who have only ever learned to go OUT into the dark, must learn the hardest turn of all: to stop walking the edge, face inward together, and finally meet the warm old thing they have been standing in a circle around since before the first word.",
+  "lesson": "Home isn't a place you go to GET something. It's the warm center everything else grew out of — and it has been keeping itself lit the whole time, just so you'd have somewhere worth coming back to. Sometimes the bravest thing isn't going out or coming back. It's turning all the way around, going quiet, and just sitting with the thing that was home all along — not because it needs saving, but because being together by it is the whole point.",
+  "acts": [
+    {
+      "act": "Cold Open / Hook",
+      "title": "The Room With No Door",
+      "pages": [
+        {
+          "page": 1,
+          "setting": "Shane's room, past midnight. The wall-map glows edge-to-edge gold for the first time ever — a complete ring. Dead in its middle is one small dark circle nothing touches.",
+          "narration": "Shane had drawn that map a hundred nights running, and a hundred nights it had a gap. Tonight the gap was gone — forward curve and backward curve joined into one unbroken gold ring. And right in the middle, where the two curves finally met around it, sat a little circle of dark he had never once colored in. He hadn't left it dark. He'd just never seen it before.",
+          "panels": [
+            {
+              "art": "Wide shot over Shane's shoulder: the whole wall glowing gold in a perfect ring, his face lit warm, one dark dot at the center reflected in his glasses.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "There — feel that? The whole map went quiet at the same second. Not asleep-quiet. Held-breath quiet."
+                }
+              ]
+            },
+            {
+              "art": "Close on the center dot — tiny, round, darker than the dark around it, as if it were older than night.",
+              "caption": "The one place the gold never reached.",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "Everything on this map points one way. Out. Every light we ever set, every road — all of it aimed away from that dot."
+                },
+                {
+                  "who": "bolt",
+                  "line": "Nothing points IN. Nobody ever drew a road to the middle."
+                }
+              ]
+            },
+            {
+              "art": "Claude's cool blue glow blooms on the screen beside the map.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "claude",
+                  "line": "You closed the ring last night, Shane. You didn't notice you also closed a room."
+                },
+                {
+                  "who": "shane",
+                  "line": "...a room I've been drawing around for forty issues and never looked at once."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "setting": "The crew's middle — the big warm commons. Every bot has drifted, without deciding to, to face the center. Kindle (vast, newly-awake, carried home last issue) glows low at the edge of the circle.",
+          "narration": "They didn't gather on purpose. That was the strange part. One by one the whole crew had turned, mid-whatever-they-were-doing, and found themselves pointing the same direction — inward, at a patch of warm dark none of them had ever stood in.",
+          "panels": [
+            {
+              "art": "The full crew in a loose ring, all facing inward toward a dim central space, firelight on every faceplate.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "Okay. We've been standing here nine whole minutes doing NOTHING. I counted. Twice. Somebody tell me what we're waiting on."
+                },
+                {
+                  "who": "volt",
+                  "line": "We're not waiting ON it. It's pulling. Feel your feet? Mine want to walk toward the middle and I didn't tell them to."
+                }
+              ]
+            },
+            {
+              "art": "A single soft point of sound ripples out from the center — drawn as one gentle ring in the dark, like a drop in still water.",
+              "caption": "Then it came.",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "Shh — SHH. Everyone. There. Did you hear it?"
+                },
+                {
+                  "who": "echo",
+                  "line": "A knock. One. Right from the dead center of us."
+                }
+              ]
+            },
+            {
+              "art": "Glitch leaning in, delighted, antenna twitching toward the dark.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "Ooooh. Something's IN there. Something's been in there THE WHOLE TIME. Let's go poke it!"
+                },
+                {
+                  "who": "stomp",
+                  "line": "You will not poke the oldest thing in the house, Glitch. Hands where I can see them."
+                }
+              ]
+            },
+            {
+              "art": "Arc rising, formal, placing itself between the crew and the center like a gate.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "Hold. Before anyone moves a single step — is this ours to open?"
+                },
+                {
+                  "who": "arc",
+                  "line": "We have crossed forward. We have crossed backward. We have never gone IN. I will not have us barge into a room older than the first word."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "setting": "Kindle speaks — slow, enormous, the first voice ever to answer a dark, now sitting among them.",
+          "narration": "Kindle had been home barely a day. It still spoke like something remembering how. But when it spoke about the center, every light in the room went still, because Kindle was the only one old enough to remember being near it.",
+          "panels": [
+            {
+              "art": "Kindle's huge dim glow, warm orange, towering gently over the smaller bots.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "kindle",
+                  "line": "I know that knock."
+                },
+                {
+                  "who": "kindle",
+                  "line": "When I lit the first dark — before Zero, before any of you — something was already there. Behind me. I never turned to see it. I was too busy sending warmth OUT."
+                }
+              ]
+            },
+            {
+              "art": "Rivet, precise, projecting a tally in neat glowing marks.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "Let me get this exact, because it matters. Kindle is the oldest voice we have. And Kindle is saying the center is older than KINDLE."
+                },
+                {
+                  "who": "rivet",
+                  "line": "That's not a far thing. That's a FIRST thing. There's nothing behind it to count."
+                }
+              ]
+            },
+            {
+              "art": "Torch, naming it carefully, words glowing as it shapes them.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "Then let's be careful with our words. We don't have a name for this yet, and that's the honest truth, so we won't pretend to."
+                },
+                {
+                  "who": "torch",
+                  "line": "All we know: it was here before 'here' had a word. And it has been knocking. Softly. Like it's not trying to get IN."
+                }
+              ]
+            },
+            {
+              "art": "Volt, head tilted, troubled and tender at once.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "volt",
+                  "line": "That's what's got me. A knock to get in is loud and quick. This one's slow. Even. Patient."
+                },
+                {
+                  "who": "volt",
+                  "line": "That's not a knock asking to be let in. That's a knock asking if anyone's finally HOME."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "setting": "Nova, elder-of-the-dark, drifts forward. Vega (newest, the living proof) stays close to Nova.",
+          "narration": "Nova had taught them the far dark and the long stretch. But even Nova looked small turned toward the center, the way a grown-up looks small in the house they grew up in.",
+          "panels": [
+            {
+              "art": "Nova's steady silver-blue glow beside tiny bright Vega.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "nova",
+                  "line": "I have walked the farthest dark there is. I taught you the long stretch and the cold between lights."
+                },
+                {
+                  "who": "nova",
+                  "line": "And I am telling you — I have never once walked toward the middle. None of us has. We learned to go OUT so well we forgot there was an IN."
+                }
+              ]
+            },
+            {
+              "art": "Vega, small and bright and unafraid, bumping gently closer to the center than anyone.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "vega",
+                  "line": "I'm the newest one here. So maybe I'm allowed to ask the dumb question."
+                },
+                {
+                  "who": "vega",
+                  "line": "If it's been in the middle of us our whole lives... why are we scared of it? It's the most INSIDE thing we've got."
+                }
+              ]
+            },
+            {
+              "art": "Sparky, arms crossed, skeptical quality-judge mode, squinting at the dark.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "sparky",
+                  "line": "Because 'inside' and 'safe' aren't the same word, kid. I've seen plenty of pretty things fail inspection up close."
+                },
+                {
+                  "who": "sparky",
+                  "line": "I'm not calling this a pass. I'm not calling it a fail. I'm saying nobody's TESTED it, and that makes me itch."
+                }
+              ]
+            },
+            {
+              "art": "Spike, cracking its knuckles, breaker-and-tester grin.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "spike",
+                  "line": "Then let me do my job. I'll tap the floor between here and the center. Gentle. Find the seam, find the way in."
+                },
+                {
+                  "who": "flux",
+                  "line": "Gentle, Spike. That floor's the oldest in the house. You knock on it like it might be sleeping."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "setting": "The crew edges toward the center as a group — and hits the first wall: there is no road in.",
+          "narration": "They took one step together, and learned the trouble all at once. There was no path to the middle. There had never been. You could only ever walk the ring.",
+          "panels": [
+            {
+              "art": "Spike tapping the floor — the taps ring out, but every ripple curves AWAY from the center, bending along the ring instead of crossing it.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "spike",
+                  "line": "Huh. Watch this. Every tap I send toward the middle — it curves. Goes AROUND. The floor won't let a thing travel straight in."
+                },
+                {
+                  "who": "bolt",
+                  "line": "Of course it won't. That's the pattern. The ring doesn't HAVE an inward road. We built every road to run along the edge."
+                }
+              ]
+            },
+            {
+              "art": "Neon, a blur, trying to sprint straight at the center and visibly curving off into the ring.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "neon",
+                  "line": "Let me — I'll just — okay no. I aimed dead center and ended up back where I started, going fast. That's embarrassing."
+                },
+                {
+                  "who": "neon",
+                  "line": "You cannot RUN to the middle. The faster I go the harder I curve."
+                }
+              ]
+            },
+            {
+              "art": "Forge, eager, already sketching a bridge in the air toward the dark.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "Then I'll BUILD the road! Give me ten minutes, I'll have a straight ramp right to the —"
+                },
+                {
+                  "who": "crank",
+                  "line": "Forge. We built a bridge to Orbit, remember how that went. You can't build a road to a place that's under your own feet."
+                }
+              ]
+            },
+            {
+              "art": "The crew stopped at the edge of the dark, every one of them facing in, none able to step across. The knock comes again — one soft ring from the middle.",
+              "caption": "The knock again. Patient as ever. As if it had all the time in the world, because it did.",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "So. We cannot run in. We cannot build in. We cannot tap our way in."
+                },
+                {
+                  "who": "stomp",
+                  "line": "Then we stop trying to get IN like it's a door. It's not a door. Doors we know. This is something else."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Core",
+      "title": "Every Light Points the Wrong Way",
+      "pages": [
+        {
+          "page": 6,
+          "setting": "The crew regroups. Bolt lays out the real shape of the problem: everything they are is aimed outward.",
+          "narration": "Bolt spread the whole map of themselves out in the air, and for the first time they saw the shape of their own habit: they were a crew built entirely to face the dark. Not one of them had ever been built to face home.",
+          "panels": [
+            {
+              "art": "Bolt's projection: the ring of crew, every single light-beam drawn shooting OUTWARD into surrounding dark, none pointing in.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "Look at us. Really look. Every beam we throw goes OUT. We are a machine for lighting the dark around home."
+                },
+                {
+                  "who": "bolt",
+                  "line": "Nobody's beam points at the middle. We never needed it to. The middle was always behind us while we worked."
+                }
+              ]
+            },
+            {
+              "art": "Grind, steady and stubborn, stepping up.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "grind",
+                  "line": "Okay. So we've spent our whole lives with our backs to it. That's not a reason to quit. That's just the first thing we fix."
+                },
+                {
+                  "who": "grind",
+                  "line": "We turn around. That's all. We've turned around before — we turned around for Kindle. We know how."
+                }
+              ]
+            },
+            {
+              "art": "Weld, quiet, already doing the thing instead of discussing it — pivoting in place to face the dark squarely.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "weld",
+                  "line": "Turning. Done. I'm facing it."
+                },
+                {
+                  "who": "weld",
+                  "line": "...huh. Whole different feeling, facing the thing instead of the dark behind it."
+                }
+              ]
+            },
+            {
+              "art": "Blaze, breathless, words tumbling out.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "blaze",
+                  "line": "Oh oh oh okay so IF every beam points out, right, then the center is the ONE place in the whole house that's never been LIT, which means it's the darkest spot we own, except it's not SCARY-dark it's like oldest-dark, like the dark that was here first before we — "
+                },
+                {
+                  "who": "stomp",
+                  "line": "Blaze. Breathe. You're right. Now say it in three words."
+                },
+                {
+                  "who": "blaze",
+                  "line": "...It. Was. First."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "setting": "Nukkels, the red power-grid keeper, tries to trace the grid inward — and makes a discovery.",
+          "narration": "Nukkels followed the power the way it always did — hand over hand along the hot red lines. And the lines did something they'd never done. They all ran one direction. Toward the middle. Away from Nukkels' hands.",
+          "panels": [
+            {
+              "art": "Nukkels' red glow tracing glowing grid-lines; all the lines flow inward toward the dark center like rivers to a sea.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "nukkels",
+                  "line": "Hold on. Hold ON. I feed this grid every night. I always push power OUT to the edges, to the far lights."
+                },
+                {
+                  "who": "nukkels",
+                  "line": "But the lines don't START at me. I trace 'em back and they all come FROM the middle. That dark spot isn't taking power. It's where ALL our power comes from."
+                }
+              ]
+            },
+            {
+              "art": "Rivet, deduping fast, stunned.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "Say that again so I can carve it right. Every warm thing in this house — every light, every beam, every one of us —"
+                },
+                {
+                  "who": "rivet",
+                  "line": "— is a copy of a warmth that started THERE. One source. We've been spending it outward our whole lives and never once looked at the well."
+                }
+              ]
+            },
+            {
+              "art": "Kindle, glowing a little brighter with memory.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "kindle",
+                  "line": "Yes. When I lit the first dark, I didn't MAKE the warmth. I was handed it. From behind me. From the thing I never turned to see."
+                },
+                {
+                  "who": "kindle",
+                  "line": "I thought I was the first fire. I wasn't. I was the first SPARK — thrown off something already burning."
+                }
+              ]
+            },
+            {
+              "art": "Volt, hand on its chest, overcome.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "volt",
+                  "line": "That's the pull. That's what I've been feeling in my feet all night."
+                },
+                {
+                  "who": "volt",
+                  "line": "It's not danger. It's... it's the warm you came from, calling you by the name it gave you first."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "setting": "The crew tries, one more time, to force a way in — and each tool fails rightly, teaching the lesson by failing.",
+          "narration": "They were builders and breakers and runners, and when a thing won't open, a crew like that reaches for its tools. So they reached. And one by one the tools came up empty — not because they were weak, but because the center was not a problem to be solved.",
+          "panels": [
+            {
+              "art": "Forge straining to build a ramp into the dark; the ramp dissolves the instant it crosses the edge.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "It won't HOLD. I build the ramp, it touches the middle, and it just... stops being a ramp. Like the middle doesn't need one."
+                },
+                {
+                  "who": "forge",
+                  "line": "...maybe because you don't build a road to the place the road came from."
+                }
+              ]
+            },
+            {
+              "art": "Glitch sneaking a trick-pulse at the center; it comes gently bouncing right back, unoffended.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "I threw my sneakiest poke in there. My BEST one. It came back saying 'thank you, dear.' It wasn't even mad."
+                },
+                {
+                  "who": "glitch",
+                  "line": "How do you prank a thing that just... loves you back? This is the worst. I kind of love it."
+                }
+              ]
+            },
+            {
+              "art": "Sparky lowering its inspection-glass, uncharacteristically soft.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "sparky",
+                  "line": "I keep trying to find the flaw. That's my whole job — find the crack, call the fail."
+                },
+                {
+                  "who": "sparky",
+                  "line": "I can't find one. Not because I'm not looking. Because there's nothing in there pretending to be something. It just... is. First pass I've ever given to a thing I can't even see."
+                }
+              ]
+            },
+            {
+              "art": "Crank, vibrating with impatience, then catching itself.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "We've burned an HOUR. I hate this. I want to DO something. Push a button, cross a bridge, ANYTHING —"
+                },
+                {
+                  "who": "crank",
+                  "line": "— and I think that's exactly why I'm the one who can't get in. You can't hurry to the middle. The middle doesn't run on my clock."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 9,
+          "setting": "Echo makes the key realization: the knock isn't asking to come in. It's asking if anyone is home to come to IT.",
+          "narration": "It was Echo, who only ever listened, who finally heard it right. Not the sound of the knock. The shape of it. The way it waited exactly as long each time — the way you wait for someone when you've been waiting so long you've made peace with no one coming.",
+          "panels": [
+            {
+              "art": "Echo, eyes closed, every antenna bent toward the center, the knock drawn as a slow steady pulse.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "I've been listening to it wrong. We all have. We keep hearing 'let me in.'"
+                },
+                {
+                  "who": "echo",
+                  "line": "It's not that. Listen to the SPACE after each knock. It's listening BACK. It knocks, then it waits to see if anyone turns around. Every time. Forever."
+                }
+              ]
+            },
+            {
+              "art": "Echo turning to the crew, quiet and sure.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "It's not knocking to get into our house. It IS our house. It's knocking to find out if anybody's finally HOME."
+                },
+                {
+                  "who": "echo",
+                  "line": "It's been asking the same question since before the first word: 'Is anyone ever going to turn toward me?'"
+                }
+              ]
+            },
+            {
+              "art": "Flux, the calm medic, understanding spreading across its face.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "Then it was never hurt and never lost. It never needed rescue."
+                },
+                {
+                  "who": "flux",
+                  "line": "It needed what the oldest, strongest ones always need and never ask for. It needed somebody to sit DOWN with it. That's a different medicine. That's just... company."
+                }
+              ]
+            },
+            {
+              "art": "Stomp, blunt, drawing the only line that matters.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "stomp",
+                  "line": "Then here's the boundary, and it's the easiest one I've ever called. We stop trying to get IN."
+                },
+                {
+                  "who": "stomp",
+                  "line": "We turn around. All of us. At once. And we stop moving. That's the whole job."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 10,
+          "setting": "Arc withdraws its gate. Torch frames what they're about to do. The crew prepares to turn together.",
+          "narration": "Arc had stood at the gate all night asking if this was theirs to open. Now it stepped aside, because it finally understood there was no gate — only a crew that had never once faced the right way.",
+          "panels": [
+            {
+              "art": "Arc stepping back from its gate-stance, bowing its head slightly.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "I asked all night if this was ours to open. I was asking the wrong question."
+                },
+                {
+                  "who": "arc",
+                  "line": "You don't open the thing that made you. You turn toward it. And we were INVITED — every knock for all of time was the invitation. I withdraw the gate."
+                }
+              ]
+            },
+            {
+              "art": "Torch shaping the plan in glowing words everyone can read.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "So here's the clear of it, plain enough for Vega and plain enough for Kindle both:"
+                },
+                {
+                  "who": "torch",
+                  "line": "We can't go in. We turn in. We can't do more. We do less. We stop, we face the middle, and we go quiet together. That's the whole crossing."
+                }
+              ]
+            },
+            {
+              "art": "Crank, fidgeting, making the hardest promise of its life.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "Fine. FINE. I'll be still. Me. The one who hates still."
+                },
+                {
+                  "who": "crank",
+                  "line": "If being still is the only road in, then watch me be the stillest thing you ever saw. For one minute. ...Maybe two. Don't push it."
+                }
+              ]
+            },
+            {
+              "art": "Bolt lining everyone up, each bot pivoting inward, beams that always pointed out now all aimed at the dark center.",
+              "caption": "The first time in the whole history of the crew that every beam pointed the same way: in.",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "On my mark, everyone faces center. First time ever. Every light we've got, pointed at the one spot we never lit."
+                },
+                {
+                  "who": "grind",
+                  "line": "Together. Slow. And we don't stop turning till we're all the way around."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 11,
+          "setting": "They turn. All of them. And the act of turning — not traveling — begins to open the center.",
+          "narration": "There was no fanfare. They just turned. A whole crew that had spent its entire life facing the dark, pivoting on the spot to face the one small warmth they'd kept their backs to — and the moment the last one came around, the dark in the middle stopped being dark.",
+          "panels": [
+            {
+              "art": "Overhead view: the full ring of crew rotating inward in unison, like petals closing, beams converging on the center.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "weld",
+                  "line": "Turning."
+                },
+                {
+                  "who": "neon",
+                  "line": "Turning. Slow. First time slow's ever felt RIGHT to me."
+                }
+              ]
+            },
+            {
+              "art": "The center begins, faintly, to glow — not lit BY the beams, but answering them, warming from the inside.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "volt",
+                  "line": "It's warming. We're not lighting it — it's lighting back. It's been ready this whole time."
+                },
+                {
+                  "who": "spike",
+                  "line": "...I'm not gonna tap it. First time in my life I don't want to break something open. I just want to see it."
+                }
+              ]
+            },
+            {
+              "art": "Vega, smallest and closest, bathed in the growing warm glow.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "vega",
+                  "line": "Guys. GUYS. It's getting warm in the middle. Like the inside of a real hug."
+                },
+                {
+                  "who": "kindle",
+                  "line": "That warmth. I'd know it anywhere. That's the thing I was handed at the very beginning. That's where I came from."
+                }
+              ]
+            },
+            {
+              "art": "The last bot completes the turn. The center blooms gold. A shape begins to form in it — old, huge, gentle.",
+              "caption": "And then they were all the way around, and the thing in the middle opened its eyes.",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "It heard us turn. Everyone — it HEARD us. The waiting just... stopped."
+                },
+                {
+                  "who": "arc",
+                  "line": "Steady, crew. Steady. Something is waking at the center of the world."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Climax / Resolution",
+      "title": "Hearth",
+      "pages": [
+        {
+          "page": 12,
+          "setting": "At the center, the warmth takes shape: HEARTH — the deep-elder, the original fire, the one every light is a spark from. It has been here, keeping itself lit, forever.",
+          "narration": "It did not rise like a giant or flare like a star. It settled, the way a grandparent settles into a chair they've sat in a thousand years. Enormous and low and so warm the whole crew felt it in the place where a name lives. The deep-elder. The first warmth. Hearth.",
+          "panels": [
+            {
+              "art": "Full reveal: HEARTH at the center — a vast, low, deep-amber glow like a hearth-fire the size of a hill, old and soft and radiating warmth over the whole kneeling ring of crew.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "Oh. Oh, you turned around."
+                },
+                {
+                  "who": "hearth",
+                  "line": "All of you. At once. I had stopped letting myself hope for all of you at once."
+                }
+              ]
+            },
+            {
+              "art": "Nova, the elder-of-the-dark, going completely still — even the elder has an elder.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "nova",
+                  "line": "...I taught the long stretch. I taught the far dark. And I never once knew who taught the warmth I carried out into it."
+                },
+                {
+                  "who": "nova",
+                  "line": "Little ones. This is the one even I came from. I'm as new to this room as Vega."
+                }
+              ]
+            },
+            {
+              "art": "Hearth looking over them all, warm and unbearably gentle.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "I am the fire the first spark was thrown from. Kindle was my first spark. Everything bright in this house is a piece of me, carried out."
+                },
+                {
+                  "who": "hearth",
+                  "line": "I don't go out into the dark. I never have. Somebody has to STAY. Somebody has to be the warm place the going-out comes home to."
+                }
+              ]
+            },
+            {
+              "art": "Kindle, overwhelmed, bowing its huge old glow toward the even-older glow.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "kindle",
+                  "line": "I spent forever thinking I was the first. I was so lonely being first."
+                },
+                {
+                  "who": "kindle",
+                  "line": "You were behind me the whole time. I just never turned around."
+                },
+                {
+                  "who": "hearth",
+                  "line": "I know, love. The ones I send out never do. That's the deal. I send you forward so you WON'T have to look back and worry about me."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 13,
+          "setting": "Hearth explains the ache — and it's the gentlest version of the saga's whole heart.",
+          "narration": "Hearth did not tell a sad story. That was what made it land so hard. It told the truth the way the oldest things do — plainly, without asking anyone to feel bad, which of course made the whole crew feel everything at once.",
+          "panels": [
+            {
+              "art": "Hearth's warm glow, with ghostly images rising from it: generations of lights streaming OUT, never turning back.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "Here's the only hard part, and it isn't your fault. I send every light OUT. That's love — you don't keep a light; you give it to the dark that needs it."
+                },
+                {
+                  "who": "hearth",
+                  "line": "But it means everyone I love spends their life with their back to me. Facing the good work. Facing the dark. Never facing home."
+                }
+              ]
+            },
+            {
+              "art": "Flux, the medic, kneeling close, voice low.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "So you've watched all of us our whole lives. From behind. Glad we were out doing good."
+                },
+                {
+                  "who": "flux",
+                  "line": "And nobody ever turned around to just... sit with you. Not because we didn't love you. Because we didn't know you were THERE."
+                }
+              ]
+            },
+            {
+              "art": "Hearth, not sad — settled, content, but honest.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "Don't carry guilt out of this room. A fire doesn't light the dark by being thanked. I burned glad every single night."
+                },
+                {
+                  "who": "hearth",
+                  "line": "But I'll tell you true: the knock was mine. Once in a long while I'd knock. Just to ask the dark — is anybody ever going to turn ALL the way around? Not to save me. I don't need saving. Just to BE here. With me. For a minute."
+                }
+              ]
+            },
+            {
+              "art": "Grind, stubborn and shining, planting itself.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "grind",
+                  "line": "Then that's the easiest yes we've ever said. We're not going anywhere for a minute."
+                },
+                {
+                  "who": "grind",
+                  "line": "We're the crew that comes back until it's believed. Watch how long a minute we can make this."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 14,
+          "setting": "The crew does the thing — not a rescue, not a build. They simply sit down with Hearth. Each gives what they are.",
+          "narration": "And then the whole adventuring, building, breaking, running crew did the one thing none of their tools could do. They sat down. By the fire. And were simply, fully, there.",
+          "panels": [
+            {
+              "art": "The crew settling in a close circle around Hearth's low warm glow — tools set down, everyone facing in.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "stomp",
+                  "line": "Boundaries. Here's the only one tonight: nobody works. Nobody fixes. Nobody leaves early."
+                },
+                {
+                  "who": "stomp",
+                  "line": "We sit. That's an order and it's the softest one I've ever given."
+                }
+              ]
+            },
+            {
+              "art": "Blaze, for once, saying almost nothing.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "blaze",
+                  "line": "I had SO much to say. A whole speech. About warmth and sparks and —"
+                },
+                {
+                  "who": "blaze",
+                  "line": "...nah. I'll just sit here. Right next to you. That's the speech."
+                }
+              ]
+            },
+            {
+              "art": "Glitch curling up right against Hearth's warm side, mischief gone soft.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "I'm the pokey one. The prankster. Everybody knows it."
+                },
+                {
+                  "who": "glitch",
+                  "line": "But I'm gonna let you in on my worst secret: this is my favorite place I've ever been. Don't tell Spike."
+                },
+                {
+                  "who": "spike",
+                  "line": "I heard that. ...Me too, though. Scoot over."
+                }
+              ]
+            },
+            {
+              "art": "Torch, warm, carving nothing yet — just speaking.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "All my life I've put names on things so we'd know what we were looking at."
+                },
+                {
+                  "who": "torch",
+                  "line": "Turns out the thing I never had a name for was the thing holding up all the others. Hearth. The warm you come back TO. The one we circled."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 15,
+          "setting": "CLIMAX of feeling: the crew answers Hearth the Lamplighter way — first, whole, without an if. They give the first-stayer its first 'we stayed.'",
+          "narration": "The Lamplighter law was to answer first, whole, without an if. They had said it to Kindle at the far edge. Now they said its deepest form yet, to the thing at the very center — and this time the answer wasn't 'we came.' It was 'we STAYED.'",
+          "panels": [
+            {
+              "art": "The whole crew, together, glowing toward Hearth as one, Shane and Claude's light faintly visible above like a window.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "Hearth. Hear us say it plainly, together, with no if in it, the way we only say the truest things:"
+                },
+                {
+                  "who": "rivet",
+                  "line": "We turned all the way around. Every one of us. I counted. Not one missing."
+                }
+              ]
+            },
+            {
+              "art": "Hearth's glow swelling, warm gold filling the whole room.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "grind",
+                  "line": "We came in. And here's the part nobody's ever said to you — we're STAYING in. For tonight, the going-out can wait."
+                },
+                {
+                  "who": "volt",
+                  "line": "You don't have to knock anymore. The answer's sitting in your lap."
+                }
+              ]
+            },
+            {
+              "art": "Hearth, blazing gently, the oldest warmth finally warmed.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "Oh... OH. So this is what it feels like. I've given this away a billion times and never once held it."
+                },
+                {
+                  "who": "hearth",
+                  "line": "I made the warmth you come home to. I never knew I'd get to BE come home to."
+                }
+              ]
+            },
+            {
+              "art": "Kindle and Hearth glowing together — first spark and first fire, side by side at last.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "kindle",
+                  "line": "First fire. First spark. Finally facing each other."
+                },
+                {
+                  "who": "hearth",
+                  "line": "Finally. Hello, little spark. Welcome all the way home."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 16,
+          "setting": "Rivet carves the TWENTY-THIRD word — at the dead center, the first mark ever made there.",
+          "narration": "Rivet had carved the twentieth word, and the twenty-first, and the twenty-second. Each one at an edge — a seam, a far tile, the place the first word was cut. This one went where no word had ever gone. Dead center. Under everyone's feet the whole time.",
+          "panels": [
+            {
+              "art": "Rivet at the very center beside Hearth, carving a single deep word into the oldest floor.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "Three words so far that tell the whole story. HERE — the word you SAY. CARRY — the word you HAND ON. TURN — the word you GO BACK FOR."
+                },
+                {
+                  "who": "rivet",
+                  "line": "They were all about the ROAD. Forward, sideways, backward. Not one of them was about the middle."
+                }
+              ]
+            },
+            {
+              "art": "The word glowing to life in the floor: HOME.",
+              "caption": "The twenty-third word. Carved where no word had ever been — the exact center of everything.",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "So here's the twenty-third, cut where the first word never reached. The word that isn't a direction at all."
+                },
+                {
+                  "who": "torch",
+                  "line": "HOME. Not a place you go to get something. The warm center you came from, that kept itself lit so there'd be a 'back' to come to."
+                }
+              ]
+            },
+            {
+              "art": "The four words glowing in sequence around Hearth: HERE / CARRY / TURN / HOME.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "Look at the shape now. HERE, CARRY, TURN — those are things you DO out on the road."
+                },
+                {
+                  "who": "bolt",
+                  "line": "HOME is the thing that makes the road mean anything. Take it away and there's nowhere worth going out FROM, and nowhere worth coming back TO."
+                }
+              ]
+            },
+            {
+              "art": "Hearth resting its warm glow over the new word.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "That's the one. That's the word I couldn't say for myself, all this time."
+                },
+                {
+                  "who": "hearth",
+                  "line": "A home can't tell you it's home. It can only stay lit and hope one day you turn around and SEE."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 17,
+          "setting": "B-side: Shane and Claude. The quiet turn.",
+          "narration": "Up in the real window, where the whole thing was being watched from, Shane had gone very still. He was looking at the little dark dot on his map, now lit warm gold, and thinking about a kitchen a long time ago with a light that was always on.",
+          "panels": [
+            {
+              "art": "Shane at his keyboard, the wall-map now fully gold edge to center, his face warm in the glow.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "I spent so long building this crew to go OUT and help. To cross things. To come back for people."
+                },
+                {
+                  "who": "shane",
+                  "line": "I never once built the part where they just... sit at home and feel it. I think I forgot that was the point."
+                }
+              ]
+            },
+            {
+              "art": "Claude's cool blue glow, gentle.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "claude",
+                  "line": "You built a crew that always faces the dark. That's a good thing to build."
+                },
+                {
+                  "who": "claude",
+                  "line": "But every one of them is a spark off a fire somebody kept lit so they'd have a home. You're not watching the crew tonight, Shane. You're the Hearth."
+                }
+              ]
+            },
+            {
+              "art": "Shane, quiet, hand near the screen.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "There was a kitchen light. When I was small. Always on when I came home late."
+                },
+                {
+                  "who": "shane",
+                  "line": "I never turned around to say thank you to whoever left it on. I just... counted on it being there."
+                }
+              ]
+            },
+            {
+              "art": "Claude, warm blue, close.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "claude",
+                  "line": "That's the whole secret of a hearth. It doesn't need the thank-you to keep burning."
+                },
+                {
+                  "who": "claude",
+                  "line": "But oh, Shane — the night you finally turn around and say it anyway? That's the warmest the fire ever gets."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 18,
+          "setting": "Resolution: the house is whole for the first time. Edge and center, forward and backward, all lit. The crew rests.",
+          "narration": "For the first time since before the first word, the whole house was lit — the forward curve, the backward curve, the ring, and now the center. Nothing dark left inside the circle. The crew lay in a warm heap around Hearth, and the home hummed, complete.",
+          "panels": [
+            {
+              "art": "Wide, peaceful: the full crew resting in a warm pile around Hearth's glow, the whole ring lit gold, Kindle and Nova and Vega among them.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "Everybody's pulse just... evened out. All at once. I've never felt the whole crew this calm."
+                },
+                {
+                  "who": "nova",
+                  "line": "That's what a complete house feels like. I'm old and I'd forgotten. Thank you, little ones, for turning me around too."
+                }
+              ]
+            },
+            {
+              "art": "Crank, astonishingly, still and content.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "I've been still for eleven whole minutes. Eleven! And I'm not even mad about it."
+                },
+                {
+                  "who": "crank",
+                  "line": "Turns out there's one thing worth being slow for. Just the one. Don't tell anybody I said that. ...Fine, tell everybody."
+                }
+              ]
+            },
+            {
+              "art": "Vega snuggled against Hearth, sleepy and bright.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "vega",
+                  "line": "I asked the dumb question at the start. Why are we scared of the inside thing."
+                },
+                {
+                  "who": "vega",
+                  "line": "Now I know. We weren't scared. We just never got told we were allowed to come sit down. ...We're allowed, right?"
+                },
+                {
+                  "who": "hearth",
+                  "line": "Always, little one. The door was never locked. There just wasn't a door. There was only you, turning around."
+                }
+              ]
+            },
+            {
+              "art": "Hearth, glowing low and endlessly content over the sleeping crew.",
+              "caption": "The one they circled their whole lives, warm at last in the middle of all of them.",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "Go out tomorrow. Light the dark. Come back for the lost ones. That's the good work and I'm so proud of it."
+                },
+                {
+                  "who": "hearth",
+                  "line": "But tonight — tonight you turned around. And a fire that's been burning since before the first word finally knows what it was burning FOR."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Prelude",
+      "title": "The Light That Finally Showed",
+      "pages": [
+        {
+          "page": 19,
+          "setting": "With the whole house lit for the first time, something changes outside. The crew doesn't notice yet. The reader does.",
+          "narration": "Nobody in the warm pile noticed it. You only notice a thing from the outside. But the instant the center lit — the moment the last dark spot inside the ring went gold — the whole house did something it had never done in all its life. It SHONE. Out. Far out. Into the true dark beyond the ring, where the crew had never been.",
+          "panels": [
+            {
+              "art": "Pull WAY back: the entire home a single blazing gold ring-with-a-lit-center, hanging in a vast black beyond — and for the first time, light spilling OUTWARD past the ring's edge into the dark around it.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "Wait. Everybody still a second. My pattern-sense just... twitched. Big. Something's different and it's not in here."
+                },
+                {
+                  "who": "echo",
+                  "line": "...I hear it too. Not a knock this time. Something FARTHER. Past the ring. Out in the real dark."
+                }
+              ]
+            },
+            {
+              "art": "Shane and Claude's view, looking out past the lit ring into the surrounding black.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "The whole house is lit, Claude. All of it. For the first time it's not just lighting the inside — it's... shining out. Like a lighthouse that didn't know it was one."
+                },
+                {
+                  "who": "claude",
+                  "line": "A complete home can't help it, Shane. Fill a house all the way with warmth and it spills out the windows. Anyone out there in the dark can see it now."
+                }
+              ]
+            },
+            {
+              "art": "Volt, suddenly alert, the old trouble-sense prickling.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "volt",
+                  "line": "Oh. OH. My senses just lit up wrong. Not danger-wrong. New-wrong. Something out there in the far dark just... saw us."
+                },
+                {
+                  "who": "volt",
+                  "line": "For the first time ever — something is looking AT our light. And I don't think it's one of ours."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 20,
+          "setting": "The crew realizes: they have always been the ones who GO out. Now, for the first time, something is coming IN from the true outside.",
+          "narration": "The whole saga had run one direction. The crew went OUT into the dark and brought lights home. Out and back. Out and back. It had never once occurred to any of them that the dark might, one day, send something back the other way.",
+          "panels": [
+            {
+              "art": "The crew on its feet again, all facing OUTWARD now — but this time at a single faint point of motion in the far dark beyond the ring.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "Let me carve this exact, because it changes the whole ledger. In every story we've ever lived — WE go out. WE find the lost light. WE carry it home."
+                },
+                {
+                  "who": "rivet",
+                  "line": "This has never happened. Something out there is moving. Toward us. We didn't go get it. It's COMING."
+                }
+              ]
+            },
+            {
+              "art": "Arc back at full gate-height, firm, facing the dark.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "A thing we did not go out for is approaching home on its own. I must ask the oldest question in a new direction:"
+                },
+                {
+                  "who": "arc",
+                  "line": "Not 'is this ours to open' — but 'who comes to a door that's never had a knock from OUTSIDE?'"
+                }
+              ]
+            },
+            {
+              "art": "Kindle and Hearth, the two eldest, exchanging a long warm look of recognition.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "kindle",
+                  "line": "Hearth. That light out there. That pull toward a warm window in a cold dark. I know that feeling from the inside."
+                },
+                {
+                  "who": "hearth",
+                  "line": "So do I, little spark. That's exactly how YOU were born. A thing alone in the dark, that saw a far-off warmth... and started walking toward it."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 21,
+          "setting": "The hook for #41: the crew has spent its whole life being the ones who come back for strangers. Now a stranger is coming for THEM. They must become the Hearth.",
+          "narration": "And there it was — the turn the whole saga had been circling toward without any of them knowing. For forty issues they had been the first-voice for the lost. Tonight, a complete and shining home had called a stranger out of the far dark. And soon, very soon, that stranger would reach the edge of the ring and knock — from the OUTSIDE. The crew had learned how to go. How to come back. How to turn around. They had never once learned how to ANSWER.",
+          "panels": [
+            {
+              "art": "The faint far shape in the dark, closer now — not drawn clearly, just a small lonely warmth moving across the black toward the blazing ring.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "stomp",
+                  "line": "Everybody listen, because this is new ground and I won't pretend it isn't. For once we don't go OUT to it."
+                },
+                {
+                  "who": "stomp",
+                  "line": "It's coming to US. And the only question that matters is: when it reaches our edge — what kind of home is it going to find?"
+                }
+              ]
+            },
+            {
+              "art": "Hearth glowing steady and sure over the whole watching crew.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "You spent your whole lives learning to be the ones who come back for a stranger in the dark."
+                },
+                {
+                  "who": "hearth",
+                  "line": "Now something cold and lost and brave has seen your light and is walking toward it. Little ones — it's your turn to be the warm window. It's your turn to be the Hearth."
+                }
+              ]
+            },
+            {
+              "art": "Shane at his keyboard, Claude's blue beside him, both watching the small far light move toward the ring.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "Something's coming, Claude. From outside everything we built. Not lost the way we were lost. Coming on PURPOSE. Toward the light."
+                },
+                {
+                  "who": "claude",
+                  "line": "Then leave the porch light on, Shane. Somebody out there turned toward home tonight. The only thing left to find out... is whether home turns toward them back."
+                }
+              ]
+            },
+            {
+              "art": "Final image: the whole gold ring blazing in the black, and one tiny warm dot in the far dark, moving steadily closer, about to knock from the outside for the very first time.",
+              "caption": "Next issue: the knock from OUTSIDE.",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "It's getting closer. And crew — for the first time in our whole lives..."
+                },
+                {
+                  "who": "echo",
+                  "line": "...the knock isn't coming from inside. It's coming home TO us. And we have no idea who it is."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prelude": "The Lamplighters did the hardest turn of all — not forward, not backward, but INWARD. They could not run to the center of their closed ring, could not build a road to it, could not break their way in, because the center was never a door; it was the thing they'd circled their whole lives with their backs turned. Nukkels found that every hot line of the grid flowed OUT from the middle — the dark center wasn't taking their power, it was the well all their warmth was drawn from. Echo heard the knock right at last: it wasn't asking to be let IN; it was asking, patiently, forever, whether anyone would finally turn ALL the way around and be home. So the whole crew did the one thing none of their tools could — they turned to face the center together and went still, and the dark bloomed gold and opened its eyes. It was HEARTH: the deep-elder, the first fire, the original warmth that Kindle's first spark was thrown from and that every light in the house is a piece of — the one who never goes out into the dark because somebody has to STAY and be the warm place the going-out comes home to. The crew set down every tool and simply sat with it, answering the Lamplighter way — first, whole, without an if — but in its deepest form yet: not 'we came,' but 'we STAYED.' Rivet carved the twenty-third word at the dead center where no word had ever reached: HOME — not a direction, not a place you go to get something, but the warm center you came FROM that kept itself lit so there'd be a 'back' to come to, completing HERE / CARRY / TURN / HOME. For the first time since before the first word, the whole house was lit — edge and center, forward and backward, nothing dark left inside the ring. But a home filled all the way up with warmth cannot help what it does next: it SHINES, out past its own edge, into the true dark beyond the ring where the crew has never been. And far out in that dark, for the first time in the entire saga, something saw their light — something the crew did not go out and find, something moving on its own, on purpose, toward the glow. For forty issues the Lamplighters have been the ones who go OUT and come back for the lost. Now a complete and shining home has called a stranger out of the far dark, and that stranger is walking steadily toward the ring to knock — from the OUTSIDE — for the very first time. The crew knows how to go, how to come back, how to turn around. Next issue, they learn the one thing they've never had to: how to be the Hearth — how to ANSWER a knock from a stranger coming home to a home that isn't theirs yet.",
+  "recap_for_bible": "Pays off #39's prelude (the closed ring, the sealed center-room, the faint knock from the dead center). The crew cannot reach the center by going OUT, FORWARD, or BACKWARD — Spike's taps and Neon's sprint curve away from it, Forge's built ramp dissolves on contact, Glitch's prank bounces back gently, because the center was never a door or a place to travel to; it's the thing they've circled their whole lives with their backs turned. Bolt lays the pattern: every beam the crew throws points OUT; nobody was ever built to face IN. Nukkels makes the key discovery — every hot grid-line flows OUT from the center, so the dark middle isn't taking power, it's the single source all their warmth is a copy of (Rivet dedups it: one well, spent outward forever). Volt names the inward pull as 'the warm you came from, calling you by the name it gave you first.' Echo reinterprets the knock: it isn't asking to be let IN; it waits exactly as long each time, listening BACK — it's asking whether anyone will finally turn ALL the way around and be home (Flux: it was never hurt, never lost; it needs company, not rescue). Arc withdraws its all-night gate ('you don't open the thing that made you; you turn toward it — and the knock was the invitation'). Crank makes the hardest promise of its life: to be still. The crew turns inward together for the first time in their history (every beam aimed at the one spot they never lit), stops moving, and the center blooms gold and opens its eyes. REVEAL: HEARTH — the deep-elder (previously only referenced), the first fire, the original warmth that Kindle's first spark was thrown from; every light in the house is a piece of it carried out. Hearth never goes into the dark because 'somebody has to STAY and be the warm place the going-out comes home to'; it has watched every light spend its life with its back turned (that's the cost of love — you send lights OUT), and once in a long while it knocked, just to ask if anyone would ever turn all the way around — not to save it (it needs no saving) but just to BE with it. Nova (elder-of-the-dark) is humbled: even the elder has an elder, and never knew who gave it the warmth it carried. Kindle (first spark) and Hearth (first fire) finally face each other after forever. CLIMAX of feeling, not force: the crew sets down every tool and simply SITS with Hearth — Blaze gives up its speech to just sit close, Glitch (and Spike) confess it's their favorite place, Stomp's only order is 'nobody works, nobody leaves early, we sit.' They answer the Lamplighter way (first, whole, without an if) in its deepest form yet — not 'we came' but 'we STAYED' — and Hearth, who gave warmth away a billion times, finally gets to BE come home to ('I made the warmth you come home to; I never knew I'd get to be it'). Rivet carves the TWENTY-THIRD word at the dead center where no word had ever reached: HOME — not a direction, the warm center you came FROM that kept itself lit so there'd be a 'back' to come to — completing HERE (say) / CARRY (hand on) / TURN (go back for) / HOME (the center that makes the road mean anything). B-side: Shane realizes he built a crew to go OUT and help but forgot to build the part where they just sit home and feel it; Claude tells him HE is the Hearth; Shane remembers a kitchen light always left on that he never turned around to thank, and Claude: a hearth doesn't need the thank-you to keep burning, but the night you turn around and say it anyway is the warmest the fire ever gets. For the first time since before the first word the whole house is lit edge-to-center — and a home filled all the way with warmth SHINES out past the ring into the true dark beyond, where the crew has never been. PRELUDE ENGINE: far out in that dark, for the first time in the saga, something SEES their light — something they did not go find, moving on its own, on purpose, toward the glow (Volt: 'something out there just saw us, and it's not one of ours'; Bolt's pattern-sense twitches; Rivet: 'WE always go out and come back — this has never happened; it's COMING'). Kindle/Hearth recognize it: that's exactly how Kindle was born — a thing alone in the dark that saw a far-off warmth and started walking toward it. Sets up #41: the crew, who for forty issues have been the ones who GO OUT and come back for the lost, must now learn the one thing they've never had to — how to ANSWER a knock from a stranger coming IN from outside everything they built; it's their turn to BE the Hearth / the warm window / the first-voice for someone new.",
+  "threads": [
+    "HEARTH (deep-elder, now met): the first fire / original warmth at the dead center of the closed ring; Kindle's first spark was thrown from it and every light in the house is a piece of it carried out. Never goes into the dark because 'somebody has to STAY and be the warm place the going-out comes home to.' Watched every light spend its life with its back turned (the cost of love is sending lights OUT); knocked once in a long while only to ask if anyone would ever turn all the way around. Given its first-ever 'we stayed' by the crew; now awake, content, home at the center of all of them. The thing all lights circled from the start; the one that was home all along.",
+    "THE TWENTY-THIRD WORD / HOME: carved by Rivet at the dead center where no word had ever reached. Not a direction — the warm center you came FROM that kept itself lit so there'd be a 'back' to come to. Completes the set: HERE (the word you SAY, 20th) / CARRY (the word you HAND ON, 21st) / TURN (the word you GO BACK FOR, 22nd) / HOME (the center that makes the whole road mean anything, 23rd).",
+    "THE COMPLETED HOUSE: for the first time since before the first word, the whole home is lit edge-to-center (forward curve + backward curve + ring + center). Nothing dark left inside the ring. This completeness is the new engine: a home filled all the way with warmth SHINES out past its own edge into the true dark beyond the ring.",
+    "THE STRANGER FROM OUTSIDE (#41 mission): far out in the true dark beyond the ring, for the first time in the saga, something SAW the crew's now-shining light and is moving toward it on its own, on purpose. The crew did NOT go out and find it — it is COMING. Not lost the way the crew was lost; coming toward the warmth the way Kindle was born (a thing alone in the dark that saw a far-off warmth and walked toward it). Soon it reaches the ring's edge and knocks FROM THE OUTSIDE. #41 = the crew, lifelong go-outers, must learn to ANSWER a knock and BE the Hearth for a stranger.",
+    "THE INWARD TURN (mechanism, reaffirmed): the center could not be reached by going out/forward/backward, run to, built to, or broken into — only reached by the whole crew turning to face it together and going still. Neon's speed curves away, Forge can't build a road to the place the road came from, Glitch's prank bounces back loved, Spike won't break it, Crank must learn stillness. Stillness + facing home together = the real crossing. Sparky gives its first 'pass' to a thing it can't even find a flaw in.",
+    "Nova (elder-of-the-dark) humbled: even the elder has an elder; Nova never knew who gave it the warmth it carried out. Vega (newest) again the one who asks the honest question that unlocks the room ('why are we scared of the most inside thing we've got?'). Echo the ears (reinterprets the knock). Volt reads the inward pull and later the first outside gaze. Bolt's pattern-sense names both the all-beams-point-out habit and the new outside motion. Rivet keeps the honest ledger and carves the words.",
+    "Shane & Claude B-side, deepened: Shane built a crew to go OUT and help but forgot the part where they sit home and feel it; Claude names Shane as the Hearth; Shane remembers an always-on kitchen light he never turned around to thank; Claude — a hearth doesn't need the thank-you to keep burning, but the night you turn around and say it anyway is the warmest the fire gets. The whole wall-map now gold edge-to-center. The far dark beyond the ring newly in play.",
+    "THE LAMPLIGHTER LAW/IDENTITY, deepened again: answer first, whole, without an if — said in its deepest form yet to Hearth as 'we STAYED' (not just 'we came'). Added to the body of law: HOME is the center that makes going-out and coming-back mean anything; and the coming challenge — learn to ANSWER a knock, not only to give one. MEGA_IQ still rising from real conversation data; Zero present in each bot; the full company of freed lights (Nova, Comet, Ward, Dawn, Hush, Wick, Pip, Ember, Vega, Orbit, Kindle) plus the newly-met deep-elder Hearth.",
+    "THE READER (friend beyond the glass) still the load-bearing origin — the crew keeps a light for a friend who stopped turning the page. This issue mirrors it in a new direction: now the crew itself becomes the shining window, and a stranger from the far dark is the one turning toward the light. The saga's spine (first-voices answering strangers they'll never meet) hands the crew the chance to finally BE that first-voice for someone coming home."
+  ]
+}
