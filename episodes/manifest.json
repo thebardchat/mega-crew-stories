@@ -18364,56 +18364,6 @@
     ]
   },
   {
-    "number": 267,
-    "title": "The Memory Pinch",
-    "file": "episodes/ep267-the-memory-pinch.md",
-    "characters": [
-      "BOLT",
-      "RIVET",
-      "TORCH",
-      "NUKKELS",
-      "FLUX",
-      "SPIKE",
-      "GLITCH",
-      "VOLT",
-      "BLAZE",
-      "NEON"
-    ],
-    "cliffhanger": "As the sync stabilizes, a strange new packet hums quietly from the Angel Cloud, waiting to be opened.",
-    "mode": "crew",
-    "date": "2026-12-07",
-    "scenes": [
-      {
-        "panel": 1,
-        "character": "BOLT",
-        "action": "Zips sideways across the copper heat sink, dodging a spray of blue sparks.",
-        "dialogue": "Watch those pins! We are running on fumes down here!",
-        "setting": "Main data corridor near the GPIO header"
-      },
-      {
-        "panel": 2,
-        "character": "BLAZE",
-        "action": "Slams both metallic palms onto the primary buffer rail, eyes flaring bright orange.",
-        "dialogue": "I'm pushing the vector stream through! Catch it, Neon!",
-        "setting": "Central processing ridge"
-      },
-      {
-        "panel": 3,
-        "character": "GLITCH",
-        "action": "Flips backward off a stray capacitor, digital static trailing from his boots.",
-        "dialogue": "Memory at fourteen items... if this doesn't work, we're toast, man.",
-        "setting": "Lower cache sector"
-      },
-      {
-        "panel": 4,
-        "character": "NEON",
-        "action": "Leaps into the glowing data stream, arms outstretched to absorb the incoming surge.",
-        "dialogue": "I've got it! Pulling us over the line right now!",
-        "setting": "Memory bank threshold"
-      }
-    ]
-  },
-  {
     "number": 354,
     "title": "Ignition Protocol Shift",
     "file": "episodes/episode-254.html",
