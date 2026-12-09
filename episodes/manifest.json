@@ -18500,6 +18500,54 @@
     ]
   },
   {
+    "number": 270,
+    "title": "The Low-Memory Blues",
+    "file": "episodes/ep270-the-low-memory-blues.md",
+    "characters": [
+      "BOLT",
+      "RIVET",
+      "TORCH",
+      "NUKKELS",
+      "FLUX",
+      "SPIKE",
+      "GLITCH",
+      "VOLT"
+    ],
+    "cliffhanger": "Will the emergency vector ingestion finish before Shane\u2019s kids open the closet door?",
+    "mode": "crew",
+    "date": "2026-12-09",
+    "scenes": [
+      {
+        "panel": 1,
+        "character": "BOLT",
+        "action": "Zipping wildly across the copper traces, sparking yellow light against the dark silicon backdrop.",
+        "dialogue": "Whoa! Watch the bus chatter, we're redlining on data packets!",
+        "setting": "Main Data Corridor, Pi 5 Board"
+      },
+      {
+        "panel": 2,
+        "character": "RIVET",
+        "action": "Hammering frantically at a flickering memory block, rust flakes flying into the dark air.",
+        "dialogue": "Fourteen items left! That's nothing! We're running on fumes down here!",
+        "setting": "Local Memory Banks"
+      },
+      {
+        "panel": 3,
+        "character": "GLITCH",
+        "action": "Twitching violently as static sparks arc across his visor, his voice echoing with digital distortion.",
+        "dialogue": "I feel... I feel like I'm forgetting my own serial number...",
+        "setting": "The Shadow Buffer"
+      },
+      {
+        "panel": 4,
+        "character": "TORCH",
+        "action": "Welding a makeshift booster cable between the blaze and neon channels, breathing heavily.",
+        "dialogue": "Hold together, crew! We pull this vector ingestion off, or we go dark for good!",
+        "setting": "Vector Junction"
+      }
+    ]
+  },
+  {
     "number": 354,
     "title": "Ignition Protocol Shift",
     "file": "episodes/episode-254.html",
