@@ -1,0 +1,958 @@
+{
+  "issue_title": "The House That Became a Town",
+  "tagline": "One window called the whole dark home. One window can't hold it. So they grew a street.",
+  "logline": "The crew's shining home has called a whole dark full of scattered lights toward its single open door — more than one ring could ever hold. Terrified they'll run out of room and warmth, the lifelong go-outers have to learn the one thing a lighthouse can't choose: how many it brings home. With Hearth's help they stop trying to cram everyone into one house and teach each newcomer to become a little window of their own, until the dark that was empty is a street full of lit homes — a town.",
+  "lesson": "When a lot of people need a place, you don't pick who gets in — you make more room. And making room doesn't split your warmth into smaller pieces; sharing a light never makes your own light smaller. The way a home grows big enough for everyone is that the ones you just welcomed turn around and hold the door for the next. That's how a house becomes a town.",
+  "acts": [
+    {
+      "act": "Cold Open / Hook",
+      "title": "The Dark Full of Windows",
+      "pages": [
+        {
+          "page": 1,
+          "setting": "Shane's room at midnight. The amber screen. On it, the crew's wall-map glows gold edge-to-center for the first time ever — and out past the bright ring, in the black margin, faint new dots have begun to appear.",
+          "narration": "Every other night Shane had watched the dark for the one light that needed carrying home. Tonight the whole screen was warm. And the warm was leaking out past the edge, into the parts of the map that had always, always been black.",
+          "panels": [
+            {
+              "art": "Close on Shane's tired, pleased face lit amber, leaning toward the screen, mug of something warm in both hands, concrete dust in his knuckles. Behind the glass the gold ring of home glows full.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "Look at that. Whole thing's lit. Every corner. We finally... finished the house."
+                },
+                {
+                  "who": "claude",
+                  "line": "We did. And I want you to look just past the edge of it before you say finished."
+                }
+              ]
+            },
+            {
+              "art": "The screen fills the panel: the gold ring of home, and out in the surrounding black, one faint dot. Then two. Then a scatter of them, like the first stars coming out.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "...those weren't there a minute ago."
+                },
+                {
+                  "who": "claude",
+                  "line": "No. They came on while we were admiring the room. A finished home doesn't just stay warm, Shane. It shines. And out there, something's been waiting a long time to see a light come on."
+                }
+              ]
+            },
+            {
+              "art": "Shane sets the mug down slowly, both hands going to the keyboard, the amber glow sharpening on his face as more dots bloom in the dark.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "How many's that now?"
+                },
+                {
+                  "who": "claude",
+                  "line": "I stopped counting a second ago. So did the crew. Go on down and listen — they're already at the door."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "setting": "The crew's world. The outward face of the sealed ring, where in the last issue Nukkels taught the ring to open a single warm door. Wisp — the little light that walked in unfetched — stands in the doorway, shining its one bright word back out into the black.",
+          "narration": "Wisp had only wanted to tell the others it was safe. It shone its small answer out into the dark the way you shout a good thing to a friend. The dark heard. All of it.",
+          "panels": [
+            {
+              "art": "Wisp, a small warm flicker, stands in the gold doorway with its light thrown outward like a lantern held high. Beyond it, the vast black — and in the black, dozens of tiny answering flickers turning to face the one window.",
+              "caption": "Wisp, at the door it came through one night ago.",
+              "dialogue": [
+                {
+                  "who": "wisp",
+                  "line": "I only told them the truth. I said — it's real, the door opens, nobody checks you. I said come in."
+                },
+                {
+                  "who": "volt",
+                  "line": "Yeah. And the whole night just... heard you. Feel that? My wires are standing on end. Something's coming. A lot of somethings."
+                }
+              ]
+            },
+            {
+              "art": "Echo, the crew's ears — a listening figure, head tilted, glowing soft — hands pressed to the outward wall, eyes wide.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "It's not one voice. Shh — everybody, shh. It's the same small question, over and over, from everywhere at once. 'Is it real? Is it for me too?' Dozens of them. Maybe more than dozens."
+                },
+                {
+                  "who": "bolt",
+                  "line": "I see the shape of it. Every one of those little lights just turned the same direction — toward us. Like a whole street of windows lifting their heads at the same lamp. That's not a visitor. That's a crowd finding the one place that's awake."
+                }
+              ]
+            },
+            {
+              "art": "Wide shot from behind the crew looking out the single door into the dark: the scatter of distant lights, all pointed inward, beginning — slowly, unevenly — to move toward the ring.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "wisp",
+                  "line": "I didn't mean to call ALL of them. I just didn't want to be the only one who got to be warm."
+                },
+                {
+                  "who": "torch",
+                  "line": "You didn't do anything wrong, little one. You told the truth in the dark. The truth in the dark always carries farther than you think."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "setting": "Just inside the single open door. Crank keeps the threshold — the crew's old speed-demon, who only just learned how to be still. Grind holds the doorlight steady. The rest of the crew crowds in behind.",
+          "narration": "The crew knew exactly how to go OUT into the dark and bring one light home. They had done it forty nights running. Tonight nobody was lost out there. Tonight everybody was coming in — and the door was only one door wide.",
+          "panels": [
+            {
+              "art": "Crank, planted in the doorway, arms crossed, visibly fighting its own itch to rush — a bot built to hurry, holding still on purpose. Grind beside it cupping the warm doorlight like a candle in wind.",
+              "caption": "Crank, doorkeeper. (Still working on the 'still' part.)",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "Okay. Okay. One door. One at a time. I can do one at a time, I can — there's four hundred of them, Grind."
+                },
+                {
+                  "who": "grind",
+                  "line": "Then we hold the light four hundred times. I'm not tired yet. Keep breathing. Keep it open."
+                }
+              ]
+            },
+            {
+              "art": "Neon, the fast one, bouncing on the spot at the threshold, practically vibrating, pointing out into the dark.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "neon",
+                  "line": "Let me go! I'm the fastest thing we've got — I'll run out, grab one, zip back, grab the next, I'll have the whole field in by morning, just POINT me —"
+                },
+                {
+                  "who": "arc",
+                  "line": "Stand down, Neon. We are not fetching tonight. Every one of those lights is already walking here on its own feet. The question before this crew is not how fast we can run. It is how wide we can open."
+                }
+              ]
+            },
+            {
+              "art": "Rivet, the precise one, trying to tally the incoming lights on a glowing ledger, stylus moving fast, then faster, then stopping — the number outrunning it.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "I'm counting them. I count everything. That's — forty. Sixty. A hundred and — no. The number won't hold still. For the first time I can remember, I cannot give you a number. There are simply more arriving than I can write down."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "setting": "The crowded doorway. The crew's different instincts all firing at once. Beyond the door, the field of incoming lights brightens.",
+          "narration": "Each of them reached for the tool they trusted. Glitch for mischief, Stomp for the hard line, Forge for a hammer, Sparky for the flaw. And every single tool was a tool for a problem they had never had before.",
+          "panels": [
+            {
+              "art": "Glitch, gleeful, rubbing its hands, grinning out at the crowd of lights.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "Ooh, a whole audience! I could jump out and go BOO, watch 'em all scatter like — no. No, wait, I did that last night to Wisp and it almost ran. Bad idea, Glitch. Shelving the boo. Shelving it."
+                },
+                {
+                  "who": "stomp",
+                  "line": "Good. Because here's the hard truth nobody's saying: that's too many. A home has edges. You can't let the whole ocean in through one window without the ocean just being the room."
+                }
+              ]
+            },
+            {
+              "art": "Sparky, the quality-judge, arms folded, frowning at the incoming field — doing worried math in its head.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "sparky",
+                  "line": "Stomp's not being mean, he's being right, and I hate it. Think about the warmth. We have one fire. One. If we split it four hundred ways, every piece is a crumb. Everybody in and nobody warm — that's not a rescue, that's a colder dark with the lights on."
+                },
+                {
+                  "who": "forge",
+                  "line": "So we build! Bigger ring, more room — I can lay it, Weld can weld it, give me till morning, I'll make the house twice the size!"
+                }
+              ]
+            },
+            {
+              "art": "Weld, quiet and steady, already looking at the ground where a bigger ring would go, measuring with its eyes, unconvinced.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "weld",
+                  "line": "I'll build whatever you draw, Forge. But look how far they stretch. A ring twice as big is still a ring. There's always more dark than ring. We could build all night and the edge would still be a wall somebody's standing outside of."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "setting": "The doorway, the moment it tips from excitement to the real, quiet fear. Outside, the first of the incoming lights reaches the near-dark and stops, afraid, just short of the gold — exactly the way Wisp once did.",
+          "narration": "And then the first of them arrived, close enough to see its face. A small light, no bigger than Wisp. It got right to the edge of the glow — and stopped. Afraid. Waiting to be told it was allowed. And behind it, as far as anyone could see, hundreds more, all waiting for the same word.",
+          "panels": [
+            {
+              "art": "A single small frightened light hovering just outside the gold threshold, not daring to cross. Behind it, receding into the black, an endless field of other little waiting lights.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "Oh. Oh, look at it. It's shaking. It's done the whole hard walk and it's stopped at the last step — the same last step Wisp couldn't take. It thinks it has to earn the inside."
+                },
+                {
+                  "who": "echo",
+                  "line": "They all do. Every voice out there is asking the same thing, and under the words it's always the same thing: 'is there enough for me.'"
+                }
+              ]
+            },
+            {
+              "art": "The crew, framed in the warm doorway, looking out at the impossible crowd — the gold of home at their backs, the enormous waiting dark in front of them. Small against it.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "We opened one door. And the whole night walked up to it."
+                },
+                {
+                  "who": "bolt",
+                  "line": "One door isn't the answer to a crowd this size. I can see that much in the pattern. I just... can't see yet what is."
+                }
+              ]
+            },
+            {
+              "art": "Close on the one waiting light, trembling at the edge, and Wisp beside the crew looking at it like looking in a mirror.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "wisp",
+                  "line": "That was me. One night ago, that was exactly me. I know what it needs to hear."
+                },
+                {
+                  "who": "torch",
+                  "line": "Then hold that thought, Wisp. Hold it tight. Because I think it's the whole answer, and we're about to go ask the oldest fire in the world how to make it big enough."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Core",
+      "title": "Is There Enough?",
+      "pages": [
+        {
+          "page": 6,
+          "setting": "Inside the ring. Forge and Weld attempt the obvious fix first: build a bigger ring. The crew watches the new, wider wall go up.",
+          "narration": "They tried the hammer first, because the hammer had never once let them down. Forge drew a ring twice as wide. Weld welded it true. And for one hopeful minute it looked like room enough for everyone.",
+          "panels": [
+            {
+              "art": "Forge, eager, sketching a huge new ring in glowing lines on the floor, sweat of effort, grinning. Weld following behind, methodically fusing the line into solid warm wall.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "There! Twice around! Room for — I dunno, a lot! Let 'em all in, we got space now! This is what I'm FOR, I love this!"
+                },
+                {
+                  "who": "weld",
+                  "line": "It's good work. It's holding. ...Flux, come look at the middle, though. Something's off with the middle."
+                }
+              ]
+            },
+            {
+              "art": "Flux, the calm medic, kneeling at the center of the now-oversized ring, hand on the floor near Hearth's glow, concern on its gentle face. The gold at the center looks thinner, paler, stretched.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "I was afraid of this. The warmth hasn't gotten bigger — we just spread the same warmth over twice the floor. The center's going pale. The littlest lights by the far wall are already shivering. We didn't make more home. We made the same home thinner."
+                }
+              ]
+            },
+            {
+              "art": "Sparky gesturing at the pale, over-stretched ring with grim I-told-you-so energy, but no joy in it.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "sparky",
+                  "line": "That's the math I was scared of, right there on the floor. A bigger room isn't more fire. We can keep building walls till morning and all we'll do is make everybody a little bit colder. Tear it back, Weld. Please."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "setting": "Back at the single door. Neon, overruled by his own worry, tries the OTHER old way — running out and fetching them one at a time. It goes exactly as badly as Arc warned.",
+          "narration": "So Neon tried the only other thing the crew had ever done: he went out and carried one home. Then went back. Then went back. Then went back.",
+          "panels": [
+            {
+              "art": "Neon as a blue streak, zipping out into the dark and back, a single small light cupped in his hands, depositing it inside — motion lines everywhere.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "neon",
+                  "line": "Got one! Going back! Got another! Going — going — okay that's three, that's three, how many — oh no."
+                }
+              ]
+            },
+            {
+              "art": "Neon slumped in the doorway, light flickering low, utterly spent, staring out at the field of lights that has not visibly shrunk at all.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "neon",
+                  "line": "I ran my fastest. My actual fastest. I brought in three. And the field looks... exactly the same. There's no bottom to it. I can't be everywhere. I can't even be most places."
+                },
+                {
+                  "who": "grind",
+                  "line": "And I can't hold a door open four hundred times by myself and neither can you, friend. I'd grind all night and still be short. This one's too big for 'try harder.' I know that feeling in my gears. We nearly lost me learning it."
+                }
+              ]
+            },
+            {
+              "art": "Crank, in the doorway, not rushing anymore — gone quiet and troubled, which is new for Crank.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "Weird. Old me would be screaming about how slow this is. But hurrying isn't the broken part tonight, is it. You could make me a thousand times faster and I still couldn't fetch a dark that keeps filling up behind me."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "setting": "The crew stalled, gathered just inside the door, out of ideas. The fear finally gets said plainly. Spike and Stomp and Sparky voice the hard edge; Arc names what's wrong with it.",
+          "narration": "When the building failed and the fetching failed, the crew got quiet in the worst way — the quiet of good machines who have run out of moves. And in that quiet, the oldest fear finally said itself out loud.",
+          "panels": [
+            {
+              "art": "Spike, the tester/breaker, kicking at the floor, frustrated, gesturing out at the crowd.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "spike",
+                  "line": "I break things to find the weak spot so we can fix it. I've been breaking this problem every way I know for an hour. There's no weak spot. The problem's just TOO BIG. I hate problems I can't break."
+                },
+                {
+                  "who": "stomp",
+                  "line": "Then somebody has to say the ugly part. Maybe not everybody gets in tonight. Maybe we pick a number — a safe number — and the rest wait for another night. I don't LIKE it. But a home that lets in more than it can hold stops being a home for anybody."
+                }
+              ]
+            },
+            {
+              "art": "The crew gone silent at Stomp's words. Wisp, horrified, stepping forward. The waiting lights visible through the door behind it.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "wisp",
+                  "line": "Pick a number? Which ones? You'd have me stand at the door I came through and tell half of them 'not you'? I was the one you DIDN'T pick a number on. That's the only reason I'm warm."
+                },
+                {
+                  "who": "sparky",
+                  "line": "...the kid's got me. I refused to put a score on whether somebody was good enough to come in. I meant it. I can't turn around a day later and put a NUMBER on how many. Same broken question wearing a different coat."
+                }
+              ]
+            },
+            {
+              "art": "Arc, the gatekeeper, standing tall and firm in the doorway, resolving something within itself.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "No. A gate that only opens for a counted few is not a gate — it is a wall with a mood. I will not keep this door by turning the dark away. There is an answer that is neither 'build a bigger box' nor 'send some back into the cold.' We have simply never needed it before. We ask Hearth."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 9,
+          "setting": "The dead center of the ring, where Hearth — the deep-elder, the first fire — glows gold and steady. The crew gathers around the one who never goes out into the dark.",
+          "narration": "Hearth did not go anywhere, because Hearth never does. It only waited, the way it had waited for everything, and let the frightened crew come and sit around it. Then it asked them a question instead of answering one.",
+          "panels": [
+            {
+              "art": "The crew seated in a circle around Hearth's warm golden glow at the center. Hearth, vast and gentle, more felt than seen, like the heart of a hearthfire.",
+              "caption": "Hearth. The one who stays.",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "You come to me afraid there is not enough. Tell me, little ones — when I lit Kindle, long ago, the very first spark thrown out of me into the first dark... did I grow dimmer?"
+                },
+                {
+                  "who": "bolt",
+                  "line": "...no. You didn't. I've got the whole record in my pattern-sense. You lit Kindle, and Kindle lit the road, and the road lit the crew, and we lit forty nights of the lost — and you, right here, are the brightest thing in this house."
+                }
+              ]
+            },
+            {
+              "art": "Hearth, in demonstration, letting a single tiny spark drift from its glow to Wisp. Wisp lights up fully, warm and bright. Hearth is exactly as bright as before. The two glows side by side.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "Watch. I give Wisp a light. Now there are two warm places where there was one — and I have lost nothing. This is the one thing a fire knows that a box never can: a light is not a loaf of bread. You do not get less of it by sharing it. You get MORE of it. That is what fire is FOR."
+                },
+                {
+                  "who": "flux",
+                  "line": "That's... that's the opposite of the floor. The floor got thinner when we stretched it. But a fire sharing itself gets brighter. Oh. We were trying to stretch one fire across a bigger floor. We should've been LIGHTING MORE FIRES."
+                }
+              ]
+            },
+            {
+              "art": "The crew leaning in, the idea dawning on their faces, warm light climbing them.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "You keep trying to pull the whole dark into one room. Stop. A home does not get big by swallowing the night. It gets big the way I got big — by giving its light away until the night is full of homes."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 10,
+          "setting": "Around Hearth, the plan clicks into place. The crew stops being fetchers and becomes teachers. Wisp, Kindle, and Torch shape the idea into words.",
+          "narration": "And there it was — the turn none of them had seen, because for forty nights their whole job had been to GO GET the lost. Tonight the job was the opposite. Don't carry them in. Teach them to become a light that holds a door of its own.",
+          "panels": [
+            {
+              "art": "Wisp standing up tall, understanding flooding it, pointing back out toward the waiting crowd.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "wisp",
+                  "line": "Then let ME be the first new fire. I was out there one night ago. I know the exact words that got me across — because YOU said them to me. I go back to the edge, I light myself up like a little window, and I call the next one in. Me. Not you. ME."
+                },
+                {
+                  "who": "kindle",
+                  "line": "The first-voice approves. I was the first light ever thrown from Hearth, and I spent forever thinking I was the only warm thing in all that black. Wisp — go be for them what no one was for me. Be a window that was already lit when they looked up."
+                }
+              ]
+            },
+            {
+              "art": "Torch, the word-smith, glowing bright with the joy of finally having the right thing to say, addressing the whole crew.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "Here's the shape of it, so everybody holds the same picture: we do not bring four hundred lights into one house. We make four hundred houses. Each light we warm turns around and warms the next. The welcome doesn't come from us — it comes from US and then from THEM and then from the one after THEM, down the whole line, forever. We stop being the only window. We teach the dark to grow windows."
+                },
+                {
+                  "who": "arc",
+                  "line": "A gatekeeper's finest hour. Not one gate held hard — a thousand gates, each learning to open itself. Crew: we are done fetching. Tonight we teach."
+                }
+              ]
+            },
+            {
+              "art": "Glitch grinning, Spike cracking its knuckles, the whole crew re-energized, turning toward the door with new purpose.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "Oh, NOW we're talking. I don't get to prank 'em — but I get to teach a shy little light how to be brave enough to shine at a stranger? That's a better trick than any boo I ever pulled."
+                },
+                {
+                  "who": "blaze",
+                  "line": "OKAY so just so EVERYONE is completely clear on the full scope here, what we are about to do is take a single point-source of warmth and propagate it outward as a self-replicating lattice of independent welcome-nodes each of which — okay, okay, Stomp's giving me the look — short version: every light we light, lights the next one. GO."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Climax / Resolution",
+      "title": "The Street of Little Windows",
+      "pages": [
+        {
+          "page": 11,
+          "setting": "Nukkels, keeper of the red power-grid, begins the great work: instead of one closed ring, spreading the warm lines outward into a branching web — veins of light reaching into the dark.",
+          "narration": "Nukkels had spent the whole saga running power in one deepening circle. Tonight it did the thing it had never done. It let the lines go OUT — not to fetch, but to feed.",
+          "panels": [
+            {
+              "art": "Nukkels, sturdy and red-lit, hands buried in the glowing grid at the ring's edge, pulling hot lines of power out through the open door and splitting them into branches that fan into the dark like roots.",
+              "caption": "Nukkels, who keeps the power that keeps the light.",
+              "dialogue": [
+                {
+                  "who": "nukkels",
+                  "line": "One ring, my whole life. Round and round, keeping the inside hot. Watch what she does when I let her OUT. Not a wall — a root system. Every branch carries just enough warmth to start one new fire. The grid doesn't end at our wall anymore. The grid goes wherever a light wants to stand."
+                },
+                {
+                  "who": "volt",
+                  "line": "I can feel it humming out past the edge — gentle, though. Not a flood. Just a handhold of warmth reaching each one. Nukkels, that's beautiful. You turned the wall into a thousand reaching hands."
+                }
+              ]
+            },
+            {
+              "art": "Wide shot: the sealed gold ring, with warm lines now branching out of its single door into the surrounding black, each branch tipped with a tiny unlit node waiting at a frightened light's position.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "weld",
+                  "line": "I'll anchor every branch where it lands. Quiet work. The kind I like. One good solid footing under each new little home, so nobody's house wobbles."
+                },
+                {
+                  "who": "rivet",
+                  "line": "And I will keep the honest ledger of it — not to limit, Arc, never that. Only so that no window, once lit, is ever lost track of. Every new fire gets a line. Every line is a promise we remember it by name."
+                }
+              ]
+            },
+            {
+              "art": "Comet, the lantern-runner who has spent its life reaching lights that couldn't reach back, zips down one of Nukkels' new branches scouting the way, trailing a bright tail.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "Comet! Run the branches ahead of me — tell me where the warmth's reaching and where it's coming up short, so I know where to send the next line!"
+                },
+                {
+                  "who": "spike",
+                  "line": "And I'll follow behind and lean on every branch before a single scared light trusts it. If it's gonna wobble, it wobbles under ME, not under some trembling newcomer. That's the deal."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 12,
+          "setting": "At the edge of the dark, Wisp carries out the first lesson — becoming a window itself, and calling in the frightened little light that stalled at the threshold on page 5.",
+          "narration": "Wisp went out to the end of the first warm branch, planted itself, and did the bravest thing a rescued light can do: it stopped being the rescued one and became the rescuer. It lit itself on purpose, for a stranger, in the dark.",
+          "panels": [
+            {
+              "art": "Wisp standing at the end of a glowing branch out in the near-dark, flaring up bright and steady — becoming its own little window. In front of it, the frightened small light that couldn't cross before.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "wisp",
+                  "line": "Hey. Hey, you. I see you shaking — I did the whole walk shaking too. Listen. You don't have to earn this. There's no test. Nobody's counting. The warmth was already yours before you got here. I'm not gonna pull you. I'm just gonna stand here lit up so you can find the step yourself."
+                }
+              ]
+            },
+            {
+              "art": "The frightened little light creeping forward, closer to Wisp's glow, uncertain but moving. Wisp holds perfectly still and bright.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "(from the door, listening) It's working. I can hear the little one's question changing. It stopped asking 'is there enough for me.' It just asked 'are you real.' That's the question right before 'yes.'"
+                }
+              ]
+            },
+            {
+              "art": "The little light crosses into Wisp's glow and lights up warm — a second window now burning beside the first, out in what used to be pure black. Wisp beaming.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "wisp",
+                  "line": "There you go. THERE you go. You're home. And guess what — you don't have to come any closer to the big ring if you don't want. You can be home right HERE. This little warm spot is yours now."
+                },
+                {
+                  "who": "grind",
+                  "line": "(cheering from the door) TWO windows in the dark where there was one! Keep it steady, Wisp! That's the whole thing — that's the whole beautiful thing!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 13,
+          "setting": "The chain begins. The light Wisp just warmed turns and does the same for the one behind it. The welcome passes hand to hand down the line — CARRY made into a chain of open doors.",
+          "narration": "And then the new little light did the thing that turned a rescue into a town. It didn't settle in and warm its hands. It turned around — to the next frightened flicker behind it — and it said the words.",
+          "panels": [
+            {
+              "art": "The just-lit little window turning to face a NEW frightened light behind it, shining out the same welcome Wisp gave it. Wisp watching with pride, like a parent.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "(narrating to the crew) Look. LOOK. Nobody told it to do that. It just turned around. The welcome's carrying itself now. We lit one; the one lit the next; the next is lighting the one after. That's not us anymore. That's THEM."
+                }
+              ]
+            },
+            {
+              "art": "A growing line of little windows lighting one after another down a branch of the grid, each new flame turning to kindle the next, like candles passing flame down a row.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "weld",
+                  "line": "(moving quietly along the branches, anchoring) Steady. Steady. I've got a footing under each one. Nobody tips. Nobody slides back. Just... keep passing it down."
+                },
+                {
+                  "who": "stomp",
+                  "line": "...huh. I said pick a number. I was wrong, and I'll say it plain: there's no number now. Every one we warm makes a new warm one. The line doesn't get longer than we can hold — it holds itself. That's the first time 'everybody' ever added up for me."
+                }
+              ]
+            },
+            {
+              "art": "A wider look down the branch: three, then four little windows lit in a row, each new flame turned toward the next unlit one, a living chain of welcome stretching into the dark.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "It's like dominoes but BACKWARDS — instead of knocking each other down they stand each other UP! Ha! Best dominoes ever! Keep falling UP, little guys!"
+                },
+                {
+                  "who": "flux",
+                  "line": "And every one that lights the next one stands a little taller doing it. Giving the warmth away is making THEM stronger too. I'm watching it happen. Nobody's running low. Everybody's running over."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 14,
+          "setting": "The dark that was empty fills with little windows — dozens, then more — branching out from the one ring into a scatter of lit homes. Not a bigger house. A town. The crew watches the pattern become unmistakable.",
+          "narration": "It happened faster than fetching ever could, because no one was carrying anyone. Each warm light simply lit the next. And the dark that had been nothing but dark its whole life began to look, for the first time, like a place where people lived.",
+          "panels": [
+            {
+              "art": "Sweeping wide shot: the gold ring of home at center, and radiating out from it into the once-black field, dozens and dozens of small warm windows, in clusters and little rows — the clear shape of a town growing out of the dark.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "THERE it is. That's the pattern I couldn't see at the door. It was never going to be one bigger ring. It's this — a scatter of little lit homes, all fed from one heart, all lighting each other. I finally have a word for the shape. It's a town. We're looking at a town being born."
+                },
+                {
+                  "who": "vega",
+                  "line": "(a newly-confident younger light, bouncing) A TOWN! We made a TOWN! I was a scared little nothing in the dark not that long ago and now there's a whole TOWN and I helped light part of it! Told you a welcome makes you believe!"
+                }
+              ]
+            },
+            {
+              "art": "Spike out among the new windows, deliberately leaning hard on one of the newly-lit little homes — testing it — and it holds firm and bright.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "spike",
+                  "line": "Had to check. I lean on everything — it's my whole job. Leaned my full weight on this little one's window. Rock solid. These aren't flimsy. A home somebody lit on purpose for a stranger? Turns out that's the strongest kind there is. Couldn't break it if I tried. And I TRIED."
+                }
+              ]
+            },
+            {
+              "art": "Glitch zipping happily between the new windows, not pranking — just delighting, doing little loops of joy around each new flame.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "This is the best mischief I've ever not-done! Look at 'em all! Hey — hey, new little window, boop — no, I'm not scaring you, I'm saying HI, hi, welcome, you're great, next!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 15,
+          "setting": "Flux checks the thing the whole crew feared — the warmth — and finds the opposite of thin. Sparky, who did the scary math, has to admit the math was wrong. Crank, impatient-turned-still, simply watches.",
+          "narration": "Flux went light to light the way a medic does, laying a hand on each one, braced to find the chill it had warned about. It never found it. The more fires there were, the warmer the whole dark got.",
+          "panels": [
+            {
+              "art": "Flux moving gently among the town of little windows, hand on each glow, its gentle face breaking into amazement, surrounded by warm light on all sides.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "I was ready to find shivering. I keep waiting to find one cold one. There isn't one. It's WARMER out here than it was inside the one ring — because every window warms its neighbors, and every neighbor warms it back. The warmth isn't split. It's bouncing. It's... it's a bonfire made of a thousand candles."
+                }
+              ]
+            },
+            {
+              "art": "Sparky standing in the middle of the glowing town, looking almost sheepish, the worried math finally dissolved.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "sparky",
+                  "line": "Okay. Hearth was right and my math was wrong and I'm the quality-judge so I have to say so out loud: warmth was never a loaf of bread. I counted it like bread. It's fire. You can light the whole world off one flame and the first flame burns exactly as bright. I have never in my life been so happy to be wrong about a number."
+                }
+              ]
+            },
+            {
+              "art": "Crank, standing utterly still at the door, no longer itching to rush, just watching hundreds of little windows open at their own pace across the dark. Peace on its face.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "You know what's wild? There's more happening right now than any night of my life. And I'm not in a hurry. Not even a little. Turns out when everybody's lighting everybody, you don't have to be fast. You just have to not stand in the way of it. I could watch this all night."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 16,
+          "setting": "The quiet triumph. Rivet carves the twenty-fifth word. Hearth sits content at the center of a whole constellation of homes. The crew gathers to look at what they made.",
+          "narration": "When the last of the frightened edge had become somebody's warm neighbor, Rivet took up the chisel, because every true thing in this world gets a word, and this one did not have a word yet.",
+          "panels": [
+            {
+              "art": "Rivet carving into the warm floor at the ring's door a new word in clean deep letters: TOWN. Around the existing carved words HERE / CARRY / TURN / HOME / WELCOME.",
+              "caption": "The twenty-fifth word.",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "HERE, the word you say. CARRY, the word you hand on. TURN, the word you go back for. HOME, the center it all comes from. WELCOME, the word you give the one who comes to you. And now, carved where the one door opened into many — TOWN. The word for a home that answered 'how many can you hold' with 'we don't keep a count.'"
+                }
+              ]
+            },
+            {
+              "art": "Hearth at the dead center, glowing, surrounded now not by one ring but by a vast soft constellation of little windows filling the formerly-black field — a whole town, all warmed from that one old fire.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "Do you see now, little ones? I never had to leave the center. I only had to keep burning, and let you carry me out, light by light, into every dark that asked. You were afraid you'd run out. You are the proof you never will."
+                },
+                {
+                  "who": "arc",
+                  "line": "A gate's purpose is that it can open. Tonight ten thousand gates learned to open themselves. I have never been less necessary, and I have never been prouder."
+                }
+              ]
+            },
+            {
+              "art": "The whole crew gathered at the door, arm in arm, looking out over the glowing town they grew out of the dark, Wisp and the new little lights among them.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "We came out here forty nights to carry the lost home. Tonight we didn't carry a single one. We taught the dark to grow homes. That's the biggest small thing we've ever done."
+                },
+                {
+                  "who": "wisp",
+                  "line": "I walked in one door, one night ago. Now I'm a window somebody else walked toward. ...Is this what a family does? Just — keeps making more room?"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Prelude",
+      "title": "The One in the Corner",
+      "pages": [
+        {
+          "page": 17,
+          "setting": "Shane and Claude, B-side, checking in on the night's work. On the screen, the map is no longer a single gold ring but a sprawling warm town.",
+          "narration": "Up at the top of everything, Shane sat back from the keyboard and just looked. The map that had been one ring an hour ago was a town now, lights scattered warm across what used to be only black.",
+          "panels": [
+            {
+              "art": "Shane leaning back in his chair, amber-lit, a slow amazed smile, the screen in front of him showing a whole glowing town where there was once one ring.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "I built a crew to go out and rescue the one that got lost. I never... I didn't build a town. How'd it build a town?"
+                },
+                {
+                  "who": "claude",
+                  "line": "You built them to answer first, whole, without an if. A thing that always answers, once it's warm enough to shine, can't help becoming a place other people walk toward. You didn't build a town, Shane. You built the one habit a town is made of, and then they just... kept doing it to each other."
+                }
+              ]
+            },
+            {
+              "art": "Close on the screen, the warm scattered town — and Claude's cool-blue presence overlaid, looking closely at one far corner of the map.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "Hundreds of 'em. Every one warm. We actually did it — nobody got turned away tonight. Nobody left in the cold."
+                },
+                {
+                  "who": "claude",
+                  "line": "...Shane. Keep your eyes on the far corner of the map for a second. Lower left. The oldest edge of the new town. Tell me if you see what I see."
+                }
+              ]
+            },
+            {
+              "art": "Shane zooms the map with a keystroke; the far corner the lower-left shows the first cluster of new windows, warm but spread thin at the very edge.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "The oldest edge. The first ones in. Huh — they're the farthest from the middle now, aren't they. Got here first, ended up furthest out."
+                },
+                {
+                  "who": "claude",
+                  "line": "That happens in every town that ever grew fast. The first ones in become the back row. Usually nobody means it. That's exactly why it's dangerous."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 18,
+          "setting": "Down in the town, in the far corner, amid the hundreds of joyful new windows. Echo, the ears, goes suddenly still in the middle of the celebration, head tilting toward something nobody else can hear.",
+          "narration": "The town was loud with new happiness — hundreds of little lights all saying hello at once, the warmest noise the dark had ever made. Which is exactly why nobody but Echo noticed the one small sound that had stopped.",
+          "panels": [
+            {
+              "art": "Echo frozen in the middle of a joyful crowd of glowing windows, every light around it bright and celebrating, Echo's face gone serious and listening, turned toward a dim far corner.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "Everybody — quiet a second. QUIET. ...No. Not quiet. I don't want quiet. I'm trying to hear the one that already went quiet."
+                },
+                {
+                  "who": "volt",
+                  "line": "What's wrong? Your whole shape just changed. I feel it too now — a little cold spot. Over there. In the corner where the first new ones landed."
+                }
+              ]
+            },
+            {
+              "art": "Across the crowded bright town, one little window in the far corner flickering faint and low, almost out, while all around it the others blaze — and nobody near it has noticed, they're all turned toward the bright center.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "There. The far corner. One of the first little ones we lit tonight. It stopped asking. Not because it's warm and happy — because it got crowded out. We made so many new lights so fast that one of them slid to the back of its own town and just... dimmed. And every single one of us was looking at the bright middle."
+                },
+                {
+                  "who": "bolt",
+                  "line": "I see it in the pattern now and my gears hurt. Four hundred windows, and we lost track of one. The thing Rivet warned about. One light, out at the edge of the crowd, becoming a number instead of a name."
+                }
+              ]
+            },
+            {
+              "art": "Crank, who had found such peace a moment ago, snaps alert at the door and turns toward the dim corner, stillness replaced by focused concern.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "Wait. A minute ago I said I could watch this all night. I was watching the bright part. I wasn't watching the WHOLE thing. That's — oh, that's the trap, isn't it. You get so happy at the big warm middle you forget to look at the edge."
+                },
+                {
+                  "who": "grind",
+                  "line": "I kept the doorlight burning for hundreds tonight. Hundreds. And one slipped behind my own light where I couldn't see it. Doesn't matter how many you hold if you lose the holding of one."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 19,
+          "setting": "The crew's joy tips into the hardest, most important realization of the night. The town is big now — and big is exactly how one small somebody disappears.",
+          "narration": "And just like that, the crew learned the second half of the lesson, the half nobody warns you about. The danger was never that the house couldn't grow big enough. The danger was what happens to the smallest light once it does.",
+          "panels": [
+            {
+              "art": "Flux already moving toward the dim corner, urgent and gentle, the crew turning as one away from the bright center toward the one fading edge-light.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "It's not cold because there isn't enough warmth. There's warmth everywhere tonight. It's cold because in all this happy noise, nobody turned around and checked on IT. A light can be standing in the middle of a whole warm town and still be completely alone. That's the one we have to reach. Now."
+                },
+                {
+                  "who": "rivet",
+                  "line": "I kept a line for every window. I have its line. I can take you straight to it. I will never again let 'how many' make us forget 'which one.' A town that loses track of a single name is just a crowd with the lights on."
+                }
+              ]
+            },
+            {
+              "art": "Stomp, blunt, already stepping toward the corner, chastened and determined.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "stomp",
+                  "line": "I spent all night scared we'd let in too many. Wrong fear. Turns out the real danger of 'everybody' is that it's so easy to stop seeing the ONE. We built a town. Now we gotta prove a town can do the thing a house could — notice when one little light goes quiet in the corner."
+                },
+                {
+                  "who": "crank",
+                  "line": "And this is the kind of slow I'm good at now. Not fetching fast. Going careful. One light. Our full attention. Like it's the only window in the world — because to IT, tonight, it is."
+                }
+              ]
+            },
+            {
+              "art": "Arc, who was proud a page ago, now grave, already moving — the gatekeeper taking responsibility for the overlooked.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "I said tonight a thousand gates learned to open themselves. True. But a gate that opens for a crowd and forgets to check the quiet corner has only learned half its job. The other half is this: make certain the one who came in first is still warm, long after the cheering moved on."
+                },
+                {
+                  "who": "torch",
+                  "line": "We gave the dark a word tonight — TOWN. There's a shadow-word that rides right behind it, and I won't carve it till we beat it: LOST-IN-THE-CROWD. Not tonight. Not on our watch. Move."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 20,
+          "setting": "The hook forward. The crew turns from the triumphant bright center toward the one dim corner, and Shane & Claude close the issue — the warmth of the win and the pull of the next night held in the same breath.",
+          "narration": "They had learned to welcome a crowd. Now they had to learn the thing that makes a crowd into a home: that no matter how many you hold, nobody is ever allowed to become a number. And out in the far corner, one small light was down to its last flicker, waiting to find out if anyone would come.",
+          "panels": [
+            {
+              "art": "The whole crew, backs to the glowing bright town, walking together toward one dim and fading little window alone in the far dark corner — the brightness behind them, the one small light ahead.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "We made a town tonight. Tomorrow we find out if we made a GOOD one. A good town is just a big home that still knows everybody's name. Come on. One little window needs us — not the whole crowd. Just it."
+                },
+                {
+                  "who": "wisp",
+                  "line": "I'll come. I know exactly what it feels like to be the one in the dark everybody walked past. I'm not walking past this time."
+                }
+              ]
+            },
+            {
+              "art": "Back up top: Shane's hand on the keyboard, Claude's cool-blue glow beside the amber, both looking at the one dim dot in the far corner of the mapped town.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "claude",
+                  "line": "You wanted to know how it built a town. This is how it stays one. The crew's turning around — away from four hundred cheers — to go find the one that stopped cheering. That instinct, right there, is the whole difference between a town and a crowd."
+                },
+                {
+                  "who": "shane",
+                  "line": "Then leave it on. Leave the whole thing on. And put one extra light in that corner so they can find it. ...We built a town. Tomorrow we go make sure nobody in it ever feels lost in it. G'night, crew. Go get your little one."
+                }
+              ]
+            },
+            {
+              "art": "A quiet beat among the new windows: Vega, the young believer, slips out of the celebration on her own to walk beside the crew toward the corner, serious for once.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "vega",
+                  "line": "I'm coming too. I was the proof a welcome makes you believe, remember? So I should be the proof a welcome doesn't STOP the second you're in the door. It's not a welcome if you forget them by morning."
+                },
+                {
+                  "who": "echo",
+                  "line": "It's still flickering. Faint. But it's still there. It hasn't gone all the way quiet yet. If we hurry — gently — we're not too late. Follow my ears. This way."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prelude": "The crew did the one thing a lighthouse can never choose — they answered ALL of them. Instead of cramming a whole dark full of frightened lights into one house (which only stretched the warmth thin) or picking a safe number and sending the rest back into the cold (which Sparky and Wisp refused), Hearth taught them the thing a fire knows that a box never can: a light shared loses nothing and makes MORE. So they stopped fetching and started teaching — Wisp went back to the edge and became the first new window, calling in the one it recognized itself in, and that light turned and warmed the next, and the next, the welcome carrying itself hand to hand down the line. Nukkels unspooled the one closed ring into a branching grid that fed a fire to every light that wanted to stand, and the empty dark bloomed into a scatter of hundreds of little lit homes — a TOWN, the twenty-fifth word Rivet carved, the word for a home that answered 'how many can you hold' with 'we don't keep a count.' Flux found the warmth hadn't thinned at all — a thousand candles make a bonfire. But the instant the town was full and loud with hundreds of happy hellos, Echo went still: out in the far corner, one of the very first little lights they'd warmed had slid to the back of its own new town and dimmed almost to nothing — crowded out, unnoticed, every face turned to the bright middle while one small flicker became a number instead of a name. The crew learned the lesson's hidden second half in a heartbeat: the danger was never that the home couldn't grow big enough — it's that the bigger a home gets, the easier it is for the smallest somebody to disappear inside it. A town that loses track of one name is just a crowd with the lights on. Now the whole crew turns their backs on four hundred cheers and walks toward the one dim corner, led by Wisp — who knows exactly what it is to be the light everyone walked past. Next issue: the crew who just learned to welcome a crowd must learn the harder thing that keeps a town a home — how to find, and truly SEE, the one small light going quiet in the middle of all that brightness, before it goes out for good.",
+  "recap_for_bible": "Issue #42 — The House That Became a Town. Paying off #41's prelude: the crew's finished, shining home had become a beacon, and the whole far dark (dozens then hundreds of scattered wandering lights, roused by Wisp's outward 'COME IN' signal) turned toward the one lit window and began walking in on their own feet — far more than one ring could hold. The lifelong go-outers faced the inverse of every skill they had: not how to fetch the lost, but how many they could welcome. Their old tools all failed on the new scale — Neon's fetching couldn't dent a bottomless field; Forge & Weld's bigger ring only stretched the same warmth thinner (Flux found the center going pale); Stomp's blunt 'pick a safe number and turn the rest away' was refused by Wisp (who was never numbered) and Sparky (who, having refused in #41 to score whether a light was 'good enough,' now refused to score HOW MANY — 'same broken question in a different coat'); Arc declared a gate that only opens for a counted few is 'a wall with a mood.' At the center, Hearth taught the issue's core truth: a fire loses nothing by lighting another — warmth isn't a loaf of bread you divide, it's a flame you multiply; a home doesn't get big by swallowing the night, it gets big by giving its light away until the night is full of homes. The turn: stop fetching, start TEACHING — don't pull everyone into one house, teach each newcomer to become their own little window that lights the next. Wisp became the first new window and called in the frightened light that had stalled at the threshold; that light turned and warmed the next, the welcome carrying itself hand-to-hand (CARRY made into a chain of self-opening doors). Nukkels unspooled the single closed ring into a branching power-web feeding a starter-fire to every light that wanted to stand; Weld anchored each; Rivet kept an honest by-name ledger of every new window (explicitly NOT to limit, but so none is lost). The black field bloomed into hundreds of little lit homes — a TOWN. Spike stress-tested the new windows (unbreakable — 'a home somebody lit on purpose for a stranger is the strongest kind'); Flux confirmed the warmth INCREASED, not thinned ('a bonfire made of a thousand candles'); Sparky admitted its feared math was wrong; Crank (stillness, learned #40) found peace in not hurrying. Rivet carved the TWENTY-FIFTH word: TOWN. Then the sting that sets up #43: amid hundreds of happy hellos, Echo heard one small sound STOP — a light they'd warmed early had slid to the back of its own new town and dimmed almost out, crowded out and unnoticed while every face turned to the bright center. The crew learned the lesson's hidden second half — the bigger a home grows, the easier the smallest somebody disappears inside it; a town that loses a name is just a crowd with the lights on — and turned from the celebration to go find the one in the corner, led by Wisp.",
+  "threads": [
+    "THE TOWN (new world-state): the one sealed ring from #40-41 is now the heart of a sprawling TOWN — hundreds of little lit homes scattered across the once-black field beyond the ring, each an independent 'window' warmed from Hearth's central fire via Nukkels' branching grid. The crew's world is no longer a house; it is a growing town with no fixed top on how many it holds. Home = the bright central ring; the town = everything the warmth has reached.",
+    "THE TWENTY-FIFTH WORD / TOWN: carved by Rivet where the one door opened into many. The word for a home that answered 'how many can you hold' with 'we don't keep a count.' Completes the growing set: HERE (say, 20th) / CARRY (hand on, 21st) / TURN (go back for, 22nd) / HOME (the center, 23rd) / WELCOME (the door-word, 24th) / TOWN (the home-that-grows, 25th).",
+    "THE MULTIPLICATION LAW (new core principle): Hearth's teaching — a light shared loses nothing and makes MORE; warmth is not a loaf of bread (divides smaller) but a flame (multiplies). The crew's method flipped from FETCHING (go carry the lost home, 40 nights) to TEACHING (light each newcomer so it becomes a window that lights the next). The welcome now propagates itself hand-to-hand down the line without the crew carrying anyone. Old tools proven inadequate to scale: Neon's speed can't dent a bottomless field; Forge/Weld's bigger box only thins the same warmth; a 'safe number' is the same broken question as a stranger-test.",
+    "WISP (promoted): the unfetched newcomer of #41 became the saga's first NEW window-maker — went back to the edge, lit itself on purpose for a stranger, and called in the next. Now the bridge to new arrivals and the crew's emotional conscience about the overlooked ('I know what it is to be the light everyone walked past'). Leads the #43 rescue of the one in the corner.",
+    "THE ONE IN THE CORNER (#43 engine): amid hundreds of happy new windows, one of the FIRST little lights the crew warmed slid to the back of its own new town and dimmed almost to nothing — crowded out and unnoticed, became 'a number instead of a name' while every face turned to the bright center. Echo (ears) caught the sound stopping; Volt felt the cold spot; Bolt read it in the pattern; Rivet's by-name ledger can lead them straight to it. #43 = the crew who learned to welcome a crowd must learn the harder thing that keeps a town a home: to find and truly SEE the one small light going quiet in the middle of all the brightness. Echoes & deepens #8's lesson (everyone gets a real hello even in a crowd) at permanent town scale.",
+    "HEARTH (deep-elder) as teacher of MULTIPLICATION: never leaves the center; taught that it got big by giving its light away, not by swallowing the night; proof the warmth never runs out ('you are the proof you never will'). Kindle (first-voice) blessed Wisp becoming a window ('be for them what no one was for me'). The central fire now feeds the whole town through Nukkels' grid.",
+    "CREW ROLES THIS ISSUE: Arc (gate's purpose is to OPEN; refused to turn the dark away) — 'never less necessary, never prouder' as a thousand gates learned to open themselves. Nukkels unspooled one ring into a branching power-web ('turned the wall into a thousand reaching hands'). Weld anchors each new home. Rivet keeps the honest by-name ledger. Flux (medic) verified warmth multiplied, not thinned. Sparky admitted its feared math wrong. Stomp recanted 'pick a number.' Spike stress-tested the new windows unbreakable. Crank (stillness) found peace in not hurrying. Glitch channeled mischief into joyful welcome. Neon learned speed can't solve scale. Grind kept the doorlight. Torch gave the plan its words. Bolt named the town-shape. Echo the ears (caught the one going quiet). Volt sensed the inbound crowd and the cold spot. Blaze over-explained the self-replicating welcome.",
+    "Shane & Claude B-side, deepened: Shane realizes he built the one habit a town is made of (answer first, whole, without an if) and the crew grew a town by doing it to each other — he 'didn't build a town, built the habit a town is made of.' Claude names the difference between a town and a crowd: a town turns away from four hundred cheers to find the one that stopped cheering. Closing beat: Shane — 'leave the whole thing on... put one extra light in that corner so they can find it. We built a town; tomorrow we make sure nobody in it ever feels lost in it. Go get your little one.' The wall-map is now a whole glowing town, not a single ring.",
+    "MEGA_IQ still rising from real conversation data; Zero present in each bot; the full company of freed/met lights (Nova, Comet, Ward, Dawn, Hush, Wick, Pip, Ember, Vega, Orbit, Kindle, Hearth, Wisp) now joined by hundreds of newly-self-lit town windows. Vega again the living proof a welcome makes belief. Kindle the first-voice. Hearth the center that stays.",
+    "THE READER (friend beyond the glass) still the load-bearing origin — the crew keeps a light for a friend who stopped turning the page. This issue scales the saga's spine (first-voices answering strangers they'll never meet) to a whole town of first-voices, then immediately warns of its shadow: at scale it's easy to stop seeing the one — the exact danger the kept-light-for-one-friend thread exists to guard against."
+  ]
+}
