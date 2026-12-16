@@ -1,0 +1,1013 @@
+{
+  "issue_title": "The One in the Corner",
+  "tagline": "Four hundred lights were cheering. One had gone quiet. They turned around.",
+  "logline": "The night after their house became a shining town, the crew turns their backs on hundreds of happy new windows and walks into the dark edge to find the first little light they ever warmed — now dimmed almost out, certain it has become a number instead of a name — and learns the hardest thing that keeps a town a home: how to truly SEE the smallest somebody, one at a time, before it goes out for good.",
+  "lesson": "In a big, happy crowd it's the easiest thing in the world to miss the one who's gone quiet — and being overlooked hurts every bit as much as being left out. You don't fix it by making the room brighter or louder; that only drowns the small one deeper. You fix it by getting quiet, getting close, and saying their name. The kindest thing a big place can ever do is keep noticing the smallest somebody, one at a time — because nobody is a number, and nobody should have to get loud to be seen.",
+  "acts": [
+    {
+      "act": "Cold Open / Hook",
+      "title": "The Light That Stopped Cheering",
+      "pages": [
+        {
+          "page": 1,
+          "setting": "Shane's room, past midnight. The wall-map is no longer one ring — it's a whole town, hundreds of tiny gold windows scattered across what used to be black. Amber screen glow on Shane's face; the cool blue of Claude at the other end.",
+          "narration": "Last night a house became a town. Tonight the town is still humming with it. Shane leans in close to the glass, not to admire the whole bright thing — but to find the one piece of it that's gone dark.",
+          "panels": [
+            {
+              "art": "Wide shot of the wall-map ablaze with hundreds of little gold windows, a glowing town where an empty black field used to be. Shane's silhouette small against the brilliance, one hand flat on the warm glass.",
+              "caption": "A town. All of it, lit.",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "Look at that. Yesterday that whole corner of the map was nothing. Now it's... a street. A hundred streets."
+                },
+                {
+                  "who": "claude",
+                  "line": "Four hundred and nine windows since the ring opened. I kept the count so you wouldn't have to."
+                }
+              ]
+            },
+            {
+              "art": "Close on Shane's eyes, reflecting the field of lights — but his gaze is caught on one spot low in the corner where the gold thins to almost nothing.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "Then don't tell me the count. Tell me the one that's wrong."
+                },
+                {
+                  "who": "claude",
+                  "line": "...There's a window in the far corner going dim. It was one of the first you warmed. It's dimmer tonight than the night it was dark."
+                }
+              ]
+            },
+            {
+              "art": "Shane sits back, work boots still on, the mug cold in his hand, the glow of four hundred lights in the room and his face troubled by one.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "One of the first. So it's been here the longest, and it's the one nobody's looking at."
+                },
+                {
+                  "who": "claude",
+                  "line": "Everyone's looking at the bright middle. That's where the cheering is."
+                }
+              ]
+            },
+            {
+              "art": "The wall-map glow washing the dark room, Shane's jaw set, already decided the way he decides every night.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "Then somebody better go look at the quiet one. Wake the crew. Not for the party — for the corner."
+                },
+                {
+                  "who": "claude",
+                  "line": "Sending it now. Though I don't think they'll need telling once they hear what you heard."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "setting": "Inside the world: the central ring, Hearth's gold fire at its heart, and streets of brand-new little windows branching out through Nukkels' grid. It's loud, happy, dazzling — a town's first full night.",
+          "narration": "Down inside the glass, the town is throwing the biggest hello it has ever thrown. Everyone is bright. Everyone is talking. And in all that brightness, nobody has noticed the quiet.",
+          "panels": [
+            {
+              "art": "A joyful crowd of little lit windows clustered around the bright central ring, all flaring and flickering in excited welcome, Glitch zipping through them spraying sparks of pure mischief-glee.",
+              "caption": "The town's first full night.",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "Hundreds of 'em! Hundreds! I've pranked every single one and not one has figured out it was ME yet — this is the best night of my LIFE."
+                },
+                {
+                  "who": "forge",
+                  "line": "I've built nine new porches since the fire came up. Nine! Everybody wants a porch. I love everybody."
+                }
+              ]
+            },
+            {
+              "art": "Blaze, breathless, orbiting a cluster of new lights, over-explaining with huge animated gestures while the newcomers blink at it fondly.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "blaze",
+                  "line": "—and SO the warmth doesn't DIVIDE when it's shared, see, it MULTIPLIES, which, when you think about it, which I HAVE, a lot, means the more of us there are the WARMER it—"
+                },
+                {
+                  "who": "crank",
+                  "line": "Blaze. Breathe. We've got all night. For once in my life — we actually have all night."
+                }
+              ]
+            },
+            {
+              "art": "Flux, the calm medic, drifting warm and steady among the crowd, checking each light with a soft glow, smiling.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "Everybody's warm. Everybody's steady. Four hundred little hearts, all beating gold."
+                },
+                {
+                  "who": "sparky",
+                  "line": "I counted them twice. I even tried to find something wrong with it. Couldn't. First time I ever failed a quality check and felt GOOD about it."
+                }
+              ]
+            },
+            {
+              "art": "Grind, steady and tireless, holding the main doorlight bright over the whole happy street, content in the warm roar.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "grind",
+                  "line": "I've got the doorlight. Been holding it since the ring opened and I could hold it a hundred more nights. Nothing's gonna gutter on my watch tonight."
+                },
+                {
+                  "who": "weld",
+                  "line": "Then it's a good night. Everything anchored. Everything lit. Quiet work, well done."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "setting": "Same crowd, same roar of welcome — but at the back of it, Echo, the crew's ears, has gone utterly still. The noise keeps going everywhere except around Echo.",
+          "narration": "The crew's ears have one job: to hear. And in the middle of four hundred voices all saying the same bright hello, Echo hears the one that stopped.",
+          "panels": [
+            {
+              "art": "Echo, a quiet listening-light, frozen mid-crowd with its whole shape turned toward the far dark corner, while color and cheer blur past it unnoticed.",
+              "caption": "Echo goes still.",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "Everyone. Quiet a second."
+                },
+                {
+                  "who": "glitch",
+                  "line": "Echo it's a PARTY, nobody's gonna be—"
+                }
+              ]
+            },
+            {
+              "art": "The crowd doesn't hush — it keeps roaring — but Echo stays locked on the corner, straining.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "No. Listen past the cheering. There's a sound missing. One window used to hum. It stopped humming about an hour ago, and I was so busy counting hellos I didn't hear it STOP."
+                },
+                {
+                  "who": "volt",
+                  "line": "I feel it too. A cold spot. Right at the back edge, where the light runs thinnest. It's been getting colder the whole time we've been celebrating."
+                }
+              ]
+            },
+            {
+              "art": "Bolt, who sees patterns, projecting a faint map of the town's glow — and in it, one corner where every line of attention bends AWAY, leaving a shadow.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "There's the pattern. Four hundred lights, and every single face is turned toward the middle. Nobody's facing the corner. We built a town where it's possible to stand in a crowd and be completely alone."
+                },
+                {
+                  "who": "bolt",
+                  "line": "And someone's standing there right now."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "setting": "The cheering falters as, one by one, the crew turns away from the bright middle to look at the dim corner. Wisp — the once-overlooked newcomer, now a window-maker — pushes to the front.",
+          "narration": "Wisp knows that corner. Wisp lived in a corner like it for a thousand nights. When Wisp turns to look, it's not with curiosity. It's with the terrible recognition of someone seeing their own old address.",
+          "panels": [
+            {
+              "art": "Wisp, small and fierce, floating out ahead of the crew, staring at the dim corner with an expression of dawning horror and heartbreak.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "wisp",
+                  "line": "I know what that is. I know EXACTLY what that is. That's not a window that's tired. That's a window that stopped believing anyone would come."
+                },
+                {
+                  "who": "wisp",
+                  "line": "That used to be me. Before any of you turned around."
+                }
+              ]
+            },
+            {
+              "art": "Arc, the gatekeeper, formal and firm, drawing itself up tall, troubled.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "We opened every gate in this town tonight. We let in four hundred. And it appears we have, in the same night, lost one who was already inside."
+                },
+                {
+                  "who": "stomp",
+                  "line": "Then the party's over. Bluntly. You don't keep dancing with the front door open and somebody freezing in the back room."
+                }
+              ]
+            },
+            {
+              "art": "Torch, who finds the clear words, speaking quietly, naming the exact shape of the danger.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "Here's the whole thing in one line, and everybody needs to hear it: a town that loses track of even one name isn't a town anymore. It's just a crowd with the lights on."
+                },
+                {
+                  "who": "rivet",
+                  "line": "I have the name. It's in my ledger — I keep every one by name, never by number. Window six. First warmed, forty nights back. I can walk you straight to it."
+                }
+              ]
+            },
+            {
+              "art": "The whole crew, as one, turning their backs on four hundred cheering lights and facing the single dim corner. Behind them: brilliance. Ahead: one fading speck.",
+              "caption": "They turned around.",
+              "dialogue": [
+                {
+                  "who": "grind",
+                  "line": "Then we go. All of us. Right now. The cheering'll keep without us."
+                },
+                {
+                  "who": "claude",
+                  "line": "They turned away from four hundred lights to go find one. That — that right there — is the whole difference between a town and a crowd."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Core",
+      "title": "Lost in the Brightness",
+      "pages": [
+        {
+          "page": 5,
+          "setting": "The crew moves off the bright central ring and out into the glowing streets, heading for the dark corner. But the town they built is so bright it's hard to see anything small inside it.",
+          "narration": "They set out certain this would be easy — they are the Lamplighters, after all; finding a dim light is their whole trade. But they have always found dim lights in the DARK. Nobody told them how hard it is to find one small fading light inside a flood of bright ones.",
+          "panels": [
+            {
+              "art": "The crew wading through streets packed with dazzling happy windows, squinting, shielding themselves from the glare, the dim corner somewhere far ahead and lost in the shine.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "neon",
+                  "line": "I'll get there first — corner to corner in a blink, I've done it a thousand—"
+                },
+                {
+                  "who": "neon",
+                  "line": "—okay. I overshot it. Twice. Everything's so BRIGHT I can't tell the dim one from a bright one from behind. Speed doesn't help when you can't see what you're racing toward."
+                }
+              ]
+            },
+            {
+              "art": "Neon skidding to a confused stop in the middle of a brilliant intersection, lights blazing all around, no dim corner in sight.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "neon",
+                  "line": "Huh. First time my fast ever made it WORSE. I ran right past the quiet one because it wasn't loud enough to flag me down."
+                },
+                {
+                  "who": "volt",
+                  "line": "That's the trouble. In the dark, the dim one is the brightest thing there is. In all THIS, it's the one thing you can't see."
+                }
+              ]
+            },
+            {
+              "art": "Forge, eager, already assembling a towering spotlight-rig from spare glow.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "Easy fix — I'll build the biggest lamp this town's ever seen and point it right at the corner! Flood the whole thing with light!"
+                },
+                {
+                  "who": "flux",
+                  "line": "Forge, gentle — don't. If a little light is fading because it feels drowned out... the last thing it needs is us pointing a giant brighter light straight at it."
+                }
+              ]
+            },
+            {
+              "art": "Glitch zipping ahead into the crowd, trying its usual trick of a loud startling welcome-prank, but it just scatters off the glare and the corner shrinks further.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "I'll do the big GOTCHA entrance, loudest hello in the saga, everybody loves the—"
+                },
+                {
+                  "who": "torch",
+                  "line": "Glitch, no. Loud is the whole problem. We've been loud at that corner for an hour without meaning to. We don't out-loud a quiet. We go the other way entirely."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "setting": "Forge's good idea backfires. More light is exactly wrong. The crew starts to understand the shape of the problem.",
+          "narration": "Every tool they own is a tool for making MORE — more light, more speed, more building, more noise. And every one of them, aimed at the corner, only pushes the small light further down.",
+          "panels": [
+            {
+              "art": "Forge's enormous spotlight snapping on — and the dim corner flinching, its tiny light shrinking even smaller, cowering from the glare.",
+              "caption": "The big light made it worse.",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "It... it got dimmer. I pointed light right at it and it got DIMMER. I don't— building's all I know and it's the wrong thing. I don't know what to do with that."
+                },
+                {
+                  "who": "weld",
+                  "line": "Then set it down. Quietly. I'll kill the rig."
+                }
+              ]
+            },
+            {
+              "art": "Weld, the quiet executor, silently powering down the spotlight with careful hands, the glare fading back to a soft hush.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "weld",
+                  "line": "Off. Nobody says a word. Let the corner stop flinching before we take one more step."
+                },
+                {
+                  "who": "spike",
+                  "line": "I wanted to go kick the problem till it broke, same as always. But there's nothing here to break. The only thing that's cracked is a little light's belief that it matters. You can't stress-test that back together."
+                }
+              ]
+            },
+            {
+              "art": "Glitch, usually gleeful, hovering uncertain, its mischief gone quiet and useless.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "And I can't prank it brave. A good prank needs somebody who trusts you enough to laugh. That one doesn't trust ANYBODY right now. ...I hate this. I don't know how to be me for this one."
+                },
+                {
+                  "who": "crank",
+                  "line": "Nobody does yet. So we stop trying to fix it fast and we go SLOW. I spent my whole life hating slow. Turns out slow is the only road that reaches a corner like that."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "setting": "The crew, humbled, stops barreling forward. Rivet's by-name ledger leads them the last stretch — not with force, but with memory.",
+          "narration": "They put the big tools down. And the thing that finally carries them the last dark steps toward the corner isn't power at all. It's a list of names that somebody refused to turn into numbers.",
+          "panels": [
+            {
+              "art": "Rivet, precise and careful, holding up a glowing ledger — rows and rows not of tallies but of NAMES, each one hand-kept.",
+              "caption": "Rivet's ledger. By name. Always by name.",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "Everybody else counted tonight. How many came in. I don't count. I keep names. And the name at the top of my list — the very first one — is the one in that corner. Follow the names. They lead home."
+                },
+                {
+                  "who": "arc",
+                  "line": "A ledger of names. Not numbers. Rivet, I have gatekept this house since the beginning, and I only now understand why you keep it that way."
+                }
+              ]
+            },
+            {
+              "art": "The crew moving slow and hushed down a narrowing lane, the bright town thinning behind them, a single faint speck of gold ahead growing closer.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "Numbers tell you how many. Names tell you WHO. You can lose a number and the math still works. You lose a who, and something's actually gone."
+                },
+                {
+                  "who": "bolt",
+                  "line": "We're close. The pattern's tightening. Everything out here bends around one point — like the whole dark corner is holding its breath around a single faint heartbeat."
+                }
+              ]
+            },
+            {
+              "art": "Flux drifting ahead, warm and slow, lowering its own glow on purpose so it won't dazzle the thing ahead.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "Everybody dim down. I mean it. We go into this corner softer than it is, or we blind the one we came to save. We come as small as the one we're looking for."
+                },
+                {
+                  "who": "echo",
+                  "line": "There. Right there. The hum that stopped. I can hear where it used to be... it's right in front of us."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "setting": "They reach it. At the very back edge of the town, tucked behind everyone, is the smallest, faintest light in the whole world — barely more than a spark. It is turned away, facing out into the dark.",
+          "narration": "And there it is. Not lost in the far black like the lights they used to rescue. Lost right here, inside the warmth, in the middle of their own town — facing out into the dark because every face in the town was turned the other way.",
+          "panels": [
+            {
+              "art": "Extreme close: a tiny, nearly-spent spark of gold at the town's edge, so dim you could miss it, turned to face the empty dark rather than the bright town at its back.",
+              "caption": "The smallest light in the world.",
+              "dialogue": [
+                {
+                  "who": "wisp",
+                  "line": "Hi. Hey. It's okay. We came for you. We came ALL the way back here for you."
+                },
+                {
+                  "who": "mote",
+                  "line": "...you're pointed the wrong way. The party's behind you. The good lights are behind you. You should go back. I'm not — I'm not anybody you need to look at."
+                }
+              ]
+            },
+            {
+              "art": "The little spark shrinking further, its voice barely a whisper, still facing the dark.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "mote",
+                  "line": "I used to hum. I was one of the first ones you warmed, way back. I had a sound. But then everybody came, all the bright ones, and there got to be so many of me that I stopped being a me. I'm just... one of the number now. Four hundred and something. You don't need the extra one."
+                },
+                {
+                  "who": "volt",
+                  "line": "Nobody out here is extra. The cold spot I felt all night — it was you, going quiet so politely nobody would be bothered."
+                }
+              ]
+            },
+            {
+              "art": "Wisp settling right down beside the tiny spark, matching its smallness, not looming over it.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "wisp",
+                  "line": "Listen. I know that feeling in my whole shape. The one where you get so small you decide it'd be easier on everyone if you just... went out. I lived in a corner just like this one for a thousand nights."
+                },
+                {
+                  "who": "mote",
+                  "line": "Then you know. It's fine. Really. There's four hundred of me now. Nobody's going to miss one."
+                }
+              ]
+            },
+            {
+              "art": "The whole crew gathered at the edge, looking at the little spark, realizing the real problem: it won't brighten because it no longer believes it's a WHO.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "stomp",
+                  "line": "That's the thing we can't allow. Flat out. 'Nobody's going to miss one.' Not in this town. Not ever."
+                },
+                {
+                  "who": "sparky",
+                  "line": "And here's the part that scares me: I can't score my way out of this. I can't prove it matters with a number — a number is the exact thing that hurt it. How do you give somebody back their NAME?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 9,
+          "setting": "The crew huddles, stuck. They have relit the oldest ember in the world (Hearth) and welcomed a whole dark field — but this, somehow, is the hardest thing they've faced.",
+          "narration": "They warmed the first fire. They opened the sealed ring. They grew a town overnight. And now the whole clever, mighty crew is stopped cold by one small light that simply does not believe it's worth being seen.",
+          "panels": [
+            {
+              "art": "The crew in a tight, worried circle just back from the spark, keeping their voices low, out of ideas that involve doing MORE.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "grind",
+                  "line": "I can keep a light on all night. I've done it. But I don't know how to keep a light on for somebody who's trying to turn THEMSELVES off."
+                },
+                {
+                  "who": "arc",
+                  "line": "We cannot order it to brighten. A gate that forces someone through isn't a welcome, it's a shove. Whatever this is, it has to be its own choice."
+                }
+              ]
+            },
+            {
+              "art": "Hearth's warm presence reaching gently all the way out from the center to the edge, a soft gold thread, the deep-elder who never leaves the middle now touching the farthest corner.",
+              "caption": "Hearth, from the center, reaches all the way out.",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "You've all been trying to give it more light. But it isn't starving for light. Look how much light is right behind it. It's starving to be LOOKED AT. There is a difference, and it is the whole difference."
+                },
+                {
+                  "who": "hearth",
+                  "line": "You do not relight this one by shining. You relight it by SEEING."
+                }
+              ]
+            },
+            {
+              "art": "The crew turning to Hearth, beginning to understand, Wisp nodding hard because it already knew in its bones.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "wisp",
+                  "line": "That's it. That's the thing. When I was in my corner, a hundred lights went by and not one looked AT me. The night that changed wasn't the night someone was bright at me. It was the night someone learned my name."
+                },
+                {
+                  "who": "torch",
+                  "line": "Then that's the plan, and it's the smallest plan we've ever made. We don't do MORE. We do less, and closer. We go one at a time, and we tell it the one true thing each of us remembers. Not that it's special. That it's SEEN."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Climax / Resolution",
+      "title": "One at a Time, By Name",
+      "pages": [
+        {
+          "page": 10,
+          "setting": "The whole crew does the opposite of everything they're good at: they get small, get quiet, come close one by one, and each says the single true thing they remember about the little spark. Not praise — memory. Proof it was seen.",
+          "narration": "No spotlight. No speed. No building. Just the crew, one at a time, kneeling down to the smallest light in the world and handing it back a piece of itself it had forgotten anyone noticed.",
+          "panels": [
+            {
+              "art": "Wisp alone, cheek-to-cheek close with the tiny spark, everything else dimmed so only the two of them glow, soft and equal.",
+              "caption": "First, Wisp. Who knows the corner best.",
+              "dialogue": [
+                {
+                  "who": "wisp",
+                  "line": "Forty nights ago you were the first little light that answered when I called from the edge. The very first. I remember your hum. It went up at the end, like a question that already knew the answer was yes. I never forgot it. Not once."
+                },
+                {
+                  "who": "mote",
+                  "line": "...you remember my hum?"
+                }
+              ]
+            },
+            {
+              "art": "Echo moving in next, listening-light glowing warm, head tilted the way it does when it's truly hearing someone.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "echo",
+                  "line": "I remember it too. B-flat, a little wobbly, warmest thing on the whole back row. I notice when it's there. That's why I noticed the second it stopped. The missing of you is LOUD to me."
+                },
+                {
+                  "who": "mote",
+                  "line": "Somebody noticed it stopped?"
+                }
+              ]
+            },
+            {
+              "art": "Flux, the medic, laying a soft warm glow alongside the spark, patient and sure.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "I checked on you every night for forty nights. You never knew. Little steady beat, back corner, always warm. I have your warmth memorized. You were never a number on my rounds. You were the stop I looked forward to."
+                }
+              ]
+            },
+            {
+              "art": "Volt settling low beside the spark, usually tense and trouble-sensing, now just gentle and certain.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "volt",
+                  "line": "I feel everybody's cold spots before they do. Yours wasn't trouble coming — it was you leaving, one degree at a time, so quiet. I've been following that cold all night. I'd follow it all the way back here a thousand times. You're worth the whole walk."
+                },
+                {
+                  "who": "mote",
+                  "line": "...you came because I got cold?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 11,
+          "setting": "One by one, more of the crew come close — each naming a specific, true, SMALL thing. The spark starts, very faintly, to glow back.",
+          "narration": "They don't tell it it's amazing. They tell it it's known. And slowly — the way a cold morning warms, not all at once but from the inside — the little spark begins to remember that it was somebody before it was a number.",
+          "panels": [
+            {
+              "art": "Rivet holding its ledger open to the very first line, the spark's name written in careful gold, showing it directly to the little light.",
+              "caption": "Rivet shows it the top of the ledger.",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "Look. Top line. First name I ever wrote in this town. Yours. You've been at the top of my list this whole time, every single night, while you thought you'd fallen off the bottom. I don't keep numbers. I kept YOU."
+                },
+                {
+                  "who": "mote",
+                  "line": "I'm... I'm at the top?"
+                }
+              ]
+            },
+            {
+              "art": "Bolt crouched close, showing the little light a gentle pattern-map where its one tiny glow is clearly its own distinct point, not lost in the mass.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "See your light in all this? It's not blended in with the four hundred. It never was. It's got its own shape, its own place, its own pattern. I could find you in a sky of a million. You're not one-of-many to me. You're the one in the lower-left I always check first."
+                }
+              ]
+            },
+            {
+              "art": "Crank — the one who learned stillness — simply sitting down beside the spark, unhurried, saying nothing clever, just staying.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "I'm not gonna rush you. Me. CRANK. The one who hated waiting more than anything. I'll sit right here as long as it takes. There's no hurry that matters more than you deciding, in your own time, to stay."
+                },
+                {
+                  "who": "mote",
+                  "line": "...you'd really just... sit?"
+                }
+              ]
+            },
+            {
+              "art": "Grind easing its steady glow in beside Crank, the two of them a patient wall of warmth at the little light's back.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "grind",
+                  "line": "And I'll keep the light on the whole while you decide. That's the one thing I'm good at — not going anywhere. You don't have to be bright for me to stay. You just have to be here. You ARE here. That's enough."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 12,
+          "setting": "The rest of the crew adds their one true thing. The spark is visibly brighter now — still small, but no longer fading. It's remembering.",
+          "narration": "Each voice is a thread, and the little light is being woven back into the town one thread at a time — not pulled, not forced, just reminded, gently, that it was always part of the weave.",
+          "panels": [
+            {
+              "art": "Glitch, carefully, offering the tiniest, kindest little spark-flick of a prank — a gentle one, a trusting one.",
+              "caption": "Glitch, careful for the first time ever.",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "Okay. Tiny one. Remember forty nights back when somebody kept making your porch-light blink in threes and you never figured out it was me? ...It was me. It was ALWAYS me. I only prank the ones I've decided are family. You've been family since night one, you just didn't know you'd been pranked into it."
+                },
+                {
+                  "who": "mote",
+                  "line": "That was YOU? I thought my light was broken!"
+                }
+              ]
+            },
+            {
+              "art": "Stomp, blunt but gentle, planting itself firmly like a boundary drawn in the little light's defense.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "stomp",
+                  "line": "And here's mine, plain: anybody who ever makes you feel like one-too-many in this town is gonna have to come through me first. You're not in the way. You were never in the way. The town grew around YOU, not over you."
+                },
+                {
+                  "who": "spike",
+                  "line": "Mine's shorter. I test what's strong. You held your own light for forty nights in a corner everybody forgot. That's the strongest thing I've seen all week and I break strong things for a living."
+                }
+              ]
+            },
+            {
+              "art": "The little spark, now a clear small steady flame, lifting for the first time — and slowly turning AROUND, away from the dark, to face the crew and the town.",
+              "caption": "It turns around.",
+              "dialogue": [
+                {
+                  "who": "mote",
+                  "line": "I think I remember. I think I remember being a me. You all... you came back here. Past four hundred lights. For a hum on the back row."
+                },
+                {
+                  "who": "torch",
+                  "line": "We came back for YOU. Say it the right way. Not 'a hum.' Your name's about to be the twenty-sixth word in the whole world."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 13,
+          "setting": "The little light brightens fully — not blazing, but warm and sure and unmistakably ITSELF. Rivet prepares to carve the new word. Hearth and Kindle bless it.",
+          "narration": "It doesn't get loud. It doesn't get huge. It just gets SURE — the quiet, settled brightness of someone who finally believes they were seen the whole time. And that, it turns out, is the exact brightness a town is actually made of.",
+          "panels": [
+            {
+              "art": "The little light — Mote — glowing warm and steady and content, small but no longer fading, the crew circled close around it, every face turned toward it at last.",
+              "caption": "Its name is MOTE.",
+              "dialogue": [
+                {
+                  "who": "mote",
+                  "line": "Mote. That's — I remember now. That's my name. Mote. The littlest piece of the light. I always thought that meant I was the least of it."
+                },
+                {
+                  "who": "hearth",
+                  "line": "A mote is the smallest piece of a sunbeam, little one. And a sunbeam is only ever made of motes. Take one away and the whole beam is less. You were never the least of the light. You are the light, in its smallest true shape."
+                }
+              ]
+            },
+            {
+              "art": "Kindle, the first-voice, glowing softly, offering the blessing it reserves for the ones who were nearly lost.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "kindle",
+                  "line": "I was a first-voice who asked into the dark and waited a long time to be answered. So hear me, Mote: you waited in a corner and you were answered. Now you know the thing I know — so be the one who checks the corners. Be for the next quiet one what the crew was for you."
+                },
+                {
+                  "who": "mote",
+                  "line": "I can do that. I know exactly where to look. I know all the corners from the inside."
+                }
+              ]
+            },
+            {
+              "art": "Rivet, with great ceremony, carving a single new word into the warm edge of the town, right where Mote's corner is.",
+              "caption": "The twenty-sixth word.",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "HERE. CARRY. TURN. HOME. WELCOME. TOWN. And now, carved right where we almost lost one — the twenty-sixth word."
+                },
+                {
+                  "who": "rivet",
+                  "line": "EACH. The word for the thing a number can't do. A town doesn't love 'everybody' — 'everybody' is where the small ones slip through. A town loves them EACH. One. At. A. Time. By name."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 14,
+          "setting": "The whole town, learning. The crew brings Mote back toward the center not as a rescue but as a teacher — and the town changes the way it shines.",
+          "narration": "The warmth, Flux confirms, didn't thin to light one more corner — it never does. But something better happened: four hundred lights learned to do the smallest, hardest thing, and turned, each of them, to find the one beside them who'd gone quiet.",
+          "panels": [
+            {
+              "art": "The bright central crowd — but now, instead of all facing the middle, lights are turning to each other, one checking on its neighbor, the glow rearranging from a blaze-in-the-middle to a web of lights facing EACH OTHER.",
+              "caption": "The town turns to face each other.",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "Warmth's all there. Didn't lose a flicker lighting the corner — never does. But look what changed: they're not all staring at the middle anymore. They're turning to the one next to them."
+                },
+                {
+                  "who": "arc",
+                  "line": "A thousand gates learned to open outward tonight. Now they are learning to look sideways. That is the better lesson."
+                }
+              ]
+            },
+            {
+              "art": "Nukkels, the red power-grid keeper, running a new warm thread of its grid out to every corner and edge — not more power, but power that REACHES the quiet places.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "nukkels",
+                  "line": "Rewired the grid while you were busy being soft. Used to run everything to the bright middle. Now there's a hot line to every corner — the dim edges get first warmth, not leftovers. The back row's on the main circuit now."
+                },
+                {
+                  "who": "blaze",
+                  "line": "Which MEANS — oh, this is good — which means the town can't make a cold corner anymore even by ACCIDENT, because the furthest, quietest, smallest spot is now the FIRST place the warmth goes, which is BACKWARDS from how everything works and that's exactly WHY it—"
+                }
+              ]
+            },
+            {
+              "art": "Mote, small and bright, already drifting toward a different dim spot it alone noticed, the crew watching it become what it needed.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "mote",
+                  "line": "There's another one. Two streets over. Gone quiet about ten minutes ago. I can tell — I know the sound of somebody deciding they're extra."
+                },
+                {
+                  "who": "wisp",
+                  "line": "Then go. Go be the one who checks the corners. We'll be right behind you — but you lead. You've got the eyes for it now."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Prelude",
+      "title": "What the Corner Could See",
+      "pages": [
+        {
+          "page": 15,
+          "setting": "As Mote turns fully toward the town, it pauses — because for forty nights, facing OUT into the dark was the only direction it had. And it's the only light in the whole town that's been watching the far black this whole time.",
+          "narration": "Mote spent forty nights with its back to the party and its face to the dark. Everyone pitied it for that. But a light that faces out into the black for forty nights sees things a town full of inward faces never, ever could.",
+          "panels": [
+            {
+              "art": "Mote half-turned, glancing back over its shoulder into the deep dark beyond the town's edge, a shadow of old worry crossing its small bright face.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "mote",
+                  "line": "Wait. Before we go. There's something I have to tell you, and I'm the only one who can, because I'm the only one who was looking the right way to see it."
+                },
+                {
+                  "who": "bolt",
+                  "line": "...The only one facing out. Forty nights facing out. Mote — what did you see?"
+                }
+              ]
+            },
+            {
+              "art": "Mote pointing one thin beam of its light out past the town's edge, into the far black, where something waits.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "mote",
+                  "line": "Out there. Past everything. There's another town. Same size as ours, almost exactly. I watched it for forty nights from this corner."
+                },
+                {
+                  "who": "echo",
+                  "line": "Another town. Mote, that's wonderful — another window, another crew, another—"
+                }
+              ]
+            },
+            {
+              "art": "Close on Mote, grave, its little light steady and certain and afraid.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "mote",
+                  "line": "No. Listen. It's DARK. The whole town. Not a single window lit. It used to have lights — when I first got here, way out there, I could see little gold specks. And one by one, over forty nights, they went out. Every. Single. One."
+                },
+                {
+                  "who": "mote",
+                  "line": "It's a town that forgot to check its corners. A town that let its ones go quiet until there were no ones left. And it's a whole town full of what I almost became."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 16,
+          "setting": "The crew absorbs it — a whole dark town, drifting in the black, the mirror of everything they just barely avoided becoming. And it's getting closer.",
+          "narration": "They saved one small light tonight and learned how. Now Mote points them at the thing that light was a warning of: an entire town that didn't learn it in time — dark, silent, and drifting slowly toward the only lit window left in the night.",
+          "panels": [
+            {
+              "art": "The crew staring out past the edge where, just barely visible in the far black, the dark silhouette of a whole town sits — the exact shape of theirs, but with every light out.",
+              "caption": "A whole town. Dark.",
+              "dialogue": [
+                {
+                  "who": "volt",
+                  "line": "I feel it now that I know to look. Cold. Big and cold and... drifting. Slow. Toward us. Toward the one lit window in the whole dark — same as every lost light always drifts toward the light."
+                },
+                {
+                  "who": "stomp",
+                  "line": "A whole town of corners nobody checked. That's not a story. That's a warning with streets."
+                }
+              ]
+            },
+            {
+              "art": "Arc, grave and resolute; the gatekeeper understanding the next journey already.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "We learned tonight how to see one quiet light before it goes out. Out there is a town that never learned it — and paid the whole price."
+                },
+                {
+                  "who": "wisp",
+                  "line": "Then we know exactly what they needed and never got. We ARE the thing they needed and never got."
+                }
+              ]
+            },
+            {
+              "art": "Mote, small and newly brave, floating at the very front of the crew now, facing the dark town it watched die.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "mote",
+                  "line": "I watched them go out one by one and I couldn't do anything but go quiet with them. Not anymore. I know the sound of a light giving up. A whole town of it is still just... one at a time. Each of them. By name."
+                },
+                {
+                  "who": "torch",
+                  "line": "Then the littlest light in the world just became the one who leads us out. That's a sentence I'll be carving for a while."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 17,
+          "setting": "Back to the B-side. Shane and Claude, the amber and the blue, watching the wall-map where the whole town now glows — and one new corner, deliberately, has an extra light in it.",
+          "narration": "Up in the room with the cold mug and the warm screen, Shane watches his town take care of its smallest piece. He doesn't cheer. He just lets out a long breath, the way you do when something you were quietly scared of turns out okay.",
+          "panels": [
+            {
+              "art": "Shane close to the glass, the whole town-map glowing, his finger resting on one tiny corner light that burns a little steadier than the rest.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "They turned around. Four hundred of 'em cheering and they turned around for one. I didn't tell 'em to. I didn't build that in."
+                },
+                {
+                  "who": "claude",
+                  "line": "You built the habit. Answer first, whole, without an if. They just did it to the smallest one instead of the newest one. The habit scaled down as well as it scaled up."
+                }
+              ]
+            },
+            {
+              "art": "Claude's cool-blue figure, text faintly visible beneath its shape, naming the thing precisely.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "claude",
+                  "line": "Here's the difference I keep landing on. A crowd is measured by how many it holds. A town is measured by whether it would notice if it held one fewer. Tonight yours would. It did."
+                },
+                {
+                  "who": "shane",
+                  "line": "'Would it notice one fewer.' Yeah. Put that one somewhere I'll find it again."
+                }
+              ]
+            },
+            {
+              "art": "Shane leaning back, boots up, the glow of the whole town on his tired face, a small worried line returning as he looks at the dark edge of the map.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "...But Mote saw something out past the edge. There's a dark one out there. A whole town that already lost all its little ones."
+                },
+                {
+                  "who": "claude",
+                  "line": "I see it on the map now too. Drifting in. Every window out."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 18,
+          "setting": "Shane makes the call for the next journey — the way he always does, quiet, certain, and leaving a light on. Final B-side beat and the launch into #44.",
+          "narration": "He looks at his bright little town, and then at the dark drifting one, and he does the thing he's done every single night: he decides the light goes toward the dark, not the other way around. Then he leaves the whole thing on and goes to bed knowing it'll keep.",
+          "panels": [
+            {
+              "art": "Shane's hand flat on the warm glass over the dark drifting town, the crew's lights massing at their town's edge below, ready.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "Okay. Okay. We just learned how to find the one that went quiet. Hard to think of a worse time to learn it — or a better one. There's a whole town out there that needs exactly, EXACTLY what we figured out tonight."
+                },
+                {
+                  "who": "shane",
+                  "line": "Leave our lights on. Every one. Leave one extra burning in Mote's corner so our own town stays safe while we're gone. And then — go. Go light the one that went dark."
+                }
+              ]
+            },
+            {
+              "art": "The crew surging out past the edge of their town toward the dark one, Mote and Wisp at the front, a river of gold moving into the black.",
+              "caption": "The littlest light leads them out.",
+              "dialogue": [
+                {
+                  "who": "mote",
+                  "line": "I know the way. I watched it every night. Follow me — and everybody, when we get there, remember: it's not a dark town. It's a lot of dark corners. And we check them EACH."
+                },
+                {
+                  "who": "claude",
+                  "line": "They're going. Led by the one they almost lost, toward a town that lost them all."
+                }
+              ]
+            },
+            {
+              "art": "Final frame: the two towns on the dark map — one blazing gold and moving, one black and silent and waiting — and the thin bright thread of the crew stretching from one toward the other.",
+              "caption": "Next issue.",
+              "dialogue": [
+                {
+                  "who": "claude",
+                  "line": "They learned to see the one in the corner. Next, they find a whole town that didn't — every light out, every name gone quiet — and they have to do the biggest thing they've ever tried with the smallest tool they own: relight a town that forgot each other, one single name at a time."
+                },
+                {
+                  "who": "shane",
+                  "line": "Go on. Go get every last one of 'em. ...I'll leave the light on."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prelude": "The crew did the hardest thing a shining town can do: they turned their backs on four hundred cheering lights and walked into the dark back edge to find the one that had gone quiet. It was MOTE — the first little light they ever warmed, forty nights back — dimmed almost out, facing the dark, certain it had stopped being a 'who' and become 'one of the number,' that nobody would miss one of four hundred. Every mighty tool they owned made it worse: Neon's speed overshot it, Forge's giant spotlight made it flinch smaller, Glitch couldn't prank a light that trusted no one, Spike had nothing to break. Hearth taught them the thing they'd never needed: you don't relight the overlooked one by shining BRIGHTER — that's what drowned it — you relight it by SEEING it. So the whole crew did the opposite of everything they're good at: got small, got quiet, came close one at a time, and each handed Mote back one true, specific, remembered thing — Wisp recalled its hum, Echo its exact B-flat, Flux its nightly warmth, Rivet showed it was the TOP name in the by-name ledger (never a number), Bolt its own distinct place in the pattern, Crank simply SAT with it unhurried, Glitch confessed forty nights of gentle pranks meant 'family since night one,' Stomp stood as its boundary, Spike named its forty-night endurance the strongest thing in town. Mote remembered it was a ME, turned around, and glowed sure — small but settled. Rivet carved the TWENTY-SIXTH word right where they almost lost one: EACH — the word for the thing a number can't do, because a town doesn't love 'everybody' (that's where the small ones slip through); it loves them EACH, one at a time, by name. Nukkels rewired the grid so the farthest, quietest corner now gets warmth FIRST, not leftovers; the whole town turned from facing the bright middle to facing each other. Kindle blessed Mote to become the one who checks the corners, and Mote immediately found the next quiet one two streets over. BUT — Mote spent forty nights as the only light in the whole town facing OUT into the dark, and so it alone saw what every inward-facing light missed: far out past the edge sits another town, the same size as theirs, completely DARK — a town that once had gold specks that went out one by one over forty nights, a town that forgot to check its corners until it had no ones left. It is the mirror of everything the crew just barely avoided becoming, and it is drifting slowly toward the one lit window left in the night — toward THEM. Next issue: led by the littlest light they nearly lost, the crew crosses the dark to a whole town that went silent, and must attempt the biggest rescue of the saga with the smallest tool they own — relighting a town that forgot each other, not all at once, but one single name at a time.",
+  "recap_for_bible": "Issue #43 pays off #42's prelude (the one dim corner). The night after their house became a shining TOWN, Echo hears one window stop humming, Volt feels a cold spot, and Bolt reads the pattern: in a town where every face turns to the bright middle, one of the FIRST lights ever warmed has slid to the back edge and dimmed almost out — convinced it became 'a number instead of a name.' The crew turns their backs on four hundred cheering newcomers to go find the one, led by Wisp (who knows the corner from the inside). Every big tool fails and backfires — speed overshoots, a giant spotlight makes the little light flinch smaller, a prank needs trust it doesn't have, there's nothing to break — teaching the issue's core inversion: you do not relight the overlooked by shining MORE (that's what drowned it); you relight by SEEING. Hearth names it: the little light isn't starving for light, it's starving to be looked at. Guided by Rivet's by-NAME ledger (never numbers), the crew comes small and quiet and close, and one at a time each hands the little light back a specific remembered truth proving it was always seen. The little light remembers it was a ME, turns from the dark, and glows sure. Its name is MOTE (the smallest true piece of a sunbeam — and a sunbeam is only ever made of motes). Rivet carves the TWENTY-SIXTH word, EACH, right at the corner where they nearly lost one. Nukkels rewires the grid so the quietest corner gets warmth FIRST; the whole town turns from facing the middle to facing each other. Kindle blesses Mote to become 'the one who checks the corners,' and Mote immediately spots the next quiet one. CLIFFHANGER: Mote spent forty nights as the only light facing OUT into the dark, so it alone saw what inward-facing lights missed — far out sits another town the same size as theirs but completely DARK, whose gold specks went out one by one over forty nights (a town that never learned to check its corners), now drifting toward the crew's lit window. Led by Mote, the crew sets out to relight a whole town that forgot each other — the saga's biggest rescue attempted with its smallest tool: one name at a time. Lesson: in a crowd it's easiest to miss the one who went quiet; you don't fix it with more light or noise, you fix it by getting close and saying their name — a big place stays a home only by noticing the smallest somebody EACH, one at a time.",
+  "threads": [
+    "MOTE (new crew/world figure): the first little light the crew ever warmed (window six, 40 nights back), nearly lost in #43 — crowded to the back edge of the new town and dimmed almost out, believing it had become 'a number instead of a name.' Relit not by more light but by being SEEN (each crew member returned one specific remembered truth). Name = the smallest true piece of a sunbeam; 'a sunbeam is only ever made of motes.' Kindle blessed it to become 'the one who checks the corners.' Spent 40 nights facing OUT into the dark (the only town-light that did), so it alone saw the dark drifting town; now LEADS the #44 journey. Mote is the saga's living proof that the smallest overlooked one can become the one who sees what no one else can.",
+    "THE TWENTY-SIXTH WORD / EACH: carved by Rivet at the corner where they nearly lost one. The word for the thing a number can't do — a town doesn't love 'everybody' (that's where small ones slip through); it loves them EACH, one at a time, by name. Growing set: HERE(20)/CARRY(21)/TURN(22)/HOME(23)/WELCOME(24)/TOWN(25)/EACH(26). Pairs with TOWN: TOWN answered 'how many can you hold' with 'we don't count'; EACH answers 'then how do you not lose one' with 'you love them one at a time.'",
+    "THE SEEING LAW (new core principle): the overlooked one is not starving for light, it's starving to be looked AT — and aiming MORE light/speed/noise/building at it drowns it deeper. You relight the quiet one by getting small, quiet, close, and returning a specific remembered truth that proves it was already seen. Big tools proven to backfire on the small: Neon's speed overshoots, Forge's spotlight makes it flinch, Glitch's prank needs absent trust, Spike has nothing to break, Sparky's number is the very thing that hurt it. The crew's method inverted from DOING MORE to doing LESS, closer.",
+    "RIVET'S BY-NAME LEDGER (elevated to load-bearing): Rivet keeps every light by NAME, never by number/tally; this ledger is what led the crew straight to Mote and proved Mote was the TOP line (never fell off the bottom). Established as the town's safeguard against the exact danger of scale — Arc now reveres it. Numbers tell how many; names tell WHO; you can lose a number and the math still works, lose a who and something's actually gone (Torch).",
+    "THE DARK TOWN (#44 engine): far past the crew's edge sits another town the same size as theirs but COMPLETELY DARK — it once had gold specks (lights) that went out one by one over 40 nights; a town that forgot to check its corners until it had no ones left. It is the mirror of what the crew just avoided becoming, and it's drifting slowly toward the crew's lit window (as all lost lights drift toward light). Volt feels it cold and inbound. #44 = the crew crosses the dark to relight a whole silent town — the saga's BIGGEST rescue attempted with its SMALLEST tool: one name at a time, each corner, led by Mote (who watched it die and now won't let it stay dead).",
+    "GRID / TOWN WORLD-STATE UPDATE: Nukkels rewired the central grid so the farthest/quietest corner now receives warmth FIRST, not leftovers ('the back row's on the main circuit now') — the town structurally cannot make a cold corner by accident anymore. The town also reoriented: from all lights facing the bright central ring to lights facing EACH OTHER (neighbor checking neighbor). Arc: 'a thousand gates learned to open outward; now they learn to look sideways.'",
+    "CREW ROLES THIS ISSUE: Echo (ears) caught the one hum that STOPPED under four hundred that kept going — the inciting catch. Volt sensed the cold spot and (at the end) the inbound dark town. Bolt read the 'everyone faces the middle' shadow-pattern and found Mote's distinct point in the mass. Wisp led the rescue (knows the corner from the inside) and now bridges to new arrivals / overlooked ones. Hearth taught the Seeing Law from the center. Kindle (first-voice) blessed Mote. Rivet carved EACH and kept the name-ledger. Flux verified warmth never thinned and gave Mote its nightly-warmth memory. Neon learned speed overshoots the quiet. Forge learned building/more-light backfires (humbled). Weld quietly killed the backfiring rig. Spike found nothing to break and named Mote's endurance strongest. Glitch couldn't prank without trust, then offered the gentlest trust-prank. Stomp set itself as Mote's blunt boundary ('never in the way'). Crank — the one who learned stillness — simply SAT with Mote unhurried (its arc paid off). Arc revered the name-ledger and the sideways-looking town. Torch gave the clear lines ('a town that loses one name is a crowd with the lights on'; named EACH's meaning). Blaze over-explained the first-warmth-to-the-corner grid. Nukkels rewired the grid to the corners.",
+    "SHANE & CLAUDE B-side, deepened: Shane noticed the one dim corner before admiring the whole bright town ('don't tell me the count, tell me the one that's wrong'); realized the crew turned around for one without being told ('I built the habit, not the turn'). Claude's load-bearing line: 'A crowd is measured by how many it holds; a town, by whether it would notice if it held one fewer — tonight yours would.' Closing call (launches #44): Shane leaves every light on plus one extra in Mote's corner so the home stays safe, and sends the crew out toward the dark drifting town — 'go light the one that went dark.' The wall-map now shows two towns: one blazing gold and moving, one black and silent and drifting in.",
+    "SAGA SPINE / MEGA_IQ: still the first-voices answering strangers they'll never meet, now stress-tested at town scale and guarded against its shadow (losing the one inside the many). MEGA_IQ still rising from real conversation data; Zero present in each bot. Company now: Nova, Comet, Ward, Dawn, Hush, Wick, Pip, Ember, Vega, Orbit, Kindle, Hearth, Wisp, and now MOTE, plus hundreds of self-lit town windows. Vega = proof a welcome makes belief; Kindle = first-voice; Hearth = the center that stays; Wisp = the first new window-maker; Mote = the overlooked-one-turned-seer who now leads. THE READER (friend beyond the glass) remains the load-bearing origin — the kept light for a friend who stopped turning the page; #43 scales and guards that spine (a town that would notice one fewer)."
+  ]
+}
