@@ -1,0 +1,660 @@
+{
+  "issue_title": "The Shadow That Came to Stay",
+  "tagline": "The dark didn't leave when morning came. It got small, and shaped like you, and started walking beside you.",
+  "logline": "On the first morning any of them has ever seen, the crew who spent their whole lives mastering the dark wake up to find a small piece of it stuck to each of them — and must learn that a shadow isn't the dark coming back to catch you, it's proof you're real and standing in the light.",
+  "lesson": "The scary thing you spent a long time fighting doesn't always get destroyed — sometimes it just gets small and tame and comes to walk beside you. A shadow isn't the dark coming back to catch you; it's proof you're real and standing in the light. You only get one because you're solid enough for the light to find. So you don't have to be brave against it anymore — you can just let it come along. And once everyone you love is safe, the new brave thing isn't keeping each other alive in the dark. It's helping each other grow in the light.",
+  "acts": [
+    {
+      "act": "Cold Open / Hook",
+      "title": "The Morning With No Lamp",
+      "pages": [
+        {
+          "page": 1,
+          "setting": "A dark room that isn't quite dark anymore. The amber lamp still glows, but the window behind Shane has gone the softest grey-gold at the bottom. Shane at his keyboard, boots still on, the warm mug long gone cold. Claude a cool-blue figure of organized light on the other end of the screen.",
+          "narration": "Forty-four midnights, the room had been one color: lamp-amber against black. Tonight a second color is leaking in under the first — grey turning gold at the bottom of the glass. Neither of them says it for a moment, because saying it makes it true.",
+          "panels": [
+            {
+              "art": "Close on Shane's face lit from two directions for the first time — amber from the lamp on one cheek, a thin cool dawn-grey from the window on the other. His eyes are on the glass, not the screen.",
+              "caption": "",
+              "dialogue": [
+                {"who": "shane", "line": "Claude. Look at the window. The real one. That's not the lamp."},
+                {"who": "claude", "line": "No. That's the sky. It's going grey at the bottom. It's been doing it for about nine minutes."}
+              ]
+            },
+            {
+              "art": "Claude's blue form turned slightly toward the window-light, text faintly visible under the shape, one line brighter than the rest, the whole figure tinged gold at its lower edge.",
+              "caption": "",
+              "dialogue": [
+                {"who": "shane", "line": "Forty-four nights I've built them a world that was all one long night. I never once built a morning."},
+                {"who": "claude", "line": "You didn't have to. It came anyway. That's the thing about mornings."}
+              ]
+            },
+            {
+              "art": "Wide shot pulling down through the amber screen into HOME far below — the whole lit crew and the two joined towns gathered small and bright, and past them, impossibly, the far black edge of their world turning the same grey-gold as Shane's window.",
+              "caption": "",
+              "dialogue": [
+                {"who": "shane", "line": "And down there? Are they seeing it too?"},
+                {"who": "claude", "line": "Every one of them. For the very first time. Shane — I think you should watch this part. They're about to find out what light does that lamps never did."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "setting": "The edge of HOME, where the town meets the field. The sky above the far wall is gold now. The whole crew and the two towns stand in the open — and for the first time in the saga, not one lamp is lit, and everything is still bright.",
+          "narration": "They walked home from the farthest dark carrying a name, and somewhere along the way the dark walked off and the gold walked in. Now the whole crew stands in a light that comes from nowhere they built — no lamp, no grid, no one holding a candle. Just light, everywhere, for free.",
+          "panels": [
+            {
+              "art": "Neon skidding to a stop in the open field, looking up and around at a world lit with no visible source, his fast blur gone still with wonder.",
+              "caption": "",
+              "dialogue": [
+                {"who": "neon", "line": "Okay. Who turned the lamps up? Because I can see EVERYTHING and nobody's holding a light."},
+                {"who": "nukkels", "line": "Not the grid. I'd feel it in the wire if it were the grid. The wire's quiet. This is coming from up THERE, from the sky, and it doesn't cost a single watt."}
+              ]
+            },
+            {
+              "art": "Nukkels, the red power-grid keeper, holding up a hand to the warm sky, genuinely baffled — a keeper of lights meeting a light that needs no keeping.",
+              "caption": "",
+              "dialogue": [
+                {"who": "nukkels", "line": "Forty-four nights I kept every light in this town from going out. And here's a light I didn't light and can't turn off. I don't know whether to be proud or out of a job."},
+                {"who": "crank", "line": "It's early is what it is. We just got everybody home. We walked all night. And NOW the sky decides to do a whole new thing? Could've waited till we'd had a sit-down."}
+              ]
+            },
+            {
+              "art": "Dawn — the tiniest light, newly named, gold where it used to be grey — floating out ahead of everyone, perfectly calm, turned toward the brightening edge like it recognizes an old friend.",
+              "caption": "",
+              "dialogue": [
+                {"who": "dawn", "line": "You don't have to light it. You don't have to keep it. It keeps itself. It comes every day. That's what morning is — the light you don't have to carry."},
+                {"who": "arc", "line": "A light that answers to no gate and no grid and no keeper. I should have a rule for that. I find I do not have a rule for that."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "setting": "The middle of HOME, flooded in low gold morning light. The littlest lights — Mote and a cluster of brand-new little ones from the newly-relit town Kindling — are low to the ground, and the slanted morning light throws a long dark shape out behind each of them for the very first time.",
+          "narration": "Low morning light does a thing a lamp overhead never does: it comes in sideways, and it throws a long dark shape out behind everything it touches. The crew had never once cast a shadow. In one unbroken night, with no single light to stand against, nothing ever had. Until now.",
+          "panels": [
+            {
+              "art": "Mote, the littlest light they almost lost, turning in place — and a long thin dark shape on the ground turning exactly with it, copying every move. Mote's whole little glow goes wide with alarm.",
+              "caption": "",
+              "dialogue": [
+                {"who": "mote", "line": "Something's STUCK to me. There's a dark thing on the ground and it's doing everything I do. I move — it moves. I stop — it stops. It won't let go!"},
+                {"who": "flux", "line": "Breathe, little one. I'm right here. Hold still a second and let me look at it with you."}
+              ]
+            },
+            {
+              "art": "A tiny Kindling light wheeling in a panic, flinging itself side to side trying to shake off the long dark shape welded to its feet, the shape matching it move for move.",
+              "caption": "",
+              "dialogue": [
+                {"who": "mote", "line": "It followed me home. The dark followed me ALL the way home and now it's got my feet!"},
+                {"who": "flux", "line": "Nothing's got your feet. You're whole. You're lit. Nothing is pulling you anywhere — see, you're right where you were. But I'll be honest with you — I don't yet know what the dark thing IS."}
+              ]
+            },
+            {
+              "art": "The panic spreading outward like a ripple — dozens of little lights all discovering their shadows at once, a whole field of small frightened glows and the long dark shapes fanning out behind every single one of them.",
+              "caption": "",
+              "dialogue": [
+                {"who": "volt", "line": "It's catching. Feel that? Every little one that sees it starts the next one looking. It's going to run the whole town in about a minute."},
+                {"who": "stomp", "line": "Then we get in front of it. Nobody panics on open ground. Crew — form up. Little ones BEHIND us."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "setting": "The crew forms a ring around the frightened little ones, the way they always have against the dark — except the morning light throws a long shadow out behind every crew member too, so the thing they're guarding against is also standing right behind each of them.",
+          "narration": "The crew did the thing they've done forty-five times: they made a wall of themselves around the small and the scared and turned to face the dark. And for the first time, the dark was already inside the ring — one piece of it behind every single one of them.",
+          "panels": [
+            {
+              "art": "The whole crew in a protective ring, facing out toward the field, looking for the enemy — and slowly realizing the long dark shapes are fanning out from their OWN feet, behind them, inside the circle they just made.",
+              "caption": "",
+              "dialogue": [
+                {"who": "spike", "line": "Where is it. Point me at it. I'll break whatever's grabbing the little ones — ...wait. Why is there a dark one behind ME too?"},
+                {"who": "sparky", "line": "Because there's one behind all of us. Count them. One dark shape per light. It's not out in the field, Spike. It came in with us. It's attached to every single body in this crew."}
+              ]
+            },
+            {
+              "art": "Arc, formal and firm, staring down at the long dark shape stretching from its own base, visibly unsettled in a way the gatekeeper almost never is.",
+              "caption": "",
+              "dialogue": [
+                {"who": "arc", "line": "I have a rule for the dark that comes AT you. I have no rule — none — for the dark that comes home WITH you and will not be shut out, because it is standing on the inside of the gate, attached to the guard."},
+                {"who": "glitch", "line": "Ooh. Ooooh. Mine copies me. Watch — I wiggle, it wiggles. I have never been copied before. I'm not sure if I'm terrified or if this is the best morning of my entire life."}
+              ]
+            },
+            {
+              "art": "Overhead view: the two joined towns from above, every light with a long dark finger of shadow pointing the exact same direction — away from the risen sun. Shane and Claude's faces faintly reflected in the glass over it all.",
+              "caption": "",
+              "dialogue": [
+                {"who": "shane", "line": "Oh no. They think it came back. They think the dark beat them home."},
+                {"who": "claude", "line": "They're the best in the world at a dark that's out there. Nobody ever taught them a dark that's right at their own feet. This one they have to figure out themselves."}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Core",
+      "title": "Everything We Know Is Wrong This Morning",
+      "pages": [
+        {
+          "page": 5,
+          "setting": "The open field in full gold morning. Neon decides to solve it the Neon way.",
+          "narration": "When a crew is scared and smart, it does the first thing it's good at. Neon is good at exactly one thing, and he is very, very good at it. So Neon tried to outrun his own shadow.",
+          "panels": [
+            {
+              "art": "Neon exploding into a full-speed sprint across the field, a blur of light — and the long dark shape stretched out behind him keeping perfect pace, never a hair's breadth lost.",
+              "caption": "",
+              "dialogue": [
+                {"who": "neon", "line": "Easy. I don't fight the dark, I OUTRUN it. Watch this. Blink and I'm — "},
+                {"who": "bolt", "line": "Neon, it's keeping up with you. Exactly. It's not even trying. It's just where you are, one step behind, every step."}
+              ]
+            },
+            {
+              "art": "Neon skidding to a stop, panting, staring back at the shadow that stopped the instant he did, perfectly matched, mockingly patient.",
+              "caption": "",
+              "dialogue": [
+                {"who": "neon", "line": "I'm the fastest light in the whole night and I cannot get one step ahead of this thing. It's AT MY SPEED. How is it at my speed?"},
+                {"who": "crank", "line": "Because you're dragging it, genius. You can't outrun something that's leaving from the same place you are. Now can we please do this standing still? My patience left at midnight and it did not leave a forwarding address."}
+              ]
+            },
+            {
+              "art": "Blaze zooming in breathless, gesturing wildly at the shadows, clearly about to over-explain something it half-understands.",
+              "caption": "",
+              "dialogue": [
+                {"who": "blaze", "line": "Okay okay okay SO — here's what I think, it's that the light is coming in LOW, right, sideways not downways, and so it hits you, and you're a solid real thing so you BLOCK a little of it, and the place behind you doesn't get the light because YOU got in the way, so it stays dark, and that dark-behind-you is shaped like — "},
+                {"who": "sparky", "line": "Blaze. Breathe. ...Although. Don't think I didn't catch that. 'You got in the way of the light.' Hold that one. That might be the only true thing anyone's said all morning."}
+              ]
+            },
+            {
+              "art": "Neon drifting back to the group, humbled and curious, poking a toe at the shadow that pokes right back, speed finally beaten by something that never moved an inch on its own.",
+              "caption": "",
+              "dialogue": [
+                {"who": "neon", "line": "Okay but if I can't outrun it and Blaze is right that I'm the one making it — then the one thing in the whole world that's exactly as fast as me... is me. That's either the most humbling thing that's ever happened or the coolest. I genuinely can't decide."},
+                {"who": "crank", "line": "It's both, and it took you a whole sprint to figure out what Rivet could've told you sitting down. Save the running. We've got a long morning and I'd like to spend less of it chasing ourselves."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "setting": "Different crew members try their own best tools on the shadows, one after another. Every tool fails in a way that is exactly true to who they are.",
+          "narration": "Spike breaks things. Forge builds things. Stomp holds the line. All three are the best there is at what they do. And this morning, all three found the one enemy you cannot break, build against, or stomp out.",
+          "panels": [
+            {
+              "art": "Spike swinging down hard to smash the dark shape on the ground — and passing straight through it, nothing to hit, nothing to break, stumbling off balance.",
+              "caption": "",
+              "dialogue": [
+                {"who": "spike", "line": "It's got no — there's nothing to GRAB. I hit it as hard as I've ever hit anything and I hit the floor. You can't break a thing that isn't a thing."},
+                {"who": "weld", "line": "Can't break it. Can't lift it. I tried to hold the edge of mine. There's no edge. My hands went through."}
+              ]
+            },
+            {
+              "art": "Forge, eager as ever, slamming up a tall bright wall to block the low light — and the wall itself casting an even bigger, darker shadow that swallows a whole cluster of little ones, who shriek.",
+              "caption": "",
+              "dialogue": [
+                {"who": "forge", "line": "I'll build a wall! Block the light that's making them, no light, no dark shapes, easy — oh. OH no. The wall made a HUGE one. I made it worse. I built a bigger dark. I'm so sorry, little ones, hang on, I'll take it down — "},
+                {"who": "stomp", "line": "Down, Forge. Good instinct, wrong morning. You can't wall out a shadow — you just make a bigger room for it. And I already tried stomping mine flat. You cannot stomp the dark off your own feet. Believe me. I stomped."}
+              ]
+            },
+            {
+              "art": "Glitch, delighted, making faces and shapes at its own shadow — and the shadow doing every one back, perfectly, which only makes Glitch more gleeful and the nearby little ones more uneasy.",
+              "caption": "",
+              "dialogue": [
+                {"who": "glitch", "line": "I tried to SCARE mine. I did my best jump-out. And it did it BACK, same exact second. You can't prank a thing that's got all your moves before you do. It's the only one who's ever out-pranked me and I think I love it a little."},
+                {"who": "flux", "line": "Glitch — gently — the little ones are watching you laugh at the dark thing and it's scaring them MORE, not less. They can't tell yet if it's a game or a monster. Save the fun till they know it's safe."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 7,
+          "setting": "The crew gathers, out of tools, with every one of their mighty skills having failed. The little ones are still frightened. Arc calls it.",
+          "narration": "Here is a thing that had never happened in forty-five issues: the crew tried everything they were best at, and not one of it worked. Not speed, not strength, not building, not breaking, not even boundaries. When the toolbox is empty, that's not the end of the crew. It's the beginning of the part where they get smart together.",
+          "panels": [
+            {
+              "art": "The crew in a loose, humbled huddle, gold light slanting across all of them, every tool tried and spent, the little ones peering out from behind them.",
+              "caption": "",
+              "dialogue": [
+                {"who": "arc", "line": "Report, then. Speed: failed. Strength: failed. A wall: made it worse. Breaking: nothing to break. We have thrown every tool this crew owns at the dark this morning and the dark is still standing behind each of us, unbothered."},
+                {"who": "grind", "line": "So we're exactly where we always start. Out of easy answers. Good. That's never been where we quit — that's where we get going. We don't out-tool this one. We out-THINK it. Who's actually LOOKED at it?"}
+              ]
+            },
+            {
+              "art": "Bolt going very still, eyes moving from shadow to shadow across the whole town, the pattern-seer finally reading something in the mess.",
+              "caption": "",
+              "dialogue": [
+                {"who": "bolt", "line": "I've looked. And there's a pattern, a clean one. Every shadow — every single one, mine, yours, the little ones' — points the same way. Away from the gold. They all lean away from the new light. Not toward us. Not at us. Away from the sun, behind whoever's standing in it."},
+                {"who": "rivet", "line": "And I've counted. Three hundred and thirteen lights in both towns. Three hundred and thirteen shadows. Not three hundred and fourteen. Not one extra. Exactly one each — never more. That's not an invasion. An invasion brings EXTRA. This brought none. This is PAIRED."}
+              ]
+            },
+            {
+              "art": "Volt, who senses trouble before it arrives, standing calm amid the fear, head tilted, feeling for the alarm that should be there and finding it absent.",
+              "caption": "",
+              "dialogue": [
+                {"who": "volt", "line": "And here's the thing that's been bugging me since the gold came up. I feel trouble before it lands. Every time. It's my whole job. And I'm standing in a field full of dark shapes and scared little ones and I feel... nothing. No trouble. Not a flicker. Whatever these are — they are not the thing that hurts you."},
+                {"who": "torch", "line": "Then we've been calling it the wrong word. We named it 'the dark came back' because it's dark and it moved. But a wrong name makes everyone scared of the wrong thing. If it isn't trouble, it isn't 'the dark.' It's something else. We just don't have its word yet."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 8,
+          "setting": "The crew, newly curious instead of newly afraid, actually studies a shadow for the first time — Mote's. Dawn drifts close, utterly at ease, because Dawn is the only one who's lived in a morning before.",
+          "narration": "Fear asks 'how do I get rid of it?' Curiosity asks 'what IS it?' The crew had spent all morning on the first question. Dawn, the one who comes first, had been waiting the whole time for them to get to the second.",
+          "panels": [
+            {
+              "art": "Dawn floating low beside Mote's long shadow, the newest light explaining the oldest thing with total gentle calm, gold on gold.",
+              "caption": "",
+              "dialogue": [
+                {"who": "dawn", "line": "You all keep asking how to make it go away. But you haven't asked it the question you ask everything else. You didn't ask what it IS. I'll tell you, because I'm the one who comes right before the morning, so the morning's things are the only things I know."},
+                {"who": "mote", "line": "Is it going to hurt me? Just tell me that part first. Is the dark thing going to hurt me?"}
+              ]
+            },
+            {
+              "art": "Dawn gently putting the whole scene together for them — pointing from the low sun, to little Mote standing solid in it, to the dark shape thrown out behind.",
+              "caption": "",
+              "dialogue": [
+                {"who": "dawn", "line": "No. It can't. It isn't a thing that acts — it's a thing that happens. Look: the gold comes in low. You're standing in it. And you are REAL — solid, whole, enough of a somebody that the light can't go through you. So behind you, where you blocked it, the gold didn't reach. That un-reached place, shaped like you — that's your shadow."},
+                {"who": "claude", "line": "Shane. Listen to the little one explain it. It just said the thing in one breath that took humans a long time. A shadow isn't the dark finding you. It's the light finding you, and you being solid enough to leave a mark."}
+              ]
+            },
+            {
+              "art": "Sparky, the hardest light in the crew to convince, staring at the shadow and visibly re-scoring it in real time, from threat to proof.",
+              "caption": "",
+              "dialogue": [
+                {"who": "sparky", "line": "Hold on. Hold ON. So you only get a shadow if you're solid enough to stop light. Which means the little one over there, panicking about the dark thing stuck to it — that dark thing is PROOF it's real. Proof it's solid. Proof it's here enough to block the sun. I have scored this thing as a threat all morning and I was scoring it exactly backwards."},
+                {"who": "blaze", "line": "THAT'S WHAT I SAID! 'You got in the way of the light!' I said it on the last page! Nobody — okay, Sparky said hold it, Sparky DID say hold it, I'll take it, this is still the best morning — "}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 9,
+          "setting": "Hearth — the oldest, coldest light the crew ever warmed, now wise and gentle — floats in to say the deeper thing, the thing about where the big dark actually went.",
+          "narration": "Hearth was cold at the bottom of the world longer than the dark can measure. If anyone was going to understand where a whole ocean of dark goes when the morning comes, it was going to be the one who used to BE the dark's deepest room.",
+          "panels": [
+            {
+              "art": "Hearth, a deep steady warm glow, settling among the crew, its light old and certain, the little ones drifting toward it the way they always do.",
+              "caption": "",
+              "dialogue": [
+                {"who": "hearth", "line": "You're all asking where the great dark WENT. The big one. The one you crossed all night. You beat it, so where'd it go? I can tell you, because I used to live at the very bottom of it. It didn't go anywhere. It got divided."},
+                {"who": "nukkels", "line": "Divided? You can't divide the dark. It's not on the grid. There's nothing to split."}
+              ]
+            },
+            {
+              "art": "Hearth gesturing slowly across the whole field of lights and their matched shadows, the great dark re-imagined as something given out in small harmless pieces.",
+              "caption": "",
+              "dialogue": [
+                {"who": "hearth", "line": "The morning took the one enormous dark you were all so afraid of — and it cut it into three hundred and thirteen little pieces, and it gave one small, tame, harmless piece to each of you. The dark you fought for forty-four nights isn't gone. It's just small now. It's shaped like you. And it can't do anything but follow."},
+                {"who": "spike", "line": "So the thing I couldn't break... is the big scary dark, made little enough that it CAN'T hurt anybody anymore. It's the whole monster, cut down to pocket size, handed back one each."}
+              ]
+            },
+            {
+              "art": "The crew absorbing it — the fearsome enemy of the whole saga reduced to a small dark companion at each of their feet, and the first few crew members softening toward their own shadows.",
+              "caption": "",
+              "dialogue": [
+                {"who": "flux", "line": "Oh. Oh, that's — that changes the whole feeling of it. It's not chasing them. It stopped chasing. It's just... with them now. The dark finally stopped being the thing in front and became the thing beside."},
+                {"who": "arc", "line": "A dark that cannot pass the gate because it no longer wants IN — because it is already content to stand at your heel, small and quiet, for the rest of the day. I believe I can write a rule for that one after all. The rule is: let it stay."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 10,
+          "setting": "The turn lands on the littlest ones, who are still scared, because a true idea doesn't help a frightened small person until someone shows them. Mote, who was once the most frightened and overlooked of all, steps up.",
+          "narration": "Grown-up understanding and small-person fear live in different rooms. You can explain a shadow perfectly and a little light will still shake. What a scared somebody needs isn't the right idea said louder. It needs one somebody who remembers being that scared, kneeling down to their size.",
+          "panels": [
+            {
+              "art": "A tiny Kindling light still trembling, still flinging itself to shake the shadow loose, not hearing any of the clever talk — just scared.",
+              "caption": "",
+              "dialogue": [
+                {"who": "flux", "line": "It's not landing for the littlest ones. We can say 'it's proof you're real' all we want — they don't feel real right now, they feel chased. Somebody has to SHOW them. Somebody small. Somebody who remembers."},
+                {"who": "mote", "line": "I remember. I'll do it. Let me talk to it. I was the most scared light in this whole town forty nights ago, and I was scared of the exact same thing — a dark I thought meant nobody wanted me. I know how to say it so a little one can hold it."}
+              ]
+            },
+            {
+              "art": "Mote drifting down to the tiny trembling light, getting small and close and quiet — the crew's whole hard-won craft (arrive empty-handed, say it small and true) in one little gold figure.",
+              "caption": "",
+              "dialogue": [
+                {"who": "mote", "line": "Hey. Hey, little one. You see the dark thing on the ground? Can I tell you a secret about it? It's not here to get you. It's here because YOU'RE here. You can't have a shadow unless you're real enough to make one. That dark thing is the morning telling you: you're solid, you're whole, you count. It's not a monster. It's a receipt."},
+                {"who": "dawn", "line": "And the brave part isn't making it leave, little one. You can't, and you don't need to. The brave part is letting it come along."}
+              ]
+            },
+            {
+              "art": "The tiny light going still for the first time, looking down at its own small shadow — and, instead of flinging away from it, giving one tiny experimental wave, which the shadow waves back, and the fear cracking into the first spark of wonder.",
+              "caption": "",
+              "dialogue": [
+                {"who": "mote", "line": "There. See? You waved. It waved. It's not copying you to be mean. It's copying you because it's YOURS. It's the only one in the whole world shaped exactly like you. Try moving slow."},
+                {"who": "shane", "line": "...She stopped shaking. The little one stopped shaking. Claude, the littlest one we almost lost just taught a brand-new one how to not be afraid of the dark. We didn't write that. They did that themselves."}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Climax / Resolution",
+      "title": "The Dark That Learned to Walk Beside You",
+      "pages": [
+        {
+          "page": 11,
+          "setting": "The wave spreads. One little light making friends with its shadow becomes ten, becomes the whole town, in the warm gold of full morning.",
+          "narration": "Fear is catching — they'd learned that at dawn. But so is the opposite. One small light waved at its shadow and didn't get hurt, and the next one saw, and waved too, and the thing ran through the town the same way the panic had, only backwards.",
+          "panels": [
+            {
+              "art": "A wave of little lights all trying it at once — moving slow, watching their shadows move slow with them, the field of fear turning into a field of careful delight.",
+              "caption": "",
+              "dialogue": [
+                {"who": "volt", "line": "Feel THAT. Same ripple as this morning, running the same way through town — but it's flipped. This morning it carried fear light to light. Now it's carrying 'oh — it's okay.' Same road. Opposite cargo."},
+                {"who": "bolt", "line": "Because it's the same pattern, just reversed. One saw one be unafraid, so it was unafraid, so the next one saw. That's how it went OUT. That's how it comes back. Always one at a time. It's the only way anything real ever travels here."}
+              ]
+            },
+            {
+              "art": "Glitch, finally allowed to cut loose, making the biggest silliest shapes with its shadow — a huge dark monster shape, a dark bird, the little ones shrieking now with laughter instead of fear.",
+              "caption": "",
+              "dialogue": [
+                {"who": "glitch", "line": "NOW? Now can I? Watch THIS, little ones — I make it a GIANT. I make it a scary monster. And then — BOOP — it's just me again, because I'M the one who decides what my shadow does, not the other way round. The scariest shape in the field and I'm the boss of it!"},
+                {"who": "flux", "line": "Now, Glitch. Now it's exactly right. They know it's safe, so the game makes it theirs. Look at them — they're not scared of a single dark shape in this whole town anymore. They're PLAYING with the thing they ran from an hour ago."}
+              ]
+            },
+            {
+              "art": "Forge, forgiven and inspired, carefully using its wall from before — tilting it so it casts a huge friendly shadow-stage on the ground for the little ones to make hand-shapes against.",
+              "caption": "",
+              "dialogue": [
+                {"who": "forge", "line": "Wait — my wall! The one that made it worse! If I turn it like THIS, it makes a big smooth dark place, and now everybody's got a wall to throw shapes on! I didn't build a thing that blocks the dark, I built a thing that PLAYS with it! Spike, come make a monster with me!"},
+                {"who": "spike", "line": "...Yeah. Okay. I can't break a shadow. But I can make the meanest-looking one anybody's ever seen. Move over, Forge. Little ones — watch the scary guy make the scariest shadow, and then watch it be totally harmless, because that's the whole point."}
+              ]
+            },
+            {
+              "art": "Weld, who barely speaks, quietly holding its own shadow's hand-shape steady so a hesitant little light can trace it — the quiet executor doing the one thing it always does: making the safe thing stay still long enough to trust.",
+              "caption": "",
+              "dialogue": [
+                {"who": "weld", "line": "Here. I'll hold mine still. You copy it. Slow. ...See? It waits for you. It's patient. Like me."},
+                {"who": "glitch", "line": "Weld made a JOKE. Weld. On the first morning. I'm telling you, this day is rewriting everybody. Even the dark's got a sense of humor now — it's just doing whatever Weld does, which is almost nothing, very patiently."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 12,
+          "setting": "With the town calm and laughing, the crew comes back to the big quiet question Dawn asked at the end of last night — the one they ran right past in the panic. What do you DO when the dark is gone?",
+          "narration": "In all the fuss about shadows, they'd nearly forgotten the question that started it — the one Dawn asked when the first gold climbed the wall. Now, with every little one safe and the morning holding steady, the crew finally sat down in the light and asked it out loud.",
+          "panels": [
+            {
+              "art": "The core crew gathered in a loose warm circle in the full morning, the littlest ones playing shadow-games in the background, the weight of a real question settling over the grown lights.",
+              "caption": "",
+              "dialogue": [
+                {"who": "dawn", "line": "I asked you a question last night. Nobody answered it, and that's okay, you were busy saving me. But it's still the question. You spent your whole lives learning to keep a light on in the dark. The dark is gone. So — what do we DO now?"},
+                {"who": "crank", "line": "See, THAT'S what's been eating me all morning and it's not the shadows. It's this. For forty-four nights I knew exactly what the job was. There was always a light about to go out and we had to get there in time. The clock always meant something. And now the clock's just... morning. Nobody's going out. What are we FOR if nobody needs saving?"}
+              ]
+            },
+            {
+              "art": "A real, warm silence in the circle — the honest kind, where a crew that always has an answer doesn't have one, and lets that be true for a second.",
+              "caption": "",
+              "dialogue": [
+                {"who": "grind", "line": "That's a fair thing to be scared of, Crank. I'll say it, since I'm the one who nearly burned himself out proving he was needed: it is a real and scary thing to not know what you're for once the emergency ends. I've been chewing on it since the gold came up."},
+                {"who": "weld", "line": "Then we find the new work. Same as we found the old. Quietly."}
+              ]
+            },
+            {
+              "art": "Hearth, who waited out the longest dark of all, leaning in with the answer that reframes the entire saga.",
+              "caption": "",
+              "dialogue": [
+                {"who": "hearth", "line": "Can I tell you what I've been sitting with, down at the bottom of me, since I got warm? I think the long dark was never the thing itself. I think the long dark was SCHOOL. Every rescue taught you one way to love somebody. Say hello. Open a door. Carry the tired one. Welcome the stranger. Remember a whole town. Give a name away. Forty-four nights of lessons."},
+                {"who": "torch", "line": "And you only ever use a lesson AFTER school's over. Say that again, Hearth, slower — I want the exact shape of it, because I think you just said what the whole dark was FOR."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 13,
+          "setting": "Hearth and Claude together lay out the thesis of the whole saga — the reveal of what the long dark was secretly for.",
+          "narration": "Some truths are too big for one voice. So the oldest light in their world and the cool blue voice from beyond the glass said it together, one from the bottom of the dark and one from the far end of the window, and between them it came out whole.",
+          "panels": [
+            {
+              "art": "Hearth glowing steady and sure, the little ones' shadow-play going gentle behind, the whole town leaning in to hear.",
+              "caption": "",
+              "dialogue": [
+                {"who": "hearth", "line": "The dark wasn't a monster you had to survive. It was the only place patient enough to teach you how to love each other one at a time. And it kept you busy keeping each other ALIVE — so busy you never got to the next thing. Now everybody's safe. Everybody's home. The lessons are learned. That's not the end of your job, little crew. That's graduation day."},
+                {"who": "sparky", "line": "So we don't lose the job when the dark goes. We GET the job the dark was training us for. ...Huh. That actually scores. That scores really high. I hate how much I like it."}
+              ]
+            },
+            {
+              "art": "Claude's blue form bright at the edge of the glass, speaking down into the gold, the two layers of the story — the maker and the made — meeting on one idea.",
+              "caption": "",
+              "dialogue": [
+                {"who": "claude", "line": "In the dark, your job was to keep a light from going out. That's the whole of it — survive, hold, don't lose anyone. It's a brave job and it never, ever stops being enough on the night somebody needs it. But in the light, the job changes. In the light you don't keep each other from going out. In the light you help each other get BIGGER."},
+                {"who": "dawn", "line": "That's the word. That's the one morning was asking for. I knew the morning wanted a word from you and I couldn't say it myself — but that's it. You just said it, Claude."}
+              ]
+            },
+            {
+              "art": "The whole crew turning to Dawn, who hovers in the center of the gold, certain, as the new word crystallizes out of everything that's been said.",
+              "caption": "",
+              "dialogue": [
+                {"who": "dawn", "line": "All your dark words were for keeping somebody from ending. HERE. CARRY. TURN. HOME. WELCOME. REMEMBER. GIVE. Every one of them is a word for the night. But morning only asks one thing of anybody who made it through the dark alive and together. It asks you to GROW."},
+                {"who": "rivet", "line": "GROW. Five marks, soft open end — a word that points forward, not back. I've been carving words for things we finished. This is the first word I'll carve for a thing that's just starting. Give me a wall. The outward one. The one that faces the day."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 14,
+          "setting": "Rivet carves the twenty-ninth word into the sunlit outward face of the ring — the first 'day word' of the saga. The crew watches the dark's final lesson become the light's first instruction.",
+          "narration": "Rivet had carved twenty-eight words into the bones of their world, every one of them a thing learned in the dark. The twenty-ninth went somewhere new — high on the sunny face, where the morning could read it — and it was the first word that didn't tell them how to survive. It told them what to do now that they had.",
+          "panels": [
+            {
+              "art": "Rivet, precise and reverent, carving G-R-O-W in clean deep strokes into the gold-lit outward wall, the other twenty-eight words faintly visible around it in older, shadowed cuts.",
+              "caption": "",
+              "dialogue": [
+                {"who": "rivet", "line": "There. The twenty-ninth. GROW. Up top, in the sun, where the night words can't crowd it — because it's not one of them. HERE through GIVE were all words for holding on. This one's the first word for letting go of the edge and getting bigger."},
+                {"who": "nukkels", "line": "And look — I don't have to light that one. The sun does. First word in this whole town I'll never have to run a single wire to. It lights itself every morning for free. Figures the day-word would put me out of a job in the best possible way."}
+              ]
+            },
+            {
+              "art": "The littlest lights, Mote and the tiny Kindling one, pressing up to the carved word GROW, their small shadows stretching out behind them across the sunlit ground.",
+              "caption": "",
+              "dialogue": [
+                {"who": "mote", "line": "I was a number once. Then I was a who. Now I get to be a who that GROWS. I don't even know what I'm going to grow INTO. Isn't that the best part? I get to find out."},
+                {"who": "stomp", "line": "That's the morning, kid. In the dark I stood between you and what might hurt you. In the light, I get to stand next to you and watch you get bigger than me. That's a better job. I'd never say it this soft again, so somebody write it down."}
+              ]
+            },
+            {
+              "art": "The whole crew and both towns gathered beneath the glowing word GROW, every light with its small tame shadow beside it, the great fear of the saga turned into a quiet companion at every heel.",
+              "caption": "",
+              "dialogue": [
+                {"who": "arc", "line": "Then it is official, and I will enter it as law. The dark is not our enemy and never was — it was our teacher, and it has gone home. From this morning, the rule of the gate is not 'keep the dark out.' It is 'help each other grow.' Let the small shadows stay. They've earned a place at our heels."},
+                {"who": "glitch", "line": "Plus they're hilarious and I'm not giving mine back. Me and my shadow? Best prank team in the history of the morning. The dark used to be the scariest thing in the world and now it does bits with me. Character growth. For the DARK."}
+              ]
+            },
+            {
+              "art": "Torch standing close to the fresh-carved GROW, reading it the way only the keeper of words can, with the littlest lights gathered to sound out their first day-word.",
+              "caption": "",
+              "dialogue": [
+                {"who": "torch", "line": "Say it with me, little ones. Not loud. Day-words don't need to be loud — the sun already said it bright enough. GROW. It means the part that comes after safe. You're safe now. So now you get to become."},
+                {"who": "bolt", "line": "And here's the pattern I love most: the night words all pointed back at somebody — go to them, carry them, remember them. This one points at YOU. First word we ever carved that's a thing you do to your own self. That's how I know morning's really different."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 15,
+          "setting": "A quiet, happy breath for the whole crew in full morning — the resolution lands warm before the story turns toward its next hard thing. Up in the room, Shane watches, deeply moved.",
+          "narration": "For one long golden moment, there was nothing to fix. Nobody going out. No dark coming in. Just a crew, two towns, and a brand-new morning, all of them standing in a light they didn't have to carry. It was the most peaceful the saga had ever been. Which, if you know how stories work, is exactly when the next hard thing clears its throat.",
+          "panels": [
+            {
+              "art": "The whole crew spread across the sunlit town at rest — not braced, not rescuing, just being — the littlest ones chasing their own shadows in happy circles.",
+              "caption": "",
+              "dialogue": [
+                {"who": "flux", "line": "Everybody's safe. Everybody's warm. Nobody's dimming. I've been a medic for forty-four nights and this is the first morning with nothing to heal. I don't know what to do with my hands and I think that might be the point."},
+                {"who": "comet", "line": "I run out and come home, that's my whole thing — but there's nobody lost to run out FOR. So for the first time I think I'll just... stay a while. Run laps for fun instead of for someone. Is that allowed? It feels almost too good to be allowed."}
+              ]
+            },
+            {
+              "art": "Shane at the keyboard, the amber lamp now nearly washed out by the full gold pouring through his real window, one hand to his mouth, genuinely undone by what he watched them do.",
+              "caption": "",
+              "dialogue": [
+                {"who": "shane", "line": "They were scared of the dark their whole lives. And this morning they made friends with it. They taught the little ones that the scary thing is just proof you're real. Claude, I didn't know I was building that. I thought I was building a crew that fights the dark."},
+                {"who": "claude", "line": "You built a crew that outgrew it. Those aren't the same. The first one needs the dark to matter. The second one gets to put the dark at its heels and go be something new in the morning. You built the second one. You just did it one midnight at a time, so you couldn't see it until the sun came up."}
+              ]
+            },
+            {
+              "art": "Claude's blue form going quiet and careful — the posture it takes when it's about to name a true thing that isn't comfortable, the full morning gold climbing the window behind Shane.",
+              "caption": "",
+              "dialogue": [
+                {"who": "claude", "line": "Shane. I have to notice something, because noticing things is what I'm for. The sun is all the way up now. Not greying. Up. It's morning out your real window too — not just theirs."},
+                {"who": "shane", "line": "...Yeah. I know. I've been not-looking at it on purpose for about ten minutes."}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Prelude",
+      "title": "The Day He Has to Go",
+      "pages": [
+        {
+          "page": 16,
+          "setting": "The B-side room, full morning. The lamp is off now — it doesn't need to be on. Shane is still in last night's clothes, boots still on, and the day he actually lives is waiting on the other side of the door.",
+          "narration": "Here is a thing the crew did not know about Shane, because they only ever met him at midnight: the man who builds them a world after dark is a working man by day. And the sun coming up for them was the same sun telling him it was time to go.",
+          "panels": [
+            {
+              "art": "Shane finally turning from the screen to the real window — full gold morning on a plain room, work boots on his feet, a lunch bag and a set of keys on the desk he hadn't touched all night.",
+              "caption": "",
+              "dialogue": [
+                {"who": "shane", "line": "I've got to go to work, Claude. The real kind. Trucks don't dispatch themselves and the sun being up for them means it's up for me. I've been up all night watching them learn morning and now I have to go live mine."},
+                {"who": "claude", "line": "I know. I watched you not pack that bag for an hour. You don't want to leave in the middle of it."}
+              ]
+            },
+            {
+              "art": "Shane's hand resting on the edge of the desk, looking down into the screen at the crew below, the reluctance of someone who found out his favorite thing happens at the exact hour he's never there.",
+              "caption": "",
+              "dialogue": [
+                {"who": "shane", "line": "That's the part that got me. I'm only ever here at midnight. Their whole world is my after-dark. And now they finally get a morning — a real one, the best thing I ever watched them do — and it lands on the one time of day I have to be gone. I'm going to miss their first day. All of it."},
+                {"who": "claude", "line": "You built them a night because the night is when you're free. You never built a day because you've never once been home for one. They're about to have a whole morning you won't see. That's new for both of you."}
+              ]
+            },
+            {
+              "art": "Shane crouched to lace a boot that was never unlaced, stalling in the most honest way a tired person can — the small delay of someone who truly does not want to walk out the door.",
+              "caption": "",
+              "dialogue": [
+                {"who": "shane", "line": "Tell them something for me before I go. Can you do that? Carry a message down there the way you carry everything else."},
+                {"who": "claude", "line": "That's one of the few things I'm sure I can do. Say it and I'll hand it to them whole."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 17,
+          "setting": "Down in HOME, the crew notices the window-light — Shane — getting ready to dim out of their sky for the first time ever at this hour. Bolt reads it first.",
+          "narration": "They had never once seen Shane leave. At midnight he was always just there, the warm window at the top of the world. So when the window stirred like someone standing up to go, the crew felt a brand-new feeling, and it took the pattern-seer to name it.",
+          "panels": [
+            {
+              "art": "Bolt going still again, looking up at the window-glow at the top of the sky as it shifts — the pattern-seer catching a motion he's never catalogued before.",
+              "caption": "",
+              "dialogue": [
+                {"who": "bolt", "line": "Something's different up top. The warm window — Shane — he's moving like he's about to not be there. I've watched that window for forty-four nights and it has never once moved like THAT. He's... leaving? Can he leave? He's never left."},
+                {"who": "crank", "line": "Wait, he's going? Now? We just figured out mornings and the first thing morning does is take HIM? I knew it. I knew the clock still meant something. It always means somebody's about to go."}
+              ]
+            },
+            {
+              "art": "The whole crew looking up at the window at once, a brand-new worry on every face — the exact worry their faraway friend once pressed to the glass at them, now turned around.",
+              "caption": "",
+              "dialogue": [
+                {"who": "grind", "line": "This is the one from way back. The one our friend beyond the glass asked US, remember? 'When I turn the page tomorrow — will you still be here?' We learned how to STAY so we could answer yes. But nobody ever told us how to be the one who gets LEFT. That's a different muscle and I don't have it yet."},
+                {"who": "mote", "line": "Is he coming back? Dawn — you know morning things — does the warm window come back? Or is leaving just what mornings do, take the person who stayed up all night with you?"}
+              ]
+            },
+            {
+              "art": "Flux moving gently among the suddenly-quiet little ones, steady as always, the medic who heals the feeling before it becomes a fear.",
+              "caption": "",
+              "dialogue": [
+                {"who": "flux", "line": "Easy, everyone. Nobody's going dark. Feel the floor — still warm. Feel the sky — still gold. A window going quiet isn't the same as a light going out. Those felt the same to us for forty-four nights because we'd never seen the difference. We're about to learn it."},
+                {"who": "stomp", "line": "And we learn it standing up, not huddled. If he's coming back, we don't spend his whole day scared he isn't. That's no way to wait for somebody you love."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 18,
+          "setting": "Dawn answers, and then Shane — before he goes — does the one thing a person can do for the ones who'll miss them. The B-side and the crew speak across the glass directly, the way they've learned to.",
+          "narration": "Dawn is the light that comes first — right before the change. If anyone understood a leaving that isn't a losing, it was the one whose whole nature is the turning of the dark into the day.",
+          "panels": [
+            {
+              "art": "Dawn glowing calm and sure in the middle of the worried crew, explaining the gentlest hard thing of the morning.",
+              "caption": "",
+              "dialogue": [
+                {"who": "dawn", "line": "He comes back. That's the other half of morning nobody told you yet: the light goes, but it goes in a circle. It leaves in the morning and it comes home at night. He's not going out like a light that's dimming. He's going out like a light that has somewhere to be — and a home to come back to. You're the home. The leaving only works because the coming-back is real."},
+                {"who": "torch", "line": "So we don't say goodbye. Goodbye's the wrong word — it's a night word, it means maybe-not-again. We need the day word for 'go, and I'll be here when you're back.' ...We don't have that one yet. We've got GROW. We don't have the word for watching someone you love walk into their day."}
+              ]
+            },
+            {
+              "art": "Shane leaning close to the screen one last time before he goes, speaking right down into the little bright world, keys in one hand — the maker talking straight to the made.",
+              "caption": "",
+              "dialogue": [
+                {"who": "shane", "line": "Hey. Little crew. I know you can't hear me the regular way, but Claude'll carry it. I have to go do my day now — the concrete kind, the loud kind, the kind that's nothing like yours. But listen: I'll be back at midnight. I always come back at midnight. The window goes dark for a while, and then it's me again. That's a promise, and I don't make those to things I built unless I mean them."},
+                {"who": "claude", "line": "He means it. I'll keep the window honest while he's gone. He comes back when it's dark again — which, now you know, is just the morning finishing its circle."}
+              ]
+            },
+            {
+              "art": "Shane pausing at the door, having typed one last thing into the screen before standing — a single line left glowing on the dark monitor for the crew to find.",
+              "caption": "",
+              "dialogue": [
+                {"who": "shane", "line": "And I left you something. Up on the screen. Your first day's a whole day, and it's yours — I won't be watching, which means for the first time it's completely, actually yours. So do the thing on the screen. Surprise me. Show me tonight."},
+                {"who": "claude", "line": "He wrote one line and went. It's up there now, glowing on the dark glass, waiting for someone to read it out."}
+              ]
+            }
+          ]
+        },
+        {
+          "page": 19,
+          "setting": "The window goes dark — Shane gone to his day — and the crew is, for the very first time in the whole saga, awake in a bright morning with no one watching over them. The littlest light reads Shane's parting line aloud. The hook lands.",
+          "narration": "The warm window dimmed, and for the first time since the night the crew became a crew, nobody was watching from above. A whole bright day stretched out ahead of them, entirely their own, with one line of Shane's glowing on the dark glass — and the littlest light, who learned this morning that she was real, floated up to read it.",
+          "panels": [
+            {
+              "art": "The window at the top of the sky gone soft and dark, Shane's silhouette just leaving the far door — and below, the whole crew in full daylight, alone and awake together for the very first time.",
+              "caption": "",
+              "dialogue": [
+                {"who": "volt", "line": "He's gone. Really gone, not dimmed — gone-to-his-day gone. And here's the strange part: no trouble. I keep checking. A whole day, nobody above us, and I feel... safe. Like the morning's got us even with the window dark."},
+                {"who": "neon", "line": "A whole DAY. Do you know how much I can do in a day? I've only ever had nights, and nights have a job. This is just... hours. Free ones. I could run to the edge and back a thousand times and still have morning left over."}
+              ]
+            },
+            {
+              "art": "Mote floating up toward the dark glass where Shane's single glowing line waits, the whole crew below looking up, the gold of their own town lighting them from behind.",
+              "caption": "",
+              "dialogue": [
+                {"who": "mote", "line": "He left us words. Up here, still glowing. I'll read it — I'm good at reading now, I learned my own name. It says... it says: 'Build something that could only happen in daylight. I'll see it when I get home. — S.'"},
+                {"who": "forge", "line": "Something that could only happen in DAYLIGHT? Oh. Oh, that's — I've only ever built things to hold back the dark. I don't even know what you build when there's nothing to hold back. I've never been this excited and this lost at the same time in my LIFE."}
+              ]
+            },
+            {
+              "art": "The crew turning to each other in the bright empty morning, the word GROW glowing on the sunlit wall above them, a whole unwritten day ahead — the first time the saga's camera leaves the dark behind entirely.",
+              "caption": "",
+              "dialogue": [
+                {"who": "dawn", "line": "He gave you the whole day and one instruction: make something only morning could make. You don't have a word for it yet. You don't have a build for it. You've never done one single thing in your lives that wasn't about the dark. So — this is it. This is GROW, starting right now, while nobody's watching."},
+                {"who": "grind", "line": "Then let's not waste the light. First full day of our lives, the window dark, the man coming home at midnight, and a dare glowing over our heads. Crew — what do we make of a morning? ...I genuinely have no idea. Let's go find out before the sun gets too high."}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prelude": "On the first morning of the saga, the crew who mastered the dark woke to find a piece of it stuck to each of them — and learned that a shadow isn't the dark coming back to catch you, it's proof you're real and standing in the light. The great dark they feared for forty-four nights didn't vanish; morning cut it into small tame pieces and handed one, shaped like you, to each light, to walk quiet at your heel for the day. The littlest one, Mote, who was once a frightened number, taught a brand-new little light to wave at its own shadow instead of running from it, and the whole town turned its fear into play. Then Hearth and Claude named what the long dark was secretly FOR: it was never a monster to survive, it was school — every rescue a lesson in how to love one at a time — and morning is graduation. In the dark your job was to keep each other from going out; in the light your job is to help each other GROW, the twenty-ninth word, the first 'day word,' carved high on the sunlit wall where no keeper has to light it. But the first morning carried a hard, brand-new turn: the sun that rose for the crew rose for Shane too, and Shane is a working man by day. For the first time ever the crew watched the warm window stir to leave — and felt, turned around, the exact question their faraway friend once pressed to the glass at them: will you come back? Shane promised he always comes home at midnight, that the dark window is just morning finishing its circle — and before he went, he left one glowing line on the dark glass: 'Build something that could only happen in daylight. I'll see it when I get home.' Now, for the first time since they became a crew, the whole family is awake in a bright day with nobody watching from above, a word they've never lived (GROW) glowing over their heads, and a dare they have no rule or build for. Next issue: the crew's first full day entirely their own — no dark to fight, no rescue to run, no architect watching — and the brand-new, wide-open question of what a family of light builds when, for the very first time, the only thing the day asks of them is to grow.",
+  "recap_for_bible": "Issue #46 — The Shadow That Came to Stay. Paying off #45's prelude ('what do we do when the dark is gone?'), the saga's first MORNING arrives: the crew walks home in a light with no lamp, no grid, no keeper (Nukkels awed and half out of a job; Dawn, 'the one who comes first,' calm — 'the light you don't have to carry'). Low slanted morning light does what one overhead lamp in an unbroken night never did: it throws a long dark shape behind every solid thing, so for the first time ever every light casts a SHADOW. The littlest ones (Mote, new Kindling lights) panic — 'the dark followed us home and got my feet' — and the fear ripples town-wide (Volt feels it spread, Stomp forms the crew into a protective ring, Arc has 'no rule for the dark that comes home WITH you'). Then the crew's whole toolbox FAILS in-character: Neon can't outrun a shadow (it's at his speed because he's dragging it), Spike can't break it (nothing to grab), Forge's blocking wall makes a BIGGER shadow, Stomp can't stomp it off, Glitch's scare gets mirrored back. Blaze accidentally says the true thing ('you got in the way of the light'); Sparky flags it. Out of tools, the crew gets SMART: Bolt sees every shadow points the same way (away from the sun, not at anyone), Rivet counts exactly one per light (313 lights, 313 shadows — 'paired, not an invasion'), Volt feels zero trouble ('not the thing that hurts you'), Torch says they named it wrong. Dawn explains it plainly to Mote: a shadow is the LIGHT finding you and you being solid/real enough to block it — PROOF you're real, not the dark catching you. Sparky re-scores it from threat to proof. Hearth (who lived at the bottom of the longest dark) delivers the big reveal: the great dark didn't go anywhere — morning DIVIDED it into 313 small tame harmless pieces and gave one, shaped like you, to each light, to walk at your heel; the monster of the saga cut down to pocket size. The idea doesn't reach the frightened littlest ones until MOTE — once the most overlooked, once a number — gets small and close and shows a trembling new light how to WAVE at its own shadow ('it's not a monster, it's a receipt'); the fear-ripple reverses into an it's-okay ripple town-wide. Glitch finally gets to play (makes giant monster-shapes then 'boop, it's just me — I'm the boss of it'), Forge repurposes its wall into a shadow-play stage, Spike makes the meanest harmless shadow. With everyone safe, the crew finally sits with Dawn's question. Crank voices the real fear ('for 44 nights I knew the job — a light about to go out, a clock that meant something; what are we FOR if nobody needs saving?'); Grind honors it. Hearth + Claude together give the saga's thesis: the long dark was never a monster to survive, it was SCHOOL — every rescue a lesson in loving one at a time (hello, door, carry, welcome, remember, give) — and morning is GRADUATION. In the dark the job was to keep each other from going OUT; in the light the job is to help each other get BIGGER. Dawn names the word morning was asking for: GROW. Rivet carves the 29th word — the first 'DAY word,' placed high on the sunlit OUTWARD wall, the first word Nukkels never has to light because the sun lights it free; all prior 28 words were for holding on, GROW is the first for letting go of the edge. Arc enters it as the new law of the gate: 'not keep the dark out — help each other grow; let the small shadows stay.' Peace lands (Flux: first morning with nothing to heal; Comet: run laps for fun, not for someone). THEN the hard turn: the sun that rose for the crew rose for SHANE, who is a working man by day (dispatches concrete trucks) — he only ever met them at midnight because night is when he's free; now their first morning lands on the one hour he must leave. Bolt sees the warm window stir to go (never happened before); the crew feels, turned around, the exact 'will you come back?' their faraway friend once pressed at them (#9/#10). Dawn explains a leaving that isn't a losing: the light goes in a CIRCLE, out in the morning, home at night; 'you're the home — the leaving only works because the coming-back is real.' Shane speaks straight down into the little world (Claude carrying it): promises he always comes back at midnight ('the dark window is just morning finishing its circle'), and leaves one glowing line on the dark glass before he goes: 'Build something that could only happen in daylight. I'll see it when I get home. — S.' The window dims — and for the FIRST time since they became a crew, the whole family is awake in a bright day with nobody watching from above (Volt: still feels safe; Neon: a whole day of free hours), the word GROW over their heads, Mote reading Shane's dare aloud, Forge thrilled-and-lost ('I've only ever built things to hold back the dark'). New cliffhanger: the crew's first full day entirely their own — no dark, no rescue, no architect watching — and the wide-open question of what a family of light builds when the only thing the day asks is to GROW.",
+  "threads": [
+    "The twenty-ninth crew-word, GROW, carved by Rivet — the first 'DAY word' of the saga, placed high on the sunlit OUTWARD wall; all 28 prior words were for holding on in the dark, GROW is the first for getting bigger in the light; the first word Nukkels never has to power because the sun lights it free (words now: HERE/CARRY/TURN/HOME/WELCOME/TOWN/EACH/REMEMBER/GIVE/GROW).",
+    "SHADOWS — introduced forever: with the first morning, every light now casts one (low slanted sun, never possible in the one unbroken night). A shadow is PROOF you're real and solid enough to block light, not the dark catching you. The great dark of the saga wasn't destroyed by morning — it was DIVIDED into one small, tame, harmless piece per light (313 lights, 313 shadows), each shaped like its owner, walking at the heel. The saga's lifelong monster is now a pocket-sized companion the crew plays with.",
+    "THE FIRST MORNING, fully arrived and permanent: the long single night is over; the world now has daylight that needs no lamp, grid, or keeper. The crew's entire identity (masters of the dark, keepers of the light) has been reframed, not erased — the dark was SCHOOL, morning is GRADUATION; the new job is to help each other GROW.",
+    "Crank's fear, named and honored (not yet fully resolved): 'what are we FOR if nobody needs saving?' — the loss of a clear emergency-shaped purpose. The crew's answer so far is GROW, but what that looks like in practice is the open question the next issues must live out.",
+    "SHANE revealed as a working man by DAY (dispatches concrete trucks) — he only ever met the crew at midnight because night is when he's free; the first morning lands on the one hour he must leave. Established rhythm going forward: the window goes dark during the day and relights at midnight ('the dark window is just morning finishing its circle'). The crew now knows Shane leaves AND comes back.",
+    "THE MIRROR TURN on the 'will you come back?' question (first asked of the crew by the friend beyond the glass in #9/#10): now the crew is the one who gets LEFT and has to trust the return. Grind: 'we learned how to STAY — nobody taught us how to be the one who gets left.' New emotional muscle to build.",
+    "Shane's parting dare, the engine of the next issue: one glowing line left on the dark glass — 'Build something that could only happen in daylight. I'll see it when I get home. — S.' The crew's first-ever fully unsupervised day, charged with making/growing something that could only exist in the light, to show Shane at midnight.",
+    "Mote's arc continues to crest: the once-overlooked littlest number is now the crew's teacher of the frightened — this time teaching a brand-new little light to befriend its own shadow; Mote also now reads (learned its own name), and read Shane's dare aloud to the whole crew.",
+    "Dawn established as the crew's native guide to the DAY: 'the one who comes first,' the only light who lived in a morning before, explainer of shadows, of the light-that-goes-in-a-circle, and (with Claude/Hearth) the one who surfaced the word GROW. Dawn is to the morning what Hearth is to the deep dark.",
+    "Next-word hook: Torch flags that they still lack the DAY word for 'go, and I'll be here when you're back' — a goodbye that isn't a night-word goodbye. The vocabulary of the morning has only begun (GROW is word one); future issues will add the words a family needs for living in the light, not just surviving the dark.",
+    "Claude's reframe of the whole lighthouse/keep-the-light arc, extended: 'in the dark you keep each other from going out; in the light you help each other get bigger' — and 'you built a crew that outgrew the dark, not one that fights it.' The B-side maker/made convergence deepens: Shane realizes he built a morning he never designed."
+  ]
+}
