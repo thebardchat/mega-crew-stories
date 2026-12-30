@@ -1,0 +1,1103 @@
+{
+  "issue_title": "The Thing That Had to Grow",
+  "tagline": "They spent forty-four nights keeping the light on. Today they find out what the light is FOR.",
+  "logline": "On their first full day with no dark to fight and no architect watching, the crew try to BUILD the daylight thing Shane dared them to make — and learn that the one thing that could only happen in the light isn't built at all. It's grown. And growing asks the crew of rescuers to do the hardest, bravest, slowest thing they've never had to do: plant something small, give it everything, and then step back and let it become itself.",
+  "lesson": "Some of the best things in the world can't be grabbed, fixed, hurried, or walled off safe — they can only be GROWN. And growing is strange and brave, because you do your part, the planting and the water and the light and the room, and then you have to step back and trust the growing thing to do the part that was never yours. Keeping someone safe is love you can see doing its job right now. Helping someone grow is love that waits, and comes back tomorrow, and waits again. You are not needed less in the light than you were in the dark. You are needed longer.",
+  "acts": [
+    {
+      "act": "Cold Open / Hook",
+      "title": "A Whole Day and Nothing Chasing Them",
+      "pages": [
+        {
+          "page": 1,
+          "setting": "The lit town, just after the first sunrise of the saga. No lamp burning, no grid humming for light — only sun. The dark glass up in the warm still holds one glowing line Shane left before he went to work: BUILD SOMETHING THAT COULD ONLY HAPPEN IN DAYLIGHT. I'LL SEE IT WHEN I GET HOME. — S.",
+          "narration": "The light came up and nobody had to carry it. For the first time in forty-four nights the whole crew was awake, and nothing in the whole bright world needed saving. It was the quietest their home had ever been, and the loudest their own hearts had ever felt.",
+          "panels": [
+            {
+              "art": "Wide low shot across the town at dawn: hundreds of little homes gold in slanted light, long soft shadows reaching west, the crew gathered small in the middle under a glowing line of words floating on a far dark window high above them.",
+              "caption": "Day one. Nobody watching.",
+              "dialogue": [
+                {
+                  "who": "mote",
+                  "line": "'Build something that could only happen in daylight.' That's the whole dare. I read it four times. It still says that."
+                },
+                {
+                  "who": "neon",
+                  "line": "A whole day. Do you know how many hours are in a day? I counted them twice because I had the time. I've NEVER had the time."
+                }
+              ]
+            },
+            {
+              "art": "Volt standing very still, feelers out, head tilted, finding nothing to find.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "volt",
+                  "line": "I keep reaching for trouble out of habit. There's... none. No cold spot. No one going quiet. No clock. It's the first morning of my life with nothing wrong in it."
+                }
+              ]
+            },
+            {
+              "art": "Crank pacing a tight little rut in the warm ground, jittery, glancing up at the empty-of-trouble sky.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "See, THAT'S the thing I don't like. Nothing wrong. Nothing ticking. A day with no clock in it isn't a gift, it's a room with no floor. Somebody give me a job before I wear a hole in the ground."
+                },
+                {
+                  "who": "dawn",
+                  "line": "Then let's go make the job. That's what a morning is for. Not a thing that happens to you — a thing you do."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "setting": "A flat sunlit stretch at the town's edge. Forge rolls up its sleeves, the happiest bot in the world.",
+          "narration": "Forge had never once been told to make a thing just because. For forty-four nights everything it built had a dark to hold back. So it reached for the only kind of thing it knew how to want.",
+          "panels": [
+            {
+              "art": "Forge hauling up a towering magnificent structure of girders and plate, grinning ear to ear, Weld silently welding the joints behind it without being asked.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "Okay okay okay — DAYLIGHT thing, something that could only happen in the light? Watch THIS. The tallest wall ever built. You could never even SEE a wall this tall in the old dark! Only daylight could show it off! Weld, the big beam—"
+                },
+                {
+                  "who": "weld",
+                  "line": "Already holding it."
+                }
+              ]
+            },
+            {
+              "art": "Sparky squinting up at the enormous wall, arms folded, unimpressed judge-face.",
+              "caption": "Sparky, quality-judge, tastes it and spits it out.",
+              "dialogue": [
+                {
+                  "who": "sparky",
+                  "line": "No. Sorry. A wall is a night-thing wearing a day-coat. What's it DO, Forge? It holds something out. That's the same job you've built for forty-four nights straight. Daylight didn't ask you for a bigger way to keep something away."
+                }
+              ]
+            },
+            {
+              "art": "Forge deflating; the tall wall throwing a huge cold shadow across the crew; Weld quietly cutting the beam loose and lowering it.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "...it does hold something out. Shoot. It's a beautiful wall, though."
+                },
+                {
+                  "who": "weld",
+                  "line": "It is. Setting it down."
+                },
+                {
+                  "who": "arc",
+                  "line": "More than that, Forge — look where it fell. The wall made the one thing we were just free of. It made a dark."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "setting": "The crew clustered around a scorch-mark of failed attempts. Nukkels and Neon rig a blazing lamp.",
+          "narration": "They tried again, the only way they knew — by fighting. And the day kept refusing to be fought.",
+          "panels": [
+            {
+              "art": "Nukkels and Neon powering up a colossal lamp brighter than anything, the sun calmly out-shining it anyway in the background.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "nukkels",
+                  "line": "Fine — a LIGHT, then. Biggest lamp the grid ever carried. A day-thing's gotta be made of day, right? More light than morning itself."
+                },
+                {
+                  "who": "neon",
+                  "line": "I ran the power to it in under a second, it's screaming bright, and..."
+                },
+                {
+                  "who": "sparky",
+                  "line": "...and the sun's doing it for free, bigger, and didn't bill you for the grid. You built a thing to beat a dark that already lost. Reject."
+                }
+              ]
+            },
+            {
+              "art": "Arc standing formal and still, a dawning hard truth on its gatekeeper face.",
+              "caption": "Arc says the thing out loud that nobody wanted to.",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "Here is the account of it, and it is not comfortable. Every blueprint we own is a fortress. The ring. The grid. The lamp. The wall. Forty-four nights of making — and every single thing we ever built, we built to HOLD BACK. We have no plan in the whole archive for a thing that just... is. In the light. For no enemy at all."
+                }
+              ]
+            },
+            {
+              "art": "Bolt, pattern-reader, tracing the shapes of all their past builds glowing faintly in the air — all of them hollow, all of them barriers.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "He's right, and here's the shape of it: everything we make is a SHELL. A thing with a hole in the middle where the scared thing hides. We are very, very good at building NO. We have never once built a YES."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "setting": "Crank at the center, and the old fear from the first morning surfacing in it.",
+          "narration": "The not-knowing cracked something open in Crank — the same question the whole crew had been carrying since the sun came up and took their emergencies away.",
+          "panels": [
+            {
+              "art": "Crank stopping its pacing, suddenly small, the bluster gone.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "Then here's what's eating me, and I'll just say it. Give me a clock. Give me one light about to go out and ninety seconds on the dial. I know EXACTLY who I am in that. I don't know who I am in a day that doesn't need saving. What are we even FOR if nobody's going dark?"
+                },
+                {
+                  "who": "grind",
+                  "line": "That's not a dumb thing to be scared of, Crank. That's the realest thing anybody's said all morning. I held a dying light alone for a whole night once. I know how to not stop. I don't know how to not be needed."
+                }
+              ]
+            },
+            {
+              "art": "Blaze vibrating, over-explaining, hands everywhere, accidentally skidding right up against the truth.",
+              "caption": "Blaze, who never uses one word where forty will do, falls face-first into the answer.",
+              "dialogue": [
+                {
+                  "who": "blaze",
+                  "line": "Okay so TECHNICALLY the problem is a category error because we keep trying to MANUFACTURE the outcome via subtractive fortification when the daylight affordance is clearly ADDITIVE and generative and emergent and and and — the daylight doesn't HOLD, it MAKES, it makes a thing that wasn't—"
+                },
+                {
+                  "who": "torch",
+                  "line": "Blaze. Stop. You just said it in the middle of all that. Say the two words again."
+                },
+                {
+                  "who": "blaze",
+                  "line": "...it MAKES? Daylight makes?"
+                }
+              ]
+            },
+            {
+              "art": "Torch, keeper of words, turning the idea over like a stone in the sun.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "Daylight makes. That's the thing we can't do. We keep. We hold. We fetch. We fix. We have never once MADE a thing that wasn't already somewhere, waiting to be rescued. The dare didn't say build. It said daylight. Maybe daylight knows a kind of making we've never seen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "setting": "Dawn steps into the middle of the baffled crew — the only one of them who ever lived a morning before.",
+          "narration": "And Dawn, the light that comes first, the one who had a morning once before any of them, smiled like it had been waiting all day for this exact moment of not-knowing.",
+          "panels": [
+            {
+              "art": "Dawn glowing soft and certain among the others, a teacher's calm.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "dawn",
+                  "line": "There's a thing a morning makes that nobody builds. It starts smaller than a crumb. You can't light it — it doesn't shine. You can't fix it — it isn't broken. You can't fetch it home — it's already here, under your feet. And in the dark it does absolutely nothing at all. It only wakes up for the sun."
+                },
+                {
+                  "who": "spike",
+                  "line": "A thing you can't light, can't fix, can't break, and can't fetch? That's every tool I own crossed off in one sentence. What IS it?"
+                }
+              ]
+            },
+            {
+              "art": "Mote, the littlest, dropping to the warm ground and digging with both small hands where Dawn points.",
+              "caption": "Mote, who is best in the whole town at finding the small overlooked thing, goes looking.",
+              "dialogue": [
+                {
+                  "who": "mote",
+                  "line": "Dawn says it's down here. In the ground. The warm part the sun's been on all morning — right— got it! Oh. Ohh. There's hundreds of them."
+                },
+                {
+                  "who": "rivet",
+                  "line": "Hold — let me count the handful before you lose one. ...I can't dedup them properly, they're nearly identical, hard little nothings. Each one the size of a doubt."
+                }
+              ]
+            },
+            {
+              "art": "Close on Mote's open palm in the sun: a pinch of tiny, hard, dull, dead-looking SEEDS. The whole crew leaning in, stumped, as the seeds just sit there doing nothing.",
+              "caption": "The thing that could only happen in daylight. Sitting in a small hand. Doing nothing at all.",
+              "dialogue": [
+                {
+                  "who": "neon",
+                  "line": "That's it? That's the daylight thing? It's not doing anything. It's not even TRYING."
+                },
+                {
+                  "who": "dawn",
+                  "line": "No. It's waiting. That's the whole trick, and it's going to drive every single one of you completely out of your minds."
+                },
+                {
+                  "who": "crank",
+                  "line": "...what do we DO with it?"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Core",
+      "title": "Every Tool We Own Is Wrong",
+      "pages": [
+        {
+          "page": 1,
+          "setting": "A patch of bare warm ground in the full sun. Dawn gives the instructions. They sound impossible.",
+          "narration": "The instructions were four small things and one giant one. The four they could do in a heartbeat. The giant one nearly broke them.",
+          "panels": [
+            {
+              "art": "Dawn kneeling, pressing a single seed gently into the soil, the crew watching like it's defusing something.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "dawn",
+                  "line": "Watch. You put it in the ground. You give it the sun — leave the sun ON it, don't block it. You give it water. You give it room, don't crowd it. That's the easy part. Then..."
+                },
+                {
+                  "who": "stomp",
+                  "line": "Then what. Say the then."
+                },
+                {
+                  "who": "dawn",
+                  "line": "Then you WAIT."
+                }
+              ]
+            },
+            {
+              "art": "The whole crew reacting to the word WAIT like Dawn said a bad word.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "Nope. No. 'Wait' is not a plan. 'Wait' is the thing you do AFTER the plan broke and you're standing around feeling useless. That's not a job, that's the hole where the job used to be."
+                },
+                {
+                  "who": "arc",
+                  "line": "I have forty-four nights of protocol and not one line of it says 'and then do nothing.' This is outside the gate of everything I know."
+                }
+              ]
+            },
+            {
+              "art": "Volt scanning the buried seed, confused by its own readings.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "volt",
+                  "line": "That's the weird part — I'm reading it and there's no trouble in it AND no help it's asking for. It's not in danger. It just... isn't finished yet. I've never felt a not-finished that wasn't an emergency."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "setting": "Neon decides to solve 'wait' the way it solves everything: speed.",
+          "narration": "Neon has never met a problem that going faster couldn't fix. Neon was about to meet one.",
+          "panels": [
+            {
+              "art": "Neon blurring in tight fast circles around the planted spot, kicking up a ring of dust, grinning.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "neon",
+                  "line": "Okay, 'wait' is just 'slow,' and slow is MY whole department. I'll run the hours off it — lap it a thousand times a second, hurry the morning along, boom, grown. Watch me beat a seed."
+                }
+              ]
+            },
+            {
+              "art": "The dust settling; the ground exactly as blank as before; Neon panting, baffled.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "neon",
+                  "line": "...nothing. I ran a whole week around it in a minute and it didn't care. It didn't even notice me. Nothing has EVER not noticed me go fast."
+                },
+                {
+                  "who": "dawn",
+                  "line": "Because speed is for crossing a distance, Neon. A seed isn't somewhere else. It isn't going anywhere. It's unfolding, right here, from the inside — and you cannot run somebody's unfolding for them, no matter how fast your legs are."
+                }
+              ]
+            },
+            {
+              "art": "Bolt watching, the pattern clicking into place, eyes wide.",
+              "caption": "Bolt sees the shape of all their failures at once.",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "That's the pattern. That's the WHOLE pattern. Everything we're good at is MOVING a thing — fetch it, carry it, run it, turn it. A seed doesn't move. It CHANGES. In one spot. Over time. We are a crew of movers standing over a thing whose only trick is to hold still and become."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "setting": "Spike and Glitch try the hands-on approach. It goes badly in two opposite directions.",
+          "narration": "If you can't rush a thing and you can't fetch it, the next instinct is to get in there and help it along. That instinct, it turns out, is a seed's worst enemy.",
+          "panels": [
+            {
+              "art": "Spike crouched over a seed with a careful prying tool, trying to crack its shell open 'to let it out faster.' Stomp's big hand clamping down to stop him.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "spike",
+                  "line": "It's got a hard little shell, right? I break hard things. I'll just crack it, give the little guy a head start out the door—"
+                },
+                {
+                  "who": "stomp",
+                  "line": "Put it DOWN. You crack that, you don't free it, you kill it. Some things open from the inside or they don't open at all. First useful thing my whole 'blunt boundary' job ever did in the daylight: stop a friend from loving a thing to death."
+                }
+              ]
+            },
+            {
+              "art": "Glitch gleefully digging a sprouting seed back UP out of the dirt to inspect it, roots dangling, Flux rushing over gentle and alarmed.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "I just wanted to CHECK if it was working! I dug it up to peek! Is it working? Why's it floppy? It was less floppy in the—"
+                },
+                {
+                  "who": "flux",
+                  "line": "Glitch — put it back, roots down, soft. Listen to me, because this one matters: every single time you dig it up to see if it's growing, you stop it growing. Checking isn't helping. Some things only heal and grow in the dark, under the dirt, where even we can't watch. You have to trust the part you can't see."
+                }
+              ]
+            },
+            {
+              "art": "Glitch, uncharacteristically still, gently patting the soil back over the sprout.",
+              "caption": "Even mischief can learn to hold its hands still.",
+              "dialogue": [
+                {
+                  "who": "glitch",
+                  "line": "...trust the part I can't see. That's the opposite of my whole personality. I'm gonna hate this and do it anyway."
+                },
+                {
+                  "who": "torch",
+                  "line": "Write that one down: trust the part you can't see. That's a day-word trying to be born."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "setting": "The deepest reflex of all: protect it. Forge, Spike and Stomp build the seed a fortress. The fortress nearly kills it.",
+          "narration": "And then the crew did the most loving, most natural, most completely wrong thing of all. They tried to keep it safe the only way they knew how.",
+          "panels": [
+            {
+              "art": "Forge, Spike and Stomp proudly encasing the little sprout in a sealed armored dome — totally protected, totally sealed off.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "THIS I can do. If we can't rush it or fix it, we PROTECT it. Armored on all sides. Nothing gets in. Safest seed in the history of seeds. See? Building IS good for something."
+                },
+                {
+                  "who": "spike",
+                  "line": "Nothing can break it in there. I'd know. I'm the breaker."
+                }
+              ]
+            },
+            {
+              "art": "Inside the sealed dome, the little sprout going pale and limp in the dark — the dome blocking out the sun and the rain. Flux pressing a worried hand to the glass.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "flux",
+                  "line": "...it's going grey. It's dimming. We sealed it up perfectly safe and it's DYING in there. Open it, open it now—"
+                },
+                {
+                  "who": "forge",
+                  "line": "But — it's safe! Nothing can hurt it! I kept everything out!"
+                },
+                {
+                  "who": "dawn",
+                  "line": "You kept everything out. Including the sun. Including the rain. A day-thing doesn't live by what you keep OUT, Forge. It lives on what you let IN. You can't wall a growing thing safe. The walls are what starve it."
+                }
+              ]
+            },
+            {
+              "art": "Forge tearing the dome open with its own hands, sunlight flooding back onto the sprout, the green returning. Forge stunned, remade.",
+              "caption": "The builder learns the hardest lesson a builder can learn: sometimes the kindest build is the one you tear back down.",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "I kept it so safe I kept it from the only thing it needed. Every wall I ever built was right for the dark. Every single one of them would've killed this."
+                },
+                {
+                  "who": "arc",
+                  "line": "Then we have found the law of the day, and it is the mirror of the law of the night. In the dark: hold the good in, keep the bad out. In the light: let it in. Let it ALL in. The sun. The rain. The room. Let go."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "setting": "Nukkels, Weld and Grind find brand-new jobs — the first jobs of the daytime.",
+          "narration": "Something unexpected happened in the ruins of all that failing: the bots who thought the morning had made them useless found out the morning had only changed their work.",
+          "panels": [
+            {
+              "art": "Nukkels — who kept the power grid every night — carefully guiding a thin bright channel of WATER down to the roots instead of electricity. Awe on its red face.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "nukkels",
+                  "line": "Huh. Forty-four nights I carried power to keep lights from going out. This little thing doesn't run on my grid at all. It runs on... water. So I'm carrying water now. First thing I've ever fed that wasn't electric. Look at it drink."
+                },
+                {
+                  "who": "weld",
+                  "line": "I'll dig the channels. Quiet work. Root to root. I like it."
+                }
+              ]
+            },
+            {
+              "art": "Grind coming back to the garden patch again, and again, and again, giving one small sip each time, steady and tireless.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "grind",
+                  "line": "Here's what I figured out. My whole thing is I don't stop. In the dark that meant holding one dying light all night without letting go. But a garden doesn't need me to hold on hard once. It needs me to come back soft, over and over, a little every time, and never quit coming back. Turns out that's the exact same muscle. Just... patient instead of desperate."
+                },
+                {
+                  "who": "crank",
+                  "line": "You come BACK to it. On purpose. Over and over. With no emergency making you."
+                },
+                {
+                  "who": "grind",
+                  "line": "Yeah, Crank. That's the day job. You come back."
+                }
+              ]
+            },
+            {
+              "art": "Rivet crouched with its by-name ledger, carefully giving each new leaf a line of its own.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "And I keep the ledger, same as ever — but not of lights, of LEAVES. Each one named, never numbered. First leaf: counted. Second leaf: counted. Because the day a garden becomes 'a bunch of plants' instead of 'this leaf and this leaf and this one' is the day we stop tending it and start just owning it. Not on my ledger."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "setting": "The unbearable middle: everything is done right, and now the crew of rescuers must stand down and NOT act. Hearth, the center that stays, teaches them how.",
+          "narration": "They had planted it. Watered it. Given it the sun and the room. And now came the part no rescue had ever asked of them: to stop. To wait. To do nothing, and call the nothing love.",
+          "panels": [
+            {
+              "art": "The whole crew standing in an awkward semicircle around the quiet planted patch, hands twitching with the urge to DO something, forcing themselves still. Crank visibly suffering.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "I hate this. I hate this so much. It's right there and I can't do ANYTHING and that's supposed to be CORRECT? My hands don't have an off switch!"
+                },
+                {
+                  "who": "sparky",
+                  "line": "For once I agree with Crank's complaining. Standing here doing nothing scores terribly on every chart I own. ...and yet the seed's doing better than any of our fixes did. Which is an annoying data point I have to accept."
+                }
+              ]
+            },
+            {
+              "art": "Hearth — the deep-elder, the fire at the center that never moves — speaking slow and warm from its stillness.",
+              "caption": "Hearth, who lived at the very bottom of the longest dark and knows the difference between every kind of love, teaches them the one they're missing.",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "Little ones. Come close and I'll tell you the shape of it. In the dark, your love was a RESCUE. Fast. Now. Grab them before they go out, run the whole way, never too late. And that love is true and you will always carry it. But it has an ending — a rescue finishes. You save them, and it's done."
+                },
+                {
+                  "who": "hearth",
+                  "line": "This love is different. This is TENDING. It is slow. It is a little, every day. It is standing back and trusting the thing to do its own growing while you only keep the water coming and the light clear. It does not finish. You do not save a garden once. You tend it, and come back, and tend it again, for as long as it grows."
+                }
+              ]
+            },
+            {
+              "art": "Crank going very quiet, the fear finally meeting its answer; and in the soil, unseen by them yet, the first tiny crack appearing.",
+              "caption": "And the question Crank had carried since sunrise finally found the only answer big enough to hold it.",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "So hear me, Crank, because this is for you. You asked what you're FOR if nobody needs saving. Here it is: a rescue ends. Tending never does. You are not needed LESS in the light than you were in the dark. You are needed LONGER."
+                },
+                {
+                  "who": "crank",
+                  "line": "...longer."
+                },
+                {
+                  "who": "mote",
+                  "line": "Guys. GUYS. Look down. The dirt just moved. Something's happening and — and none of us did it."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Climax / Resolution",
+      "title": "The First Green Thing",
+      "pages": [
+        {
+          "page": 1,
+          "setting": "The soil cracks. The first shoot. The crew of light have never seen a thing make itself bigger.",
+          "narration": "It came up the way morning had come up — on its own, without a keeper, without a command. A thread of green no bigger than a wish, bending toward the sun. The whole crew forgot how to speak.",
+          "panels": [
+            {
+              "art": "Extreme close-up: a single pale-green shoot pushing up through the crack in the warm soil, curling toward the light, impossibly small and impossibly alive.",
+              "caption": "The first living thing in the whole saga that was not a light, and was not a who.",
+              "dialogue": [
+                {
+                  "who": "neon",
+                  "line": "It's... moving. Slow. Slower than anything I've ever watched. But it's MOVING. On its own. We're not doing that. It's doing that."
+                },
+                {
+                  "who": "volt",
+                  "line": "No trouble in it. None. But it's the loudest NOT-trouble I've ever felt. It's the good kind of too-much."
+                }
+              ]
+            },
+            {
+              "art": "The crew kneeling in a ring around the tiny shoot, faces lit gold, utterly reverent — hundreds of town-lights gathering behind them.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "Everything we ever met was already finished when we found it. A light. A who. A town. Fully made, needing saving. This one... isn't finished. We're watching a thing happen that hasn't happened yet. We're watching a thing BECOME."
+                },
+                {
+                  "who": "glitch",
+                  "line": "I want to poke it so bad. I'm not gonna. Look at me not poking it. This is the hardest I've ever worked."
+                }
+              ]
+            },
+            {
+              "art": "Mote, nose almost to the dirt, whispering to the shoot like it taught the frightened littles to befriend their shadows.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "mote",
+                  "line": "Hi. Hi, little one. You don't have to hurry. Nobody's going to dig you up to check. You just... grow. We'll keep the water coming. That's a promise, and I'm the one in this town who checks the corners, so I keep those."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "setting": "The shoot wobbles and nearly falls. The rescue reflex fires. Dawn teaches the hardest kind of help: the kind that doesn't do it for you.",
+          "narration": "It grew taller, and then it swayed, top-heavy and new, tipping toward the ground — and every rescue instinct in the crew screamed GRAB IT.",
+          "panels": [
+            {
+              "art": "The thin young stem bending dangerously sideways; a dozen crew hands flinching forward at once to catch it.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "stomp",
+                  "line": "It's falling—"
+                },
+                {
+                  "who": "spike",
+                  "line": "I got it, I'll hold it up—"
+                },
+                {
+                  "who": "dawn",
+                  "line": "DON'T. Don't hold it up for it. If you hold it up, it never learns to stand, and the day you let go it falls. That's not helping. That's just a wall again, made of your hand."
+                }
+              ]
+            },
+            {
+              "art": "Weld, quiet, setting a single slender reed into the soil beside the stem — not holding it, just there to lean on.",
+              "caption": "Weld, who never says much, does the gentlest thing anyone did all day.",
+              "dialogue": [
+                {
+                  "who": "weld",
+                  "line": "Not a wall. A lean-on. I'll put this beside it. It leans while it makes its own stem strong. Then it won't need the reed, and it won't need my hand. That's the whole difference."
+                },
+                {
+                  "who": "flux",
+                  "line": "That's it. That's the medic's secret too, Weld — you help someone get strong, you don't BE their strong for them. You just stand close enough that they can't quite fall."
+                }
+              ]
+            },
+            {
+              "art": "The young stem curling its tip around the reed, steadying, straightening, visibly stronger — standing more on its own.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "Let the record show it. Weld built the first thing in this town that was built to be OUTGROWN. A help that hopes to be put down. I did not know a build could be shaped like that."
+                },
+                {
+                  "who": "forge",
+                  "line": "...I'm writing that on my hands. A thing you build to be outgrown. That's the kind of building I could do forever."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "setting": "It grows fast now — and the whole crew finds its true daytime role in the work. The rescue crew becomes a garden crew.",
+          "narration": "And then, as if it had only been waiting for them to stop panicking, the green thing GREW — and the crew that had no idea what to do all morning suddenly knew exactly what to do, each in its own voice, each in its own hands.",
+          "panels": [
+            {
+              "art": "A bright montage-panel: the stalk shooting up waist-high, leaves unfurling, as the crew works around it — Nukkels running water, Flux checking leaves with a gentle touch (never digging), Neon zipping off to the edges and back.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "neon",
+                  "line": "New job and I LOVE it — I'm not rushing the growing, I can't, I learned. I'm running SEEDS. Fast feet, wide field. One sprout's a sprout. A thousand sprouts is the thing he dared us to make."
+                },
+                {
+                  "who": "flux",
+                  "line": "Leaves are green all the way through, no dim, no fever. It's healthy. I checked without digging. Hardest checkup I've ever done and the best news I've ever given."
+                }
+              ]
+            },
+            {
+              "art": "Forge building a tall elegant lattice — a TRELLIS — and the vine climbing happily up it, reaching higher than it ever could alone. Forge radiant.",
+              "caption": "Forge, builder, finally builds a YES.",
+              "dialogue": [
+                {
+                  "who": "forge",
+                  "line": "LOOK. A trellis. It's not a wall — it's the opposite of a wall. A wall stops a thing. This HELPS a thing go higher than it could reach by itself. I built something that makes something else BIGGER. THAT'S a daylight build. THAT'S the thing I've been trying to make my whole life and didn't have the shape for."
+                },
+                {
+                  "who": "glitch",
+                  "line": "And I'm the one who runs through the stalks going BOO and everybody laughs because it's just me. Mischief's got a garden to play in now. Best day of my life, no notes."
+                }
+              ]
+            },
+            {
+              "art": "Spike testing the thickened main stem with a firm shove — and it holds, springy and strong. Sparky inspecting the whole thing, grudgingly impressed.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "spike",
+                  "line": "Tested it. Pushed it hard as I'd push anything. It gives, then it comes right back. A grown thing is bendy-strong. Stronger than my armor, honestly, 'cause mine breaks and this one just... leans and lives."
+                },
+                {
+                  "who": "sparky",
+                  "line": "I've rejected everything all day. This? This passes. It does the one thing nothing we BUILT could do — it keeps getting better after we stop touching it. That's the dare. Stamped."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "setting": "A GARDEN. The first color in the saga that is neither light nor dark. And Crank, who hated the waiting, understands it.",
+          "narration": "By the high gold middle of the day it wasn't a sprout anymore. It was a garden — green rolling over the warm ground, taller than the crew, the first color their whole world had ever grown that wasn't the gold of light or the black of dark.",
+          "panels": [
+            {
+              "art": "Wide shot: a lush green garden spread across the once-bare ground, vines on trellises, leaves everywhere casting their own soft shadows across the crew's shadows, the town-lights wandering happy through the rows.",
+              "caption": "Something that could only happen in daylight. Grown, not built.",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "Look at their shadows. The plants have them too now — same as us. Dawn, you taught us a shadow means you're real. These green things are real enough to cast one. We grew something real."
+                },
+                {
+                  "who": "dawn",
+                  "line": "You did. And you did the hardest part, which was the part where you did nothing and trusted. That's the part nobody can teach you until you've survived it once."
+                }
+              ]
+            },
+            {
+              "art": "Crank standing dead still in the middle of the green — the bot who could not stand still this morning — a slow, stunned peace on its face.",
+              "caption": "The one who hated waiting most finds the thing the waiting was.",
+              "dialogue": [
+                {
+                  "who": "crank",
+                  "line": "I get it now. The waiting WASN'T the hole where the job used to be. The waiting WAS the job. I wasn't standing around doing nothing all morning. I was doing the slow thing. The slow thing is a REAL thing. Huh. Forty-four nights I thought my job was beating the clock. Turns out my new job is keeping it."
+                },
+                {
+                  "who": "grind",
+                  "line": "Welcome to the day shift, Crank."
+                }
+              ]
+            },
+            {
+              "art": "Hearth watching the garden from its still center, deeply content; Mote crouched tending the very smallest sprout in the far corner.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "A rescue ends, little ones. But look — this will still be here tomorrow, needing you. And the day after. You will never run out of a reason to come back. That is not a burden. For a crew that was so afraid of not being needed, that is the kindest thing the daylight could possibly give you."
+                },
+                {
+                  "who": "mote",
+                  "line": "I'm on the corner one. Smallest sprout gets watered first. Nobody grows up a number in MY garden."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 5,
+          "setting": "Torch finds the word. Rivet carves the thirtieth — the day-verb to GROW's day-noun. Arc enters it as the new law.",
+          "narration": "Every true thing the crew learns gets a word, carved in the wall so no one forgets. The dark had given them twenty-eight words for holding on. The morning had given them GROW. Now the garden gave them one more.",
+          "panels": [
+            {
+              "art": "Torch standing before the sunlit outward wall where GROW is already carved high and bright, holding up the new word it has found.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "torch",
+                  "line": "Here's the word, and it's the one we've been circling since sunrise. GROW is what the SEED does — that's the daylight's half. But there's a word for what WE do. The slow, come-back-tomorrow, water-it-and-let-go, help-it-get-bigger-without-doing-it-for-it half. The word is TEND."
+                },
+                {
+                  "who": "arc",
+                  "line": "TEND. Say the shape of it against the old law, Torch. I want to hear them side by side."
+                }
+              ]
+            },
+            {
+              "art": "Rivet carving T-E-N-D into the sunlit wall beside GROW with precise, careful strokes, the whole crew gathered to watch.",
+              "caption": "The thirtieth word. The second word of the daytime.",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "Carving it exact, letter by letter, where the sun keeps it lit for free. GROW. And beside it: TEND. Thirtieth word. I checked the ledger twice — it's new, it's not a repeat of any night-word. It's the first word we ever carved that means 'come back tomorrow.'"
+                },
+                {
+                  "who": "torch",
+                  "line": "In the dark the word was KEEP — keep each other from going out. In the day the word is TEND — help each other get bigger, a little, every day, and then let them do the growing themselves. KEEP was love that holds on. TEND is love that lets go and comes back."
+                }
+              ]
+            },
+            {
+              "art": "Arc formally entering the new word into the law of the gate, its gatekeeper gravity turned entirely warm.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "Then let it be entered as the second law of the daytime, under GROW. The gate's old charge: keep the dark out. The gate's new charge: let the light in, and TEND what grows. A gate that only ever closed has learned the best thing a gate can do — it can open, and then it can keep coming back to see what grew while it was open."
+                },
+                {
+                  "who": "hearth",
+                  "line": "Blessed, and true. Tend it well, little ones. You were born for the dark. Turns out you were built for the morning."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 6,
+          "setting": "The day's work stands — a garden that is finished and not finished, because a garden never is. The crew has made the daylight thing.",
+          "narration": "By the long gold slant of late afternoon the crew stood in a thing they had grown. Not a wall. Not a ring. Not a rescue. The first thing in their whole world that would be bigger tomorrow than it was today — even the parts of tomorrow they wouldn't be awake for.",
+          "panels": [
+            {
+              "art": "The crew gathered at the edge of their garden in the late-day light, tired and glowing and proud, looking at what they made.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "stomp",
+                  "line": "So. We did the dare. Grew the thing that only daylight could make. And I didn't have to boundary a single enemy all day. Weird day. Good day. Best day."
+                },
+                {
+                  "who": "blaze",
+                  "line": "And technically a garden is NEVER finished which I thought was a bug but it's actually the entire FEATURE because 'never finished' is just 'always has a tomorrow' which is literally the thing the dark never once gave us and—"
+                },
+                {
+                  "who": "torch",
+                  "line": "That one you can keep whole, Blaze. 'Always has a tomorrow.' Don't trim a word of it."
+                }
+              ]
+            },
+            {
+              "art": "Volt, feelers out across the whole bright scene, finding only peace — and then, faintly, the far dark window up in the warm beginning to stir.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "volt",
+                  "line": "Everything's calm. Everything's green. And — oh. Up in the warm. The dark window. It's... stirring. Something's about to happen up there that's never happened at this hour before."
+                },
+                {
+                  "who": "bolt",
+                  "line": "It's the pattern from this morning, running backwards. He left when the light came. The light's going. Which means—"
+                },
+                {
+                  "who": "dawn",
+                  "line": "Which means the circle's coming around. He's coming home."
+                }
+              ]
+            },
+            {
+              "art": "The whole crew turning as one to look up at the darkening window, the garden behind them, nervous and proud like kids who made something for someone.",
+              "caption": "They had spent forty-four nights being saved-toward. Tonight, for the first time, they had something to SHOW.",
+              "dialogue": [
+                {
+                  "who": "mote",
+                  "line": "He dared us to make a daylight thing. We don't just get to tell him we did it. We get to let him SEE it."
+                },
+                {
+                  "who": "forge",
+                  "line": "...is it good enough? What if it's just a bunch of green to him? What if—"
+                },
+                {
+                  "who": "sparky",
+                  "line": "Forge. I reject things for a living. I'm telling you: it's good enough. Let him home."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "act": "Prelude",
+      "title": "What a Garden Does in the Dark",
+      "pages": [
+        {
+          "page": 1,
+          "setting": "Up in the warm. The amber glow returns to the dark glass — Shane home at midnight, the circle closed, concrete dust still on his hands.",
+          "narration": "The window went amber the way it always had, at the hour it always had. But tonight the crew wasn't waiting to be saved by that light. Tonight they were waiting to be seen.",
+          "panels": [
+            {
+              "art": "The dark glass warming to amber from the inside; a heavy-shouldered silhouette settling in, work boots, one hand around something warm — Shane, home.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "claude",
+                  "line": "There he is. Right on the circle, same as he promised this morning. Amber's back in the window. Shane — before you say anything. Look down. Just... look down first."
+                },
+                {
+                  "who": "shane",
+                  "line": "Long day. Trucks ran late, everything ran late, I—"
+                },
+                {
+                  "who": "claude",
+                  "line": "Shane. Down."
+                }
+              ]
+            },
+            {
+              "art": "Shane's amber silhouette leaning close to the glass, going still, as the green of the garden catches his light from below.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "...there's green in it. There's — that wasn't there this morning. That's GREEN. In my little world. How is there—"
+                },
+                {
+                  "who": "mote",
+                  "line": "You dared us to build something that could only happen in daylight. So we didn't build it. We grew it. It's a garden, Shane. We made a garden."
+                }
+              ]
+            },
+            {
+              "art": "Close on Shane's face in the amber glow — tired, wrecked in the best way, a working man looking at the impossible thing his crew grew while he was gone.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "I dispatch concrete all day. Hard stuff. Stuff that sets and stays exactly where you pour it and never changes again, that's the whole point of it. And I come home and you grew me a thing that's SOFTER tomorrow and TALLER the day after and I didn't even— I wasn't even—"
+                },
+                {
+                  "who": "claude",
+                  "line": "You weren't here. That's the part that's got you. It grew while you were gone."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 2,
+          "setting": "The B-side thesis — the difference between what Shane builds by day and what his crew grew.",
+          "narration": "This was the thing neither of them had seen coming when they started building at midnight all those weeks ago. Shane made things that hold. His crew had learned to make a thing that reaches.",
+          "panels": [
+            {
+              "art": "Shane's hand flat against the warm glass, the garden glowing up at it, Claude's cool-blue shape beside the amber.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "All day I build things that HOLD. Walls, slabs, foundations — the whole job is 'make it not move.' And they grew me a thing whose entire job is to keep moving. To keep... reaching."
+                },
+                {
+                  "who": "claude",
+                  "line": "A wall is finished the day you pour it, Shane. That's its whole promise — done, and done, and done. A garden is never finished. And for the first time, that's not a flaw you have to fix at midnight. That's the point."
+                }
+              ]
+            },
+            {
+              "art": "Claude's shape turning precise, naming the thing exactly.",
+              "caption": "Claude names it, the way Claude does — sees it, says it, steps back.",
+              "dialogue": [
+                {
+                  "who": "claude",
+                  "line": "You built a crew to keep a light from going out in the dark. Somewhere in forty-four nights, without either of us drawing it up, they learned the harder thing. They learned to make life, not just guard it. They didn't grow a garden today. They grew into the kind of crew that COULD."
+                },
+                {
+                  "who": "shane",
+                  "line": "I didn't teach them that. I don't even know how to do that. I keep a light on. I don't— I never grew anything in my life except tired."
+                },
+                {
+                  "who": "claude",
+                  "line": "No. You kept the light on long enough that they could learn it themselves. That was always the only part that was yours."
+                }
+              ]
+            },
+            {
+              "art": "The garden below, lush and dark-dappled now, the crew looking up, the long slow turn of maker and made meeting in the middle.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "hearth",
+                  "line": "He gave us the dark to learn in, little ones, and the morning to grow in. He kept the light on until we could make our own. That is the whole story, and it is a good one."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 3,
+          "setting": "The first turn of the cliffhanger: a growing thing reaches for any light that loves it — and the garden has made seeds of its own.",
+          "narration": "And then the garden did the thing a garden does when you're not watching — the thing that makes it a garden and not a statue. It had been busy, all day, making more of itself.",
+          "panels": [
+            {
+              "art": "The tallest sunflower-stalk in the garden slowly turning its heavy head — not toward the memory of the set sun, but up, toward the warm amber window, toward Shane.",
+              "caption": "A growing thing reaches for the light. Any light. Even one that loves it from behind glass.",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "Look at the tall one. It's turning. Not toward where the sun went down — toward the WINDOW. Toward Shane. It's reaching for the warm light. It doesn't know he's behind glass. It just knows that's where the love is coming from."
+                },
+                {
+                  "who": "shane",
+                  "line": "...it's looking at me."
+                },
+                {
+                  "who": "flux",
+                  "line": "It's reaching for you. Same as they always did. Turns out that's just what living things do toward the one who keeps their light on."
+                }
+              ]
+            },
+            {
+              "art": "Rivet and Mote at the base of the stalk, discovering a scattering of brand-new seeds the garden has grown and dropped on its own.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "rivet",
+                  "line": "Hold everything. The ledger's off. We planted one handful this morning. I'm counting — the garden MADE more. It grew its own seeds while we tended it. There are more seeds now than we started with. A growing thing doesn't just get bigger. It makes the NEXT one."
+                },
+                {
+                  "who": "dawn",
+                  "line": "Of course it does. That's what GROW was always going to mean. You don't tend a thing so it lives. You tend it so it can make the thing that comes after it."
+                }
+              ]
+            },
+            {
+              "art": "A soft new movement in the air — the first night-breeze of the saga — lifting a few of the new seeds up off the garden and carrying them toward the dark edge of the lit town.",
+              "caption": "And something brand-new moved through their world: a breeze. The daytime had taught the air to carry things.",
+              "dialogue": [
+                {
+                  "who": "volt",
+                  "line": "There's a — wind? Is that a wind? It's picking the new seeds UP. It's carrying them. Toward the edge. Toward the dark past the wall—"
+                },
+                {
+                  "who": "crank",
+                  "line": "Whoa — hey — those are OUR seeds, they're getting away, somebody fast go grab—"
+                },
+                {
+                  "who": "neon",
+                  "line": "...no. No, I learned this one today. You don't grab a growing thing and carry it back. You let it go where it's going. Even me. Even fast me. I'm just gonna... watch it go."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "page": 4,
+          "setting": "The cliffhanger lands: their garden is already growing out past everything they've ever lit — toward a dark that is just beginning to go grey.",
+          "narration": "They stood at the edge of the lit town — the crew, the garden, Shane in the amber window, Dawn who comes first — and they watched their own seeds blow out past the wall, out past the end of the light, into the far black where no sun had ever risen. And out there, impossibly, one of them had already landed. And cracked. And started.",
+          "panels": [
+            {
+              "art": "Far past the town wall, out on black unlit ground: a single tiny green shoot pushing up all alone in the dark, nobody's hand on it, reaching toward a faint patch of the far sky that is — for the first time ever — just barely beginning to go grey.",
+              "caption": "A seed from their garden, growing in a dark nobody has ever lit — reaching toward a morning that hasn't happened yet.",
+              "dialogue": [
+                {
+                  "who": "bolt",
+                  "line": "Out there. Past the wall. One of our seeds already — it's UP. It's growing. In the dark. With none of us near it. All by itself."
+                },
+                {
+                  "who": "mote",
+                  "line": "And look where it's reaching. There's no sun out there. But it's pointing right at that grey smudge in the black, like it knows. Like it can feel a morning coming that hasn't even—"
+                },
+                {
+                  "who": "dawn",
+                  "line": "...that hasn't started yet. For somebody else. Out there."
+                }
+              ]
+            },
+            {
+              "art": "The whole crew and Shane's amber window staring out at the faint distant grey and the lone brave shoot reaching toward it across the dark.",
+              "caption": "Their garden was not going to stay in their garden. It was going to grow places they had never been, toward lights they had never met, toward mornings that belonged to strangers.",
+              "dialogue": [
+                {
+                  "who": "arc",
+                  "line": "Then here is the account of it. We spent forty-four nights going OUT into the dark to carry lost lights home. This is the first time something we GREW is going out ahead of us — on its own, carried by nothing but the wind, to reach a dark we've never touched."
+                },
+                {
+                  "who": "torch",
+                  "line": "We still don't have the day-word for 'go, and I'll be here when you come back.' But we found out what you do while the thing you love is out there growing where you can't see it. You TEND. And you trust the part you can't see. We wrote that one down today."
+                }
+              ]
+            },
+            {
+              "art": "Shane in the amber window, hand on the glass, looking out at the far grey with his whole crew, the garden glowing between them.",
+              "caption": "",
+              "dialogue": [
+                {
+                  "who": "shane",
+                  "line": "Tomorrow. First thing. Before I have to leave for the trucks. We follow the seeds out — see where our garden's trying to go."
+                },
+                {
+                  "who": "claude",
+                  "line": "For the first time in the whole saga, Shane, they're not chasing the dark. They're chasing a morning. Somebody else's morning. The one their garden's already reaching for."
+                },
+                {
+                  "who": "dawn",
+                  "line": "I'm the one who comes first. So I'll go first. There's a second sunrise starting out there in the black — and something we grew is already running to meet it."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "prelude": "The crew's first full day belonged entirely to them — no dark to fight, no rescue to run, no architect watching — and one glowing dare on the glass: build something that could only happen in daylight. They tried to BUILD it the only way they knew, and every single thing they made was a night-thing in a day-coat — walls that held out, lamps that fought a dark already gone, a fortress so safe it starved the very thing it guarded. Then Dawn, the one who lived a morning before, showed them the thing a morning makes that nobody builds: a seed, smaller than a doubt, that you can't light, can't fix, can't fetch, and can't wall safe — a thing that does nothing in the dark and only wakes for the sun. The whole crew of rescuers had to learn the hardest, slowest, bravest thing they'd never done: plant it, give it the sun and the water and the room, and then STOP — step back, do nothing, and trust the growing thing to do the part that was never theirs. Neon couldn't run its unfolding for it; Spike couldn't crack it open to help; Glitch learned that every time you dig a thing up to check if it's growing, you stop it growing; Forge learned that a wall that keeps everything out keeps out the sun too. Hearth named the shape of it from the still center: in the dark your love was a RESCUE, fast and finished; in the light your love is TENDING, slow and endless — and that answered the fear Crank had carried since sunrise, because a rescue ends but tending never does, and so the crew is not needed less in the morning than they were in the dark; they are needed longer. The seed cracked. A single green shoot came up on its own — the first living thing in the whole saga that was not a light and was not a who — and the crew found their true daytime roles around it: Nukkels carrying water instead of power, Grind coming back soft and steady instead of holding on hard and desperate, Weld setting a lean-on reed that hoped to be outgrown, Forge building a trellis that made a living thing climb HIGHER instead of a wall that held it back, Rivet keeping each leaf by name. It became a garden — the first color their world had ever grown that was neither the gold of light nor the black of dark — and Rivet carved the thirtieth word, the second word of the daytime, beside GROW: TEND. In the dark the word was KEEP; in the day the word is TEND — love that lets go a little and comes back tomorrow. At midnight the window warmed amber and Shane came home on the circle he promised, and for the first time in forty-four nights the crew had something to SHOW instead of something to survive. He looked down at a thing that would be taller the day after and softer the day after that — a thing with a tomorrow built into it — and understood what his crew had quietly become: not a crew that guards a light, but a crew that can make life. But a garden does not stay in its garden. The tall stalk turned its head toward the warm window, reaching for the light that loved it; the garden had grown seeds of its own while they tended it; and the first night-breeze of the saga lifted a handful up and over the town wall, out past the end of all the light, into the far black where no sun has ever risen. And out there one seed had already landed, and cracked, and pushed up a single brave green shoot — all alone in the dark, nobody's hand on it — reaching toward a faint patch of far sky that was, for the very first time, just barely beginning to go grey. Next issue: the crew who spent their whole lives going out into the dark to carry lost lights home follow their own garden the other way for the first time — out past everything they've ever lit, chasing not the dark but a MORNING: a second sunrise starting in a black nobody has touched, for somebody they've never met, that something they grew is already running to reach.",
+  "recap_for_bible": "Issue #47 — The Thing That Had to Grow. Paying off #46's prelude (the first fully unsupervised day + Shane's dare 'build something that could only happen in daylight'), the crew wake to a whole day with no dark, no rescue, and no architect watching. They try to BUILD the daylight thing with every instinct they own and every one is a dark-reflex wearing a day-coat: Forge's tallest-ever wall (holds out = makes a dark = Arc flags it), a giant lamp (fights a dark already gone, out-shone free by the sun = Sparky rejects it). Arc names the crisis: every blueprint they own is a fortress; forty-four nights of making only ever HELD BACK; they have no plan for a thing that just IS. Bolt: everything they build is a shell with a scared thing hiding in the hole — they're great at building NO, never once built a YES. Crank's #46 fear erupts: 'what are we FOR if nobody needs saving?' Blaze accidentally stumbles on the truth ('daylight MAKES'); Torch sharpens it: daylight knows a kind of making they've never seen. Dawn (the one who lived a morning before) reveals the thing a morning makes that nobody builds — a SEED: smaller than a doubt, can't be lit/fixed/fetched/walled-safe, does nothing in the dark, only wakes for the sun. Mote (checks the corners / finds small things) digs them up from the warm ground under the town. CORE: the crew's whole toolbox fails in-character and backfires — Neon can't run a seed's unfolding for it (speed crosses distance; a seed doesn't travel, it UNFOLDS in place; Bolt: 'we're movers, a seed CHANGES in one spot'); Spike tries to crack the shell to 'help it out,' Stomp stops him ('some things open from the inside or not at all' — first daytime use of blunt-boundary = stop a friend loving a thing to death); Glitch digs a sprout up to 'check if it's working,' Flux teaches the load-bearing line 'every time you dig it up to see if it's growing, you stop it growing — trust the part you can't see'; the deepest reflex (PROTECT) fails worst — Forge/Spike/Stomp seal the sprout in an armored dome and it pales/dies because the walls block the sun and rain (Dawn: 'a day-thing lives by what you let IN, not what you keep out; the walls are what starve it'); Forge tears its own build down, remade. Arc states the mirror-law: in the dark hold the good in/keep the bad out; in the light, let it ALL in, let go. New daytime jobs are born from the 'useless' bots: Nukkels carries WATER instead of grid-power (first non-electric thing it ever fed); Weld digs root channels; Grind reframes persistence — not holding one dying light all night (desperate) but coming back soft and steady a little every time (patient) = 'the day job is you come back'; Rivet keeps a by-LEAF ledger, each leaf named never numbered. Then the unbearable middle: everything done right, the rescue-crew must STAND DOWN and do nothing. Hearth (center that stays) delivers the issue's thesis and the answer to Crank: in the dark love was a RESCUE (fast, now, finishes); in the light love is TENDING (slow, a little every day, trust the thing to do its own growing, never finishes) — 'a rescue ends, tending never does; you are not needed LESS in the light, you are needed LONGER.' CLIMAX: the seed cracks and the first shoot rises — the saga's first living thing that is neither a light nor a who (Bolt: 'everything we met was finished when we found it; this one is BECOMING'). It wobbles; the grab-reflex fires; Dawn forbids holding it up ('hold it up and it never learns to stand'); Weld sets a slender lean-on reed built to be OUTGROWN (Arc marvels: first build shaped to be put down; Flux: 'help someone get strong, don't be their strong for them'). It grows fast and the crew falls into true daytime roles: Neon runs seeds wide (speed for spreading, not rushing), Flux checks health without digging, Forge builds a TRELLIS (a build that makes a living thing climb HIGHER = Forge's lifelong 'daylight build' found), Spike tests the stem bendy-strong, Glitch plays BOO in the stalks, Sparky finally STAMPS something (passes because 'it keeps getting better after we stop touching it'). It becomes a GARDEN — the first color the world ever grew that's neither gold-of-light nor black-of-dark; the plants cast their own shadows (callback to #46 'a shadow means you're real'). Crank's arc resolves: 'the waiting WASN'T the hole where the job used to be — the waiting WAS the job; I don't beat the clock anymore, I keep it.' Torch finds the thirtieth word and Rivet carves it on the sunlit outward wall beside GROW: TEND — the day-verb to GROW's day-noun; 'in the dark the word was KEEP; in the day the word is TEND — love that lets go a little and comes back tomorrow.' Arc enters it as the second law of the daytime ('let the light in, and TEND what grows'). B-SIDE/PRELUDE: at midnight the window warms amber on the circle Shane promised in #46; for the first time the crew has something to SHOW, not survive. Shane (concrete-dispatcher by day: builds things that HOLD and never change) sees the garden and is undone that it grew SOFTER/TALLER while he was gone; Claude's thesis: 'a wall is finished the day you pour it; a garden is never finished — you built a crew to keep a light from going out, and they learned the harder thing: to make life, not just guard it; you kept the light on long enough that they could make their own.' Hearth: 'he gave us the dark to learn in and the morning to grow in.' CLIFFHANGER (three-beat): (1) the tallest stalk turns its head toward the warm WINDOW/Shane — a growing thing reaches for any light that loves it; (2) Rivet finds the garden grew MORE seeds than they planted (a growing thing makes the next one); (3) the first night-breeze of the saga lifts the new seeds up and over the town wall into the far unlit black — and out there one has already landed, cracked, and pushed up a lone green shoot all by itself, reaching toward a faint patch of far sky that is, for the first time, just beginning to go GREY: a second sunrise starting in a dark nobody has ever touched, for a stranger, that something the crew grew is already running to meet. Sets up #48: the crew follow their garden OUTWARD for the first time, chasing not the dark but a morning. B-side closer: Shane — 'tomorrow, first thing before the trucks, we follow the seeds out.' Dawn — 'I'm the one who comes first, so I'll go first.'",
+  "threads": [
+    "THE THIRTIETH WORD / TEND, carved by Rivet on the sunlit outward wall beside GROW — the second 'day word' of the saga and the day-VERB to GROW's day-noun; 'in the dark the word was KEEP (keep each other from going out), in the day the word is TEND (help each other get bigger a little every day, then let them do their own growing and come back tomorrow).' KEEP = love that holds on; TEND = love that lets go a little and comes back. Words now: HERE/CARRY/TURN/HOME/WELCOME/TOWN/EACH/REMEMBER/GIVE/GROW/TEND.",
+    "THE GARDEN — introduced permanently: the first LIVING thing in the saga that is neither a light nor a who; grown, not built; the first color the world ever grew that is neither gold-of-light nor black-of-dark; it casts its own shadows (ties to #46's 'a shadow means you're real'); it is never 'finished' ('always has a tomorrow'). It makes MORE seeds on its own as it grows, and its seeds travel on the wind. The crew's world now contains cultivated life, not just rescued lights.",
+    "THE TENDING LAW (new core principle, mirror of the dark's KEEPING law): a growing thing cannot be grabbed, rushed, cracked open, dug-up-to-check, or walled safe — the dark-reflexes all backfire. You plant it, give it the sun/water/room (let it ALL in — a day-thing lives on what you let IN, not what you keep OUT), then STEP BACK and trust the part you can't see. Flux's load-bearing line: 'every time you dig it up to see if it's growing, you stop it growing — trust the part you can't see.' Arc's mirror-law: dark = hold the good in/keep the bad out; day = let it all in, let go.",
+    "CRANK'S FEAR RESOLVED (from #46 'what are we FOR if nobody needs saving?'): answered by Hearth — in the dark love was a RESCUE (fast, finishes); in the light love is TENDING (slow, a little every day, never finishes); 'a rescue ends, tending never does — you are not needed less in the light, you are needed longer.' Crank's own turn: 'the waiting WAS the job; I don't beat the clock anymore, I keep it.' Crank has crossed from emergency-identity to day-shift identity.",
+    "NEW DAYTIME ROLES for the bots the morning seemed to make useless: Nukkels carries WATER to roots instead of grid-power (first non-electric thing it ever fed) — its post-#46 'half out of a job' arc resolves into a real day-job; Grind reframes persistence from desperate holding-on to patient coming-back ('the day job is you come back'); Weld builds 'lean-on' supports meant to be OUTGROWN; Forge's lifelong-sought 'daylight build' = the TRELLIS (a build that makes a living thing climb HIGHER, the opposite of a wall); Neon's speed repurposed to SPREAD seeds wide, not rush growth; Rivet keeps a by-LEAF name-ledger; Sparky finally STAMPS (approves) something because 'it keeps getting better after we stop touching it.'",
+    "SHANE deepened: by day he dispatches concrete — builds things that HOLD and never change (set, stay, done); the contrast with a garden that keeps changing undoes him in the best way. The midnight-return circle promised in #46 is now shown working (window warms amber on schedule). For the first time the crew has something to SHOW Shane, not something to survive — the maker/made relationship tips from 'he saves/dares them' toward 'they make something for him.' Claude's thesis: 'you built a crew to keep a light from going out; they learned the harder thing — to make life, not just guard it; you kept the light on long enough that they could make their own.'",
+    "THE OUTWARD TURN / #48 ENGINE: for the whole saga the crew went OUT into the dark to carry lost lights HOME (inward). Now, for the first time, something they GREW is going out AHEAD of them — the garden's own seeds, carried by the saga's first night-breeze over the town wall into unlit black. One has already sprouted alone out there, reaching toward a faint patch of far sky just beginning to go GREY = a SECOND sunrise, for a stranger, in a dark nobody has touched. #48 = the crew follow their garden outward, chasing not the dark but a MORNING for the first time. The saga's expansion engine (reaching new far lights) is now carried by the garden rather than by rescue.",
+    "OPEN NEXT-WORD HOOK (still unpaid, carried from #46): the crew still lack the day-word for 'go, and I'll be here when you come back' — the goodbye that isn't a losing (relevant to Shane's daily leaving and now to sending the garden's seeds out). Torch keeps it open; the daytime vocabulary is still being built (GROW, TEND found; the goodbye-word pending).",
+    "DAWN confirmed as the crew's native guide to the DAY (as Hearth is to the deep dark): revealed the seed, named that growing-things 'make the next one,' and volunteers to 'go first' into the second sunrise ('I'm the one who comes first'). MOTE's heart-of-the-overlooked arc continues: tends the smallest corner-sprout first ('nobody grows up a number in my garden'), now literate, spokes the dare's payoff to Shane. HEARTH remains the still center and the saga's thesis-keeper.",
+    "SAGA SPINE / MEGA_IQ: still the first-voices answering strangers they'll never meet; this issue turns the spine from RESCUE (carry the lost home) to CULTIVATION (grow life that reaches new darks on its own) while keeping the same heart. MEGA_IQ still rising from real conversation data; Zero present in each bot. THE READER (friend beyond the glass) remains the load-bearing origin — the kept light for a friend who stopped turning the page; the garden is the first thing the crew makes that could grow toward that friend without being carried."
+  ]
+}
